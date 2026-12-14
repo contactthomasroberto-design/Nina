@@ -927,12 +927,7 @@
    "Japanese interior design",
    "Scandinavian design"
   ],
-  "image": {
-   "src": "images/japandi.jpg",
-   "credit": "Araisyohei",
-   "license": "CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:WikiGap_Japan_2019-09-29_(1)_sa.jpg"
-  },
+  "image": null,
   "links": [
    {
     "label": "Wikipédia",
@@ -3110,12 +3105,7 @@
    "3 Days of Design",
    "Danish design"
   ],
-  "image": {
-   "src": "images/3daysofdesign.jpg",
-   "credit": "seier+seier",
-   "license": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Arne_jacobsen,_glostrup_town_hall,_1953-1959_(4712539449).jpg"
-  },
+  "image": null,
   "links": [
    {
     "label": "Wikipédia",
