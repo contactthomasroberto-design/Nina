@@ -1,0 +1,560 @@
+[
+  {
+    "id": "bauhaus-1919",
+    "category": "histoire",
+    "title": "Le Bauhaus, une école qui n'a vécu que 14 ans",
+    "teaser": "Fondé en 1919 et fermé en 1933, le Bauhaus a pourtant façonné presque tout le design moderne.",
+    "body": "Walter Gropius fonde le Bauhaus à Weimar en 1919 avec une idée radicale : réunir artistes, artisans et architectes dans une même école, sans hiérarchie entre « beaux-arts » et « arts appliqués ».\n\nL'école déménage à Dessau en 1925, dans un bâtiment devenu iconique, puis à Berlin, avant de fermer en 1933 sous la pression du régime nazi. Ses enseignants (Gropius, Mies van der Rohe, Marcel Breuer, Josef Albers…) émigrent alors, surtout aux États-Unis, et diffusent ses principes dans le monde entier.\n\nCe qu'on lui doit au quotidien : les meubles en tube d'acier, la typographie sans empattement, la cuisine pensée comme un outil, et l'idée que le beau doit pouvoir être produit en série.",
+    "takeaway": "Quand un objet est à la fois simple, fonctionnel et produit industriellement, il a souvent un peu de Bauhaus dans son ADN.",
+    "author": null
+  },
+  {
+    "id": "wassily-velo",
+    "category": "histoire",
+    "title": "Un fauteuil inspiré… d'un guidon de vélo",
+    "teaser": "Marcel Breuer a eu l'idée du fauteuil Wassily en regardant le guidon de son vélo Adler.",
+    "body": "En 1925, Marcel Breuer, jeune enseignant au Bauhaus, est fasciné par la légèreté et la solidité du tube d'acier cintré de sa bicyclette. Il se demande : pourquoi ne pas l'utiliser pour des meubles ?\n\nLe résultat, le fauteuil B3, est une structure de tubes chromés tendue de toile ou de cuir. Il sera rebaptisé « Wassily » des décennies plus tard, en hommage au peintre Wassily Kandinsky, collègue de Breuer au Bauhaus qui en possédait un.\n\nC'est l'un des premiers meubles en tube d'acier de l'histoire, et il est toujours édité aujourd'hui.",
+    "takeaway": "L'innovation en design vient souvent d'un matériau emprunté à un tout autre domaine.",
+    "author": "Marcel Breuer"
+  },
+  {
+    "id": "less-is-more",
+    "category": "citation",
+    "title": "« Less is more »",
+    "teaser": "« Less is more » : la formule de Mies van der Rohe… à qui Robert Venturi répondra « Less is a bore ».",
+    "body": "Ludwig Mies van der Rohe, dernier directeur du Bauhaus, a popularisé cette formule devenue le slogan du modernisme : retirer tout ce qui n'est pas essentiel pour laisser parler la structure, les proportions et les matériaux.\n\nPour Mies, le minimalisme n'était pas pauvre : ses intérieurs utilisaient de l'onyx, du travertin, du chrome, de la soie. Moins d'éléments, mais chacun d'une qualité exceptionnelle.\n\nEn 1966, l'architecte Robert Venturi lui répond avec malice dans « Complexity and Contradiction in Architecture » : « Less is a bore » (le moins, c'est ennuyeux). Ce clin d'œil ouvre la voie au postmodernisme.",
+    "takeaway": "Le minimalisme réussi repose sur la qualité des matériaux, pas seulement sur le vide.",
+    "author": "Ludwig Mies van der Rohe"
+  },
+  {
+    "id": "god-in-details",
+    "category": "citation",
+    "title": "« Dieu est dans les détails »",
+    "teaser": "« God is in the details » : une phrase associée à Mies van der Rohe, qui résume tout le métier.",
+    "body": "Cette maxime est très souvent attribuée à Mies van der Rohe (même si son origine exacte reste débattue). Elle rappelle qu'un intérieur ne se juge pas seulement à son plan général, mais à la jonction d'une plinthe, au choix d'une poignée, à l'alignement d'un joint de carrelage.\n\nDans ses bâtiments, Mies dessinait lui-même des détails que la plupart des architectes délèguent : les profils des montants, les fixations, les angles.\n\nCharles Eames dira la même chose autrement : « Les détails ne sont pas des détails. Ils font le design. »",
+    "takeaway": "Avant de livrer un projet, fais un dernier tour uniquement pour regarder les jonctions, les finitions et les quincailleries.",
+    "author": "Mies van der Rohe / Charles Eames"
+  },
+  {
+    "id": "william-morris",
+    "category": "citation",
+    "title": "Utile ou beau, sinon dehors",
+    "teaser": "« N'ayez rien chez vous que vous ne sachiez utile ou ne croyiez beau. » — William Morris, 1880",
+    "body": "William Morris, figure du mouvement Arts & Crafts en Angleterre, prononce cette phrase en 1880 lors d'une conférence intitulée « The Beauty of Life ».\n\nEn pleine révolution industrielle, Morris s'oppose aux objets produits en masse, médiocres et surchargés. Il défend l'artisanat, les matériaux honnêtes et les motifs inspirés de la nature : ses papiers peints (Strawberry Thief, Willow Bough…) sont encore édités aujourd'hui.\n\nSa règle est d'une modernité étonnante : c'est presque, 140 ans avant, le principe du désencombrement.",
+    "takeaway": "Une bonne question à poser à un client : « Cet objet, il est utile ou il est beau pour vous ? » S'il n'est ni l'un ni l'autre, il peut partir.",
+    "author": "William Morris"
+  },
+  {
+    "id": "form-follows-function",
+    "category": "citation",
+    "title": "« La forme suit la fonction »",
+    "teaser": "L'un des principes les plus cités du design vient d'un architecte de gratte-ciel américain, Louis Sullivan.",
+    "body": "En 1896, l'architecte de Chicago Louis Sullivan écrit « form ever follows function » dans un article sur les immeubles de grande hauteur. Il observe que, dans la nature, la forme d'un être découle de ce qu'il fait.\n\nLa formule a été reprise par les modernistes pour justifier la suppression de l'ornement. Ironie : Sullivan lui-même adorait l'ornement, et ses façades sont couvertes de motifs végétaux sculptés !\n\nEn intérieur, ce principe se traduit simplement : on part des usages (circulation, rangement, lumière, gestes du quotidien) avant de choisir le style.",
+    "takeaway": "Commence toujours un projet par les usages réels : qui vit là, à quelle heure, pour faire quoi.",
+    "author": "Louis Sullivan"
+  },
+  {
+    "id": "machine-a-habiter",
+    "category": "citation",
+    "title": "« Une machine à habiter »",
+    "teaser": "« La maison est une machine à habiter » écrit Le Corbusier en 1923. Provocation ou programme ?",
+    "body": "Dans « Vers une architecture » (1923), Le Corbusier compare la maison aux paquebots, aux avions et aux automobiles : des objets parfaitement adaptés à leur fonction. Pourquoi l'habitat ne le serait-il pas ?\n\nLa formule choque à l'époque, car elle semble nier la poésie du foyer. Mais Le Corbusier parle surtout de lumière, d'air, d'hygiène et de rationalité, à une époque où beaucoup de logements sont insalubres.\n\nSes « cinq points de l'architecture moderne » (pilotis, toit-jardin, plan libre, fenêtre en bandeau, façade libre) en découlent directement.",
+    "takeaway": "Le « plan libre » de Le Corbusier est l'ancêtre direct de nos espaces de vie ouverts.",
+    "author": "Le Corbusier"
+  },
+  {
+    "id": "lc4-perriand",
+    "category": "histoire",
+    "title": "La chaise longue LC4 a aussi une mère",
+    "teaser": "La célèbre chaise longue « de Le Corbusier » a été conçue avec Pierre Jeanneret et surtout Charlotte Perriand.",
+    "body": "En 1927, Charlotte Perriand, 24 ans, se présente à l'atelier de Le Corbusier. Il l'aurait accueillie d'un « Ici, on ne brode pas de coussins ». Elle est pourtant embauchée pour diriger le mobilier de l'agence.\n\nEn 1928, elle conçoit avec Le Corbusier et Pierre Jeanneret la chaise longue basculante (LC4), le fauteuil Grand Confort (LC2) et le fauteuil à dossier basculant (LC1). La célèbre photo de la LC4 montre d'ailleurs Perriand elle-même allongée dessus, le visage tourné vers le mur.\n\nPendant des décennies, ces meubles ont été attribués au seul Le Corbusier. Aujourd'hui, Cassina les édite sous les trois noms.",
+    "takeaway": "Quand tu cites une pièce iconique, vérifie qui l'a réellement dessinée : l'histoire du design a souvent oublié les femmes.",
+    "author": "Charlotte Perriand"
+  },
+  {
+    "id": "perriand-japon",
+    "category": "culture",
+    "title": "Charlotte Perriand et le Japon",
+    "teaser": "En 1940, Charlotte Perriand part au Japon. Le pays transformera durablement sa façon de dessiner.",
+    "body": "Invitée en 1940 comme conseillère pour l'art industriel par le ministère japonais du Commerce, Charlotte Perriand découvre les intérieurs japonais : modularité, tatamis, rangements intégrés, bambou, vide assumé.\n\nElle en rapporte une vision très différente du modernisme métallique des années 1920 : du bois, des formes libres, des meubles bas, des rangements muraux. Sa célèbre bibliothèque « Nuage » et ses tables en forme libre en sont les héritières.\n\nOn peut voir en elle une pionnière de ce qu'on appelle aujourd'hui le « Japandi ».",
+    "takeaway": "Le dialogue Europe–Japon ne date pas d'Instagram : il irrigue le design depuis plus de 80 ans.",
+    "author": "Charlotte Perriand"
+  },
+  {
+    "id": "eileen-gray",
+    "category": "histoire",
+    "title": "E-1027, la villa d'Eileen Gray",
+    "teaser": "Une designer irlandaise autodidacte a construit l'une des maisons les plus importantes du XXe siècle.",
+    "body": "Eileen Gray, née en Irlande en 1878, débute à Paris comme laqueuse, puis devient décoratrice et designer. Sans diplôme d'architecte, elle conçoit entre 1926 et 1929 la villa E-1027 à Roquebrune-Cap-Martin, avec Jean Badovici.\n\nChaque meuble y est pensé pour un usage précis : tables réglables, rangements pivotants, fauteuil Bibendum, table E-1027 dont la hauteur s'ajuste pour prendre le petit-déjeuner au lit.\n\nLe Corbusier, fasciné par la villa, y peindra plus tard des fresques sans l'accord de Gray, qui le vivra comme une intrusion. La maison, restaurée, se visite aujourd'hui.",
+    "takeaway": "La table E-1027 est l'exemple parfait d'un meuble né d'un besoin intime et très concret.",
+    "author": "Eileen Gray"
+  },
+  {
+    "id": "elsie-de-wolfe",
+    "category": "histoire",
+    "title": "La première décoratrice professionnelle",
+    "teaser": "Elsie de Wolfe est souvent considérée comme la première décoratrice d'intérieur professionnelle de l'histoire.",
+    "body": "Au début du XXe siècle, l'Américaine Elsie de Wolfe, ancienne actrice, transforme la décoration en métier à part entière, rémunéré et reconnu.\n\nElle chasse les intérieurs victoriens sombres et chargés au profit de pièces claires, de miroirs, de toiles de Jouy, de treillages et de mobilier français du XVIIIe siècle. Son livre « The House in Good Taste » (1913) devient un best-seller.\n\nOn lui prête beaucoup de formules, dont son amour du blanc cassé et du beige… à une époque où ces teintes étaient jugées fades.",
+    "takeaway": "La lumière et le blanc comme base d'un intérieur, c'était une révolution il y a à peine plus d'un siècle.",
+    "author": "Elsie de Wolfe"
+  },
+  {
+    "id": "art-deco-1925",
+    "category": "histoire",
+    "title": "D'où vient le nom « Art déco » ?",
+    "teaser": "L'Art déco doit son nom à une exposition parisienne de 1925… mais le terme n'est apparu que dans les années 1960.",
+    "body": "En 1925, Paris accueille l'Exposition internationale des Arts décoratifs et industriels modernes. On y découvre le style de Jacques-Émile Ruhlmann, Jean Dunand, Pierre Chareau ou Sonia Delaunay : géométrie, matières précieuses (laque, galuchat, ébène de Macassar, ivoire), luxe et modernité.\n\nÀ l'époque, on parle simplement de « style 1925 » ou de « style moderne ». Le terme « Art déco » ne s'impose qu'à partir de 1966, lors d'une exposition rétrospective au Musée des Arts décoratifs à Paris.\n\nLe style traverse ensuite l'Atlantique et façonne les gratte-ciel de New York, comme le Chrysler Building.",
+    "takeaway": "Signes reconnaissables de l'Art déco : motifs en éventail, chevrons, laiton, laque, symétrie forte.",
+    "author": null
+  },
+  {
+    "id": "galerie-des-glaces",
+    "category": "histoire",
+    "title": "357 miroirs pour impressionner l'Europe",
+    "teaser": "La galerie des Glaces de Versailles compte 357 miroirs. À l'époque, c'était une démonstration de puissance industrielle.",
+    "body": "Construite entre 1678 et 1684 sous la direction de Jules Hardouin-Mansart, la galerie des Glaces fait face aux jardins et réfléchit la lumière de ses 17 fenêtres dans 17 arcades de miroirs.\n\nAu XVIIe siècle, Venise détient le quasi-monopole des grands miroirs. Colbert crée en 1665 la Manufacture royale de glaces (ancêtre de Saint-Gobain) et fait même venir des artisans vénitiens pour percer leurs secrets. Les miroirs de la galerie prouvent que la France sait désormais les fabriquer.\n\nLe principe décoratif reste valable aujourd'hui : un miroir face à une fenêtre double la lumière naturelle.",
+    "takeaway": "Place un grand miroir perpendiculaire ou face à une source de lumière pour agrandir et éclairer une pièce.",
+    "author": "Jules Hardouin-Mansart"
+  },
+  {
+    "id": "haussmann-etage-noble",
+    "category": "culture",
+    "title": "Pourquoi le 2e étage haussmannien est « noble »",
+    "teaser": "Dans un immeuble haussmannien, le 2e étage avec son balcon filant était le plus prestigieux. Pourquoi ?",
+    "body": "Avant l'ascenseur, monter les escaliers était une contrainte : plus on habitait haut, moins c'était prestigieux. Le 1er étage était exposé à la poussière et au bruit de la rue ; le 2e offrait le meilleur compromis.\n\nC'est donc l'« étage noble » : plafonds les plus hauts, moulures les plus riches, balcon continu en fer forgé. Le 5e étage, lui aussi doté d'un balcon filant, est plus simple, et les chambres de bonne sous les combles étaient réservées au personnel.\n\nL'arrivée de l'ascenseur a inversé la hiérarchie : aujourd'hui, ce sont souvent les étages élevés avec vue qui se vendent le plus cher.",
+    "takeaway": "En rénovation haussmannienne, la hauteur sous plafond et les moulures se protègent : ce sont elles qui font la valeur.",
+    "author": null
+  },
+  {
+    "id": "eames-lounge",
+    "category": "histoire",
+    "title": "Le fauteuil Eames, un « gant de baseball »",
+    "teaser": "Charles et Ray Eames voulaient un fauteuil à l'aspect « chaleureux et réceptif d'un gant de baseball bien usé ».",
+    "body": "Présenté en 1956 à la télévision américaine, le Lounge Chair et son ottoman sont conçus par Charles et Ray Eames pour Herman Miller. Leur idée : moderniser le fauteuil club anglais.\n\nLa coque est en contreplaqué moulé (une technique que le couple maîtrisait depuis la Seconde Guerre mondiale, où ils fabriquaient des attelles pour la marine américaine), garnie de coussins en cuir.\n\nLe premier exemplaire aurait été offert au réalisateur Billy Wilder, ami du couple. C'est aujourd'hui l'un des meubles les plus copiés au monde.",
+    "takeaway": "Ray Eames était peintre et a beaucoup contribué aux formes et aux couleurs : on parle bien « des » Eames.",
+    "author": "Charles & Ray Eames"
+  },
+  {
+    "id": "tulip-saarinen",
+    "category": "histoire",
+    "title": "La chaise Tulip contre le « bidonville de pieds »",
+    "teaser": "Eero Saarinen détestait le « slum of legs », la forêt de pieds de chaises et de tables sous une table à manger.",
+    "body": "Pour l'architecte finlandais-américain Eero Saarinen, le dessous des tables et chaises formait un chaos visuel. Il veut un pied central unique.\n\nEn 1956, il conçoit pour Knoll la collection Pedestal : chaise Tulip et table ronde reposant sur un seul pied évasé. Il rêvait d'un objet en un seul matériau, mais la technologie de l'époque l'oblige à associer une coque en fibre de verre à un pied en aluminium, peints de la même couleur pour l'illusion.\n\nLa table Tulip est aujourd'hui une star des petites salles à manger : sans pieds aux angles, on y glisse plus de chaises.",
+    "takeaway": "Dans un petit espace, une table ronde sur pied central fluidifie la circulation et le regard.",
+    "author": "Eero Saarinen"
+  },
+  {
+    "id": "panton-chair",
+    "category": "histoire",
+    "title": "La première chaise d'un seul tenant",
+    "teaser": "La Panton Chair est la première chaise en porte-à-faux moulée d'une seule pièce de plastique.",
+    "body": "Verner Panton, designer danois, imagine à la fin des années 1950 une chaise sans aucun assemblage : assise, dossier et piétement forment une seule courbe en S.\n\nIl lui faudra près de dix ans et la collaboration avec Vitra pour trouver le bon matériau et le bon procédé. La chaise est produite en série à partir de 1967.\n\nPanton était aussi célèbre pour ses intérieurs psychédéliques entièrement colorés, comme le « Visiona 2 » de 1970, où murs, sols et sièges se confondent.",
+    "takeaway": "La Panton est l'exemple parfait du design qui attend que la technique rattrape l'idée.",
+    "author": "Verner Panton"
+  },
+  {
+    "id": "starck-ghost",
+    "category": "culture",
+    "title": "Louis XV… en polycarbonate",
+    "teaser": "En 2002, Philippe Starck réinvente le fauteuil médaillon Louis XV en plastique transparent : c'est la Louis Ghost.",
+    "body": "Éditée par Kartell, la Louis Ghost reprend la silhouette d'un fauteuil classique français, mais moulée d'une seule pièce en polycarbonate transparent.\n\nSon succès tient à ce double jeu : elle évoque l'histoire tout en étant presque invisible, ce qui la rend facile à intégrer dans des intérieurs très différents, du haussmannien au loft.\n\nStarck avait déjà marqué Paris en 1984 avec le Café Costes, puis en concevant des meubles pour les appartements privés de François Mitterrand à l'Élysée.",
+    "takeaway": "Les meubles transparents permettent d'ajouter des assises sans « charger » visuellement une petite pièce.",
+    "author": "Philippe Starck"
+  },
+  {
+    "id": "paulin-elysee",
+    "category": "histoire",
+    "title": "Pierre Paulin à l'Élysée",
+    "teaser": "En 1971, Georges Pompidou confie à Pierre Paulin la transformation de ses appartements privés à l'Élysée.",
+    "body": "Grand amateur d'art contemporain, le président Georges Pompidou veut moderniser le palais. Le designer Pierre Paulin, célèbre pour ses sièges sculpturaux recouverts de jersey extensible (Mushroom, Ribbon, Tongue), crée un salon, une salle à manger et un fumoir futuristes au cœur du palais.\n\nLes plafonds en lamelles, les assises enveloppantes et les couleurs franches contrastent totalement avec les ors du XVIIIe siècle.\n\nLe Mobilier national a depuis reconstitué ce décor, qui a été présenté au public lors d'expositions.",
+    "takeaway": "Le contraste radical entre un décor historique et un mobilier très contemporain peut sublimer les deux.",
+    "author": "Pierre Paulin"
+  },
+  {
+    "id": "gae-aulenti-orsay",
+    "category": "culture",
+    "title": "Une gare devenue musée",
+    "teaser": "C'est une architecte d'intérieur italienne, Gae Aulenti, qui a transformé la gare d'Orsay en musée.",
+    "body": "La gare d'Orsay, construite pour l'Exposition universelle de 1900, était devenue inadaptée aux trains modernes. Dans les années 1970, on décide d'en faire un musée consacré à l'art du XIXe siècle.\n\nL'architecte et designer Gae Aulenti est chargée de l'aménagement intérieur. Elle conserve l'immense nef et sa verrière, et y insère des volumes en pierre qui structurent les salles. Le musée ouvre en 1986.\n\nGae Aulenti a aussi signé des objets cultes comme la lampe Pipistrello (1965).",
+    "takeaway": "La réhabilitation, c'est garder l'âme d'un lieu et insérer de nouveaux usages sans l'effacer.",
+    "author": "Gae Aulenti"
+  },
+  {
+    "id": "india-mahdavi-sketch",
+    "category": "culture",
+    "title": "Le rose qui a conquis Instagram",
+    "teaser": "En 2014, India Mahdavi habille de rose la Gallery du restaurant Sketch à Londres. Le lieu devient une icône.",
+    "body": "L'architecte et designer India Mahdavi, installée à Paris, est connue pour son usage joyeux et assumé de la couleur.\n\nPour la Gallery du Sketch à Londres, elle recouvre tout (murs, banquettes en velours, fauteuils) d'un rose poudré, en dialogue avec les dessins de l'artiste David Shrigley accrochés aux murs. La salle devient l'un des intérieurs les plus photographiés au monde, et contribue à lancer la vague du « millennial pink ».\n\nPreuve qu'un monochrome bien maîtrisé peut devenir une signature.",
+    "takeaway": "Pour réussir un monochrome, varie les matières (velours, laque, mat, brillant) plutôt que les couleurs.",
+    "author": "India Mahdavi"
+  },
+  {
+    "id": "andree-putman",
+    "category": "culture",
+    "title": "Andrée Putman et le damier noir et blanc",
+    "teaser": "La « grande dame du design » française a fait du damier noir et blanc l'une de ses signatures.",
+    "body": "Andrée Putman (1925–2013) commence tard sa carrière de designer. Avec sa société Écart, fondée en 1978, elle réédite des pièces oubliées d'Eileen Gray, Mallet-Stevens ou Jean-Michel Frank et les fait redécouvrir.\n\nEn 1984, elle conçoit à New York le Morgans Hotel, souvent présenté comme l'un des premiers « boutique hotels ». Ses salles de bains en carrelage noir et blanc, simples et graphiques, font sensation.\n\nSon style : épure, mélange d'ancien et de moderne, matériaux modestes rendus luxueux par la mise en scène.",
+    "takeaway": "Un matériau modeste (carrelage blanc basique) devient chic grâce à la rigueur de sa pose et de ses proportions.",
+    "author": "Andrée Putman"
+  },
+  {
+    "id": "jean-michel-frank",
+    "category": "culture",
+    "title": "Jean-Michel Frank, le luxe du pauvre",
+    "teaser": "Dans les années 1930, Jean-Michel Frank habille les salons parisiens de paille, de parchemin et de gypse.",
+    "body": "Décorateur parisien des années 1920-1930, Jean-Michel Frank invente un minimalisme luxueux : volumes simples, couleurs neutres, mais matériaux inattendus.\n\nIl recouvre les murs de marqueterie de paille, les meubles de parchemin ou de galuchat, utilise le gypse, le mica, le cuir. On parle de « luxe pauvre » : des formes dépouillées, mais un travail artisanal extraordinaire.\n\nSon salon pour le vicomte et la vicomtesse de Noailles à Paris reste l'un des intérieurs les plus influents du siècle.",
+    "takeaway": "Le « quiet luxury » d'aujourd'hui doit beaucoup à Jean-Michel Frank : la richesse est dans la matière, pas dans le décor.",
+    "author": "Jean-Michel Frank"
+  },
+  {
+    "id": "iris-apfel",
+    "category": "citation",
+    "title": "« More is more and less is a bore »",
+    "teaser": "« More is more and less is a bore » : la devise maximaliste d'Iris Apfel, décoratrice et icône de mode.",
+    "body": "Avant de devenir une icône de style à plus de 90 ans, Iris Apfel était décoratrice d'intérieur. Avec son mari Carl, elle fonde en 1950 Old World Weavers, une entreprise de reproduction de textiles anciens.\n\nLeur maison travaille pour de nombreuses restaurations, dont des projets à la Maison-Blanche sous plusieurs présidences.\n\nSa devise, clin d'œil au « Less is more » de Mies, résume l'esprit maximaliste : superposer motifs, couleurs et objets chinés avec assurance.",
+    "takeaway": "Le maximalisme réussi a toujours un fil conducteur : une palette, une époque ou un motif qui revient.",
+    "author": "Iris Apfel"
+  },
+  {
+    "id": "billy-baldwin",
+    "category": "citation",
+    "title": "Être fidèle à son propre goût",
+    "teaser": "« Sois fidèle à ton propre goût : rien de ce que tu aimes vraiment n'est jamais démodé. » — Billy Baldwin",
+    "body": "Billy Baldwin (1903–1983) est l'un des décorateurs américains les plus influents du XXe siècle. Il a notamment travaillé pour Jacqueline Kennedy Onassis, Cole Porter ou Diana Vreeland.\n\nSon style mêlait simplicité, coton blanc, laque, rotin et bibliothèques intégrées. Il est connu pour sa chaise pantoufle (slipper chair) et ses bibliothèques en laiton.\n\nCette phrase, souvent citée, rappelle qu'un intérieur réussi reflète la personnalité de ses habitants plutôt que les tendances du moment.",
+    "takeaway": "Aide tes clients à identifier les objets qu'ils aiment depuis toujours : ce sont eux qui ancrent un projet dans le temps.",
+    "author": "Billy Baldwin"
+  },
+  {
+    "id": "frank-lloyd-wright-vines",
+    "category": "citation",
+    "title": "Planter de la vigne vierge",
+    "teaser": "« Un médecin peut enterrer ses erreurs, un architecte ne peut que conseiller de planter de la vigne. » — F. L. Wright",
+    "body": "Frank Lloyd Wright, l'architecte de la Fallingwater et du Guggenheim de New York, avait un humour féroce. Cette phrase rappelle qu'une erreur de conception, elle, reste visible pendant des décennies.\n\nWright concevait souvent tout : maison, meubles, vitraux, luminaires, et parfois même la vaisselle. Il voulait une « œuvre d'art totale » cohérente jusque dans le moindre détail.\n\nSa Fallingwater (1935-1939), construite au-dessus d'une cascade en Pennsylvanie, illustre son « architecture organique » : un bâtiment en harmonie avec son site.",
+    "takeaway": "Les choix structurels (cloisons, électricité, plomberie) se valident deux fois : ils sont bien plus difficiles à corriger qu'une couleur.",
+    "author": "Frank Lloyd Wright"
+  },
+  {
+    "id": "dieter-rams-10",
+    "category": "citation",
+    "title": "« Weniger, aber besser »",
+    "teaser": "« Moins, mais mieux » : Dieter Rams a résumé sa philosophie en 10 principes du bon design.",
+    "body": "Designer chez Braun pendant plus de 40 ans, Dieter Rams a formulé dans les années 1970-1980 dix principes. Un bon design est : innovant, utile, esthétique, compréhensible, discret, honnête, durable, précis jusque dans le détail, respectueux de l'environnement, et aussi peu design que possible.\n\nSa devise « Weniger, aber besser » (moins, mais mieux) nuance le « Less is more » : il ne s'agit pas de faire moins, mais de faire mieux avec moins.\n\nSon étagère modulaire 606 pour Vitsœ, dessinée en 1960, est toujours produite et compatible avec les modules d'origine.",
+    "takeaway": "Avant d'ajouter un objet dans un projet, demande-toi s'il est « honnête » : fait-il vraiment ce qu'il prétend faire ?",
+    "author": "Dieter Rams"
+  },
+  {
+    "id": "regle-60-30-10",
+    "category": "technique",
+    "title": "La règle du 60-30-10",
+    "teaser": "60 % de couleur dominante, 30 % de secondaire, 10 % d'accent : la règle la plus simple pour une palette équilibrée.",
+    "body": "Cette règle classique de décoration répartit les couleurs d'une pièce ainsi :\n\n• 60 % : la couleur dominante (murs, grands tapis, gros meubles). Souvent un neutre.\n• 30 % : la couleur secondaire (rideaux, fauteuils, un mur d'accent, le linge de lit).\n• 10 % : la couleur d'accent (coussins, objets, art, luminaires).\n\nCe ratio fonctionne parce qu'il crée une hiérarchie claire : l'œil sait où se reposer et où être stimulé.\n\nC'est un point de départ, pas une loi : les designers la cassent volontiers, mais savoir la cadrer aide énormément en début de projet.",
+    "takeaway": "Pour tester une palette, fais une planche avec des échantillons découpés aux proportions 60/30/10.",
+    "author": null
+  },
+  {
+    "id": "eclairage-3-couches",
+    "category": "technique",
+    "title": "Les 3 couches de lumière",
+    "teaser": "Une pièce bien éclairée combine toujours 3 types de lumière : d'ambiance, fonctionnelle et d'accentuation.",
+    "body": "Les éclairagistes distinguent trois couches :\n\n• L'éclairage d'ambiance (général) : il permet de circuler et de voir l'ensemble. Plafonnier, spots encastrés, corniches lumineuses.\n• L'éclairage fonctionnel (de tâche) : là où l'on lit, cuisine, se maquille. Lampe de bureau, réglette sous meuble haut, applique de miroir.\n• L'éclairage d'accentuation : il met en valeur une œuvre, une matière, une niche. Spots orientables, rubans LED, lampes d'appoint.\n\nUne pièce qui ne repose que sur un plafonnier paraît plate et peu accueillante. L'idéal est d'avoir plusieurs sources à différentes hauteurs, idéalement sur des circuits séparés ou avec variateurs.",
+    "takeaway": "Vise au moins 3 sources lumineuses par pièce de vie, à 3 hauteurs différentes.",
+    "author": null
+  },
+  {
+    "id": "kelvin-irc",
+    "category": "technique",
+    "title": "Kelvins et IRC : les deux chiffres à lire",
+    "teaser": "2700 K pour un salon chaleureux, IRC ≥ 90 pour des couleurs fidèles : deux chiffres qui changent tout.",
+    "body": "La température de couleur se mesure en kelvins (K) :\n• 2700 K : blanc chaud, proche de l'ampoule à incandescence. Idéal pour salon et chambre.\n• 3000 K : blanc chaud neutre, polyvalent (cuisine, salle de bains).\n• 4000 K et plus : blanc neutre à froid, plutôt pour bureaux ou zones de travail.\n\nL'IRC (indice de rendu des couleurs, ou CRI) indique la fidélité des couleurs sous la lumière, sur 100. Un IRC de 80 est courant mais peut ternir les couleurs ; viser 90 ou plus fait une vraie différence sur les teintes de peinture, le bois et les carnations.\n\nMélanger des températures différentes dans une même pièce donne souvent un effet « bricolé ».",
+    "takeaway": "Garde une température de couleur homogène par pièce et choisis un IRC ≥ 90 dans les pièces de vie.",
+    "author": null
+  },
+  {
+    "id": "tapis-taille",
+    "category": "technique",
+    "title": "La bonne taille de tapis",
+    "teaser": "L'erreur la plus fréquente en déco : un tapis trop petit. Les pieds avant des assises doivent être dessus.",
+    "body": "Un tapis trop petit « flotte » au milieu de la pièce et la fait paraître plus petite. Quelques repères :\n\n• Salon : au minimum, les pieds avant du canapé et des fauteuils posés sur le tapis. Idéalement, il dépasse le canapé de 15 à 20 cm de chaque côté.\n• Salle à manger : le tapis doit dépasser la table d'environ 60 cm de chaque côté, pour que les chaises restent dessus même reculées.\n• Chambre : il dépasse le lit d'au moins 50 à 60 cm sur les côtés, pour poser les pieds dessus au lever.\n\nEn cas de doute, prends la taille au-dessus.",
+    "takeaway": "Délimite le tapis au sol avec du ruban de masquage avant de l'acheter pour visualiser sa taille réelle.",
+    "author": null
+  },
+  {
+    "id": "hauteur-tableaux",
+    "category": "technique",
+    "title": "À quelle hauteur accrocher un tableau ?",
+    "teaser": "Le centre d'un tableau se place autour de 145-150 cm du sol : c'est la hauteur des musées.",
+    "body": "La plupart des gens accrochent leurs tableaux trop haut. La règle des galeries : le centre de l'œuvre se place à environ 145-150 cm du sol, soit à peu près la hauteur des yeux d'un adulte.\n\nAu-dessus d'un meuble (canapé, console, buffet), laisse environ 15 à 25 cm entre le haut du meuble et le bas du cadre, pour que les deux forment un ensemble.\n\nPour une composition de plusieurs cadres, considère l'ensemble comme une seule œuvre : c'est le centre de la composition qui se place à 145-150 cm.",
+    "takeaway": "Découpe des gabarits en papier kraft à la taille des cadres et scotche-les au mur avant de percer.",
+    "author": null
+  },
+  {
+    "id": "rideaux-haut-large",
+    "category": "astuce",
+    "title": "Rideaux : haut et large",
+    "teaser": "Pose ta tringle à rideaux plus haut et plus large que la fenêtre : la pièce paraît instantanément plus grande.",
+    "body": "C'est l'une des astuces les plus utilisées par les décorateurs.\n\n• En hauteur : place la tringle à mi-chemin entre le haut de la fenêtre et le plafond, voire juste sous le plafond. Le regard monte et la hauteur sous plafond semble augmenter.\n• En largeur : dépasse la fenêtre de 15 à 30 cm de chaque côté. Rideaux ouverts, ils couvrent le mur et non la vitre, ce qui laisse entrer un maximum de lumière et donne l'impression d'une fenêtre plus large.\n• En longueur : les rideaux doivent effleurer le sol (ou casser légèrement dessus pour un effet plus romantique). Des rideaux qui s'arrêtent au-dessus du sol paraissent trop courts.",
+    "takeaway": "Haut, large, jusqu'au sol : la règle des trois pour des rideaux qui agrandissent la pièce.",
+    "author": null
+  },
+  {
+    "id": "table-basse",
+    "category": "technique",
+    "title": "Les mesures de la table basse",
+    "teaser": "Table basse : environ 2/3 de la longueur du canapé et 40 à 45 cm de distance pour poser son verre sans se lever.",
+    "body": "Quelques repères éprouvés pour un salon confortable :\n\n• Longueur : environ deux tiers de la longueur du canapé.\n• Distance : 40 à 45 cm entre le canapé et la table basse, assez pour passer les jambes, assez près pour y poser un verre.\n• Hauteur : à peu près la hauteur de l'assise du canapé, ou légèrement en dessous.\n• Circulation : prévois idéalement 80 à 90 cm pour les passages principaux dans la pièce.\n\nDans un petit salon, une table ronde ou ovale évite les angles dans les zones de passage.",
+    "takeaway": "Note toujours la hauteur d'assise du canapé client : elle détermine la hauteur de la table basse.",
+    "author": null
+  },
+  {
+    "id": "triangle-activite",
+    "category": "technique",
+    "title": "Le triangle d'activité en cuisine",
+    "teaser": "Évier, plaque, réfrigérateur : le « triangle d'activité » guide l'aménagement des cuisines depuis les années 1940.",
+    "body": "Développé aux États-Unis dans les années 1940, le principe du triangle d'activité relie les trois postes les plus utilisés : le froid (réfrigérateur), le lavage (évier) et la cuisson (plaques).\n\nIdée : ces trois points doivent être assez proches pour limiter les pas, sans être collés. On cite souvent un périmètre total d'environ 4 à 8 mètres, aucun côté ne devant être traversé par un passage principal.\n\nAujourd'hui, on raisonne plutôt en « zones » (stockage, préparation, cuisson, lavage, rangement) dans l'ordre du geste, mais le triangle reste un excellent test pour une petite cuisine.",
+    "takeaway": "Le plan de travail le plus précieux est celui entre l'évier et la plaque : c'est là qu'on prépare.",
+    "author": null
+  },
+  {
+    "id": "chevron-hongrie",
+    "category": "technique",
+    "title": "Point de Hongrie ou bâtons rompus ?",
+    "teaser": "Point de Hongrie = lames coupées en biais (chevron). Bâtons rompus = lames rectangulaires (herringbone).",
+    "body": "Deux parquets classiques souvent confondus :\n\n• Bâtons rompus : les lames sont rectangulaires, coupées droit. Elles s'assemblent en quinconce, l'extrémité d'une lame venant buter contre le flanc de la suivante. En anglais : herringbone (arête de hareng).\n• Point de Hongrie : les lames sont coupées en biais aux extrémités (souvent à 45° ou 60°). Elles se rejoignent bout à bout et forment une ligne en zigzag continue. En anglais : chevron.\n\nLe point de Hongrie est typique des appartements bourgeois et haussmanniens ; les bâtons rompus, plus anciens, sont présents dès le XVIIe siècle.",
+    "takeaway": "Astuce mnémotechnique : au point de Hongrie, les pointes forment des flèches nettes ; aux bâtons rompus, les lames « se cognent ».",
+    "author": null
+  },
+  {
+    "id": "terrazzo",
+    "category": "culture",
+    "title": "Le terrazzo, une idée de récup'",
+    "teaser": "Le terrazzo est né à Venise : les ouvriers réutilisaient les chutes de marbre pour faire leurs propres sols.",
+    "body": "Le terrazzo (« terrasse » en italien) apparaît dans la région de Venise il y a plusieurs siècles. Les artisans récupèrent les éclats de marbre des chantiers de palais, les noient dans un mortier, puis poncent la surface pour obtenir un sol lisse et brillant.\n\nC'est donc à l'origine un matériau d'économie circulaire. Le terrazzo a connu un grand succès dans l'architecture moderniste, puis un retour spectaculaire dans les années 2010, en sols, plans de travail, carreaux et même objets.\n\nAujourd'hui, on trouve des terrazzos intégrant verre recyclé, coquillages ou brique.",
+    "takeaway": "Le terrazzo est très résistant mais poreux : prévois un traitement de surface, surtout en cuisine.",
+    "author": null
+  },
+  {
+    "id": "tadelakt",
+    "category": "technique",
+    "title": "Le tadelakt, un enduit savonné",
+    "teaser": "Le tadelakt marocain devient étanche grâce à… du savon noir appliqué et lustré avec un galet.",
+    "body": "Originaire de la région de Marrakech, le tadelakt est un enduit à la chaux traditionnellement utilisé dans les hammams.\n\nAprès application, l'artisan le serre et le lustre avec un galet, puis le traite au savon noir. Une réaction entre la chaux et le savon le rend imperméable à l'eau, avec un aspect satiné et doux au toucher, sans joints.\n\nC'est pour cela qu'il est très apprécié dans les salles de bains contemporaines, pour les douches à l'italienne ou les vasques. Sa pose demande un vrai savoir-faire : c'est un travail d'artisan.",
+    "takeaway": "Le tadelakt nécessite un entretien au savon noir régulier : à expliquer au client avant de le proposer.",
+    "author": null
+  },
+  {
+    "id": "wabi-sabi",
+    "category": "culture",
+    "title": "Wabi-sabi : la beauté de l'imparfait",
+    "teaser": "Le wabi-sabi japonais célèbre l'imperfection, l'usure et l'éphémère. Une philosophie avant d'être un style.",
+    "body": "Issu de l'esthétique liée au bouddhisme zen et à la cérémonie du thé, le wabi-sabi valorise ce qui est simple, modeste, imparfait et marqué par le temps.\n\nEn intérieur, cela se traduit par : des matières brutes et naturelles (bois non traité, lin froissé, argile, enduits à la chaux), des céramiques faites main aux formes irrégulières, une palette terreuse et une certaine sobriété.\n\nLe kintsugi, l'art de réparer une céramique cassée à la laque et à la poudre d'or, en est une expression célèbre : la cicatrice devient une beauté.",
+    "takeaway": "Une patine, une fissure réparée, un bois usé racontent une histoire : ne cherche pas toujours à tout remplacer par du neuf.",
+    "author": null
+  },
+  {
+    "id": "hygge",
+    "category": "culture",
+    "title": "Hygge, plus qu'un plaid",
+    "teaser": "Le hygge danois désigne un sentiment de confort et de convivialité, pas une liste d'objets à acheter.",
+    "body": "Au Danemark, le hygge (à prononcer à peu près « hu-gueu ») est un état d'esprit : se sentir bien, au chaud, en confiance, souvent en compagnie de proches.\n\nEn décoration, il se traduit par : une lumière douce et basse (les Danois sont parmi les plus grands consommateurs de bougies d'Europe), des matières chaleureuses (laine, bois, céramique), des coins cocooning pour lire ou discuter.\n\nLe design scandinave (Arne Jacobsen, Hans Wegner, Poul Henningsen…) est né en partie de cette culture : des intérieurs pensés pour les longs hivers sombres.",
+    "takeaway": "Le hygge passe surtout par la lumière : remplace un éclairage zénithal par plusieurs lampes basses et chaudes.",
+    "author": null
+  },
+  {
+    "id": "ph-lamp",
+    "category": "culture",
+    "title": "Une lampe pour ne jamais être ébloui",
+    "teaser": "La lampe PH de Poul Henningsen est conçue pour que l'on ne voie jamais l'ampoule nue.",
+    "body": "Dans les années 1920, l'arrivée de l'ampoule électrique crée une lumière jugée agressive. Le designer danois Poul Henningsen se donne pour mission de la rendre douce.\n\nSes lampes PH (dès 1925-1926) utilisent plusieurs abat-jour superposés, calculés pour diriger la lumière, la diffuser et masquer complètement la source, quel que soit l'angle de vue. Sa célèbre suspension PH Artichoke (1958) pousse le principe à l'extrême avec ses dizaines de « feuilles ».\n\nC'est l'un des fondements de l'éclairage scandinave : une lumière agréable compte plus que la puissance.",
+    "takeaway": "Teste toujours une suspension en t'asseyant : si tu vois l'ampoule depuis le canapé ou la table, c'est éblouissant.",
+    "author": "Poul Henningsen"
+  },
+  {
+    "id": "pantone-annee",
+    "category": "actualite",
+    "title": "La Couleur de l'année Pantone",
+    "teaser": "Chaque mois de décembre, Pantone dévoile sa « Couleur de l'année ». Une tradition qui dure depuis l'an 2000.",
+    "body": "Depuis 2000 (et un premier choix, Cerulean, un bleu ciel), l'institut Pantone annonce chaque année en décembre une couleur censée refléter l'air du temps pour l'année suivante.\n\nLe choix est fait après des mois d'observation des tendances en mode, art, design, technologie et voyages. Il influence ensuite les collections de textiles, d'objets et de peintures.\n\nPour un architecte d'intérieur, c'est surtout un indicateur de tendance : rarement une couleur à poser sur tous les murs, mais une bonne piste pour les accents, textiles et accessoires.",
+    "takeaway": "Utilise la couleur de l'année en 10 % d'accent (cf. règle 60-30-10) : elle se renouvelle facilement.",
+    "author": null
+  },
+  {
+    "id": "salone-milano",
+    "category": "actualite",
+    "title": "Le rendez-vous d'avril : Milan",
+    "teaser": "Chaque printemps, le Salone del Mobile de Milan est LE rendez-vous mondial du design et du mobilier.",
+    "body": "Créé en 1961, le Salone del Mobile de Milan se tient chaque année au printemps (généralement en avril). C'est le plus grand salon mondial du mobilier et du design.\n\nAutour du salon officiel, la Milan Design Week (le « Fuorisalone ») transforme toute la ville : installations dans des palais, showrooms, cours intérieures, quartier de Brera, Tortona…\n\nC'est là que les grands éditeurs (Cassina, B&B Italia, Kartell, Vitra, etc.) présentent leurs nouveautés, et que se dessinent souvent les tendances des années suivantes.",
+    "takeaway": "Même sans y aller, suivre les comptes des éditeurs pendant la Design Week donne une bonne lecture des tendances.",
+    "author": null
+  },
+  {
+    "id": "maison-objet",
+    "category": "actualite",
+    "title": "Maison&Objet, deux fois par an",
+    "teaser": "Maison&Objet, le grand salon parisien de la décoration, a lieu chaque année en janvier et en septembre.",
+    "body": "Organisé à Paris Nord Villepinte depuis 1995, Maison&Objet réunit deux fois par an (en janvier et en septembre) des milliers d'exposants : mobilier, luminaires, textiles, art de la table, objets.\n\nChaque édition met en avant un « Designer de l'année » et des thèmes de tendances, avec des espaces d'inspiration conçus par des designers invités.\n\nEn parallèle, la Paris Design Week investit galeries et boutiques de la capitale en septembre.",
+    "takeaway": "Les salons pros sont parfaits pour trouver de nouveaux fournisseurs et éditeurs à proposer aux clients.",
+    "author": null
+  },
+  {
+    "id": "japandi",
+    "category": "actualite",
+    "title": "Le Japandi, tendance durable",
+    "teaser": "Fusion du design japonais et scandinave, le Japandi s'est imposé comme l'une des tendances les plus durables.",
+    "body": "Le Japandi associe la chaleur et le confort scandinaves à la sobriété et au raffinement japonais.\n\nSes codes : palette neutre et terreuse (beige, sable, gris chaud, touches de noir), bois clairs et foncés mêlés, lignes basses et épurées, matières naturelles (lin, papier, bambou, céramique), peu d'objets mais choisis avec soin.\n\nSa longévité tient à ce qu'il s'appuie sur deux traditions anciennes et compatibles : le fonctionnalisme nordique et l'esthétique zen.",
+    "takeaway": "Pour éviter l'effet « catalogue », ajoute toujours un élément vraiment artisanal ou ancien à un intérieur Japandi.",
+    "author": null
+  },
+  {
+    "id": "un-objet-noir",
+    "category": "astuce",
+    "title": "Une touche de noir dans chaque pièce",
+    "teaser": "Astuce très répandue chez les décorateurs : ajouter une touche de noir dans chaque pièce pour l'ancrer.",
+    "body": "Une pièce entièrement claire peut paraître fade ou flotter visuellement. Une petite touche de noir (un pied de lampe, un cadre, une poignée, une chaise, un vase) donne de la profondeur et structure l'espace.\n\nLe noir agit comme la ponctuation d'une phrase : il aide l'œil à se poser.\n\nCette astuce circule chez de nombreux décorateurs. Elle fonctionne aussi avec un bronze très foncé ou un bleu nuit si le noir pur semble trop dur.",
+    "takeaway": "Regarde une photo de la pièce en noir et blanc : si tout est gris moyen, il manque du contraste.",
+    "author": null
+  },
+  {
+    "id": "regle-impairs",
+    "category": "astuce",
+    "title": "La règle des impairs",
+    "teaser": "Regrouper les objets par 3 ou 5 plutôt que par 2 ou 4 rend une composition plus naturelle.",
+    "body": "Sur une console, une étagère ou une table basse, les compositions en nombre impair (3, 5) paraissent plus dynamiques et moins figées que les paires.\n\nPour réussir un trio d'objets :\n• Varie les hauteurs (un grand, un moyen, un bas), en formant un triangle.\n• Varie les formes (vertical, rond, horizontal).\n• Garde un point commun (couleur, matière ou style) pour la cohérence.\n\nLa symétrie (deux lampes identiques de part et d'autre d'un buffet) reste très élégante dans un esprit classique : l'impair est surtout utile pour les petits objets.",
+    "takeaway": "Pense « grand, moyen, petit » et superpose légèrement les objets pour créer de la profondeur.",
+    "author": null
+  },
+  {
+    "id": "peinture-plafond",
+    "category": "astuce",
+    "title": "La « cinquième façade » : le plafond",
+    "teaser": "Les décorateurs appellent souvent le plafond la cinquième façade. Le peindre change totalement une pièce.",
+    "body": "Le plafond est presque toujours laissé blanc, alors qu'il représente une grande surface.\n\nQuelques effets possibles :\n• Plafond plus foncé que les murs : il descend visuellement et crée une atmosphère enveloppante, parfait pour une chambre ou une salle à manger.\n• Plafond dans la même couleur que les murs (« color drenching ») : les angles disparaissent, la pièce paraît plus haute et plus enveloppante à la fois.\n• Plafond légèrement teinté (un blanc rosé, un bleu très pâle) : il réchauffe ou rafraîchit subtilement la lumière.\n\nEn finition, le mat est conseillé pour masquer les défauts.",
+    "takeaway": "Essaie le « color drenching » (murs, plinthes, portes et plafond d'une même teinte) pour un effet très contemporain.",
+    "author": null
+  },
+  {
+    "id": "lrv",
+    "category": "technique",
+    "title": "Le LRV, le chiffre caché des peintures",
+    "teaser": "Le LRV indique combien de lumière une peinture réfléchit, de 0 (noir) à 100 (blanc pur).",
+    "body": "Le LRV (Light Reflectance Value, ou coefficient de réflexion lumineuse) est un chiffre de 0 à 100 que beaucoup de fabricants indiquent sur leurs nuanciers.\n\n• Au-dessus de 70 environ : couleurs très claires, qui renvoient beaucoup de lumière.\n• Autour de 50 : couleurs moyennes.\n• En dessous de 20 : couleurs sombres, qui absorbent la lumière.\n\nC'est très utile pour une pièce peu lumineuse : on peut choisir une couleur avec du caractère mais un LRV encore assez élevé. Le LRV sert aussi en accessibilité, pour garantir un contraste suffisant entre murs, sols et portes pour les personnes malvoyantes.",
+    "takeaway": "Dans une pièce orientée au nord, privilégie des teintes chaudes avec un LRV élevé.",
+    "author": null
+  },
+  {
+    "id": "orientation-lumiere",
+    "category": "conseil",
+    "title": "Choisir sa couleur selon l'orientation",
+    "teaser": "Une même peinture change totalement selon que la pièce est orientée au nord ou au sud.",
+    "body": "La lumière naturelle n'a pas la même couleur selon l'orientation (repères valables dans l'hémisphère nord) :\n\n• Nord : lumière froide, bleutée et stable. Les couleurs froides y paraissent tristes ; privilégie des teintes chaudes (beiges rosés, ocres, terracotta, blancs crème).\n• Sud : lumière chaude et intense. Presque toutes les couleurs fonctionnent ; les teintes froides apportent de la fraîcheur.\n• Est : lumière chaude le matin, plus froide l'après-midi.\n• Ouest : lumière douce le matin, très chaude et dorée en fin de journée.\n\nC'est pour ça qu'un échantillon ne se juge jamais en magasin.",
+    "takeaway": "Peins de grands échantillons (au moins A3) sur plusieurs murs et observe-les le matin, l'après-midi et le soir.",
+    "author": null
+  },
+  {
+    "id": "plinthes-portes",
+    "category": "conseil",
+    "title": "Peindre plinthes et portes comme les murs",
+    "teaser": "Peindre les boiseries de la même couleur que les murs agrandit visuellement une pièce.",
+    "body": "Dans beaucoup d'intérieurs, les plinthes, encadrements et portes sont peints en blanc par habitude. Résultat : ils découpent les murs en morceaux.\n\nLes peindre dans la même teinte que les murs (dans une finition un peu plus satinée, plus résistante) crée une continuité qui agrandit l'espace et donne un aspect très « architecte ».\n\nÀ l'inverse, peindre les boiseries dans une teinte plus foncée ou contrastée les met en valeur : une option intéressante dans les intérieurs anciens aux moulures remarquables.",
+    "takeaway": "Même teinte, finition différente : mat pour les murs, satiné pour les boiseries.",
+    "author": null
+  },
+  {
+    "id": "moodboard",
+    "category": "conseil",
+    "title": "Le moodboard matières avant tout",
+    "teaser": "Avant de choisir les meubles, assemble un moodboard avec de vrais échantillons de matières.",
+    "body": "Un moodboard numérique est utile, mais un intérieur se vit avec les mains et à la lumière réelle. Les designers travaillent souvent avec une planche physique :\n\n• Échantillons de sol (bois, pierre, carrelage).\n• Nuances de peinture.\n• Tissus (rideaux, canapé, coussins).\n• Métaux (poignées, robinetterie, luminaires).\n\nPose-les ensemble, à plat, dans la pièce concernée, et observe-les à différents moments de la journée. Les associations qui fonctionnent à l'écran ne fonctionnent pas toujours en vrai.",
+    "takeaway": "Dans ta planche, respecte les proportions : un grand échantillon pour le sol, un petit pour les accents.",
+    "author": null
+  },
+  {
+    "id": "metaux-mix",
+    "category": "conseil",
+    "title": "Peut-on mélanger les métaux ?",
+    "teaser": "Oui, on peut mélanger laiton, chrome et noir… à condition de suivre quelques règles simples.",
+    "body": "Mélanger les finitions métalliques donne un intérieur plus riche et moins « tout sorti du même catalogue ». Quelques règles :\n\n• Limite-toi à 2, voire 3 finitions par pièce.\n• Choisis un métal dominant (par exemple le laiton) et un métal secondaire (par exemple le noir mat).\n• Répète chaque métal au moins deux fois dans la pièce pour qu'il paraisse voulu.\n• Harmonise les températures : métaux chauds (laiton, cuivre, bronze) et froids (chrome, nickel, inox) peuvent cohabiter, mais avec un fil conducteur.\n\nEn salle de bains, robinetterie et accessoires d'une même zone gagnent à être identiques.",
+    "takeaway": "Règle simple : un métal dominant, un secondaire, chacun répété au moins deux fois.",
+    "author": null
+  },
+  {
+    "id": "pieds-meubles",
+    "category": "astuce",
+    "title": "Montrer les pieds des meubles",
+    "teaser": "Dans un petit espace, choisis des meubles sur pieds : voir le sol dessous agrandit visuellement la pièce.",
+    "body": "Quand l'œil voit le sol continuer sous un canapé, un buffet ou une baignoire, il perçoit plus de surface. Les meubles posés directement au sol, eux, « coupent » l'espace.\n\nC'est pourquoi le mobilier mid-century, souvent haut sur pieds fins, fonctionne si bien dans les appartements compacts.\n\nMême principe pour les meubles suspendus (vasques, meubles TV, chevets) : ils libèrent le sol, facilitent le ménage et allègent la pièce.",
+    "takeaway": "Dans un petit salon, vise au moins un canapé ou un meuble principal posé sur pieds apparents.",
+    "author": null
+  },
+  {
+    "id": "sejour-zones",
+    "category": "conseil",
+    "title": "Zoner un espace ouvert",
+    "teaser": "Dans une pièce de vie ouverte, tapis, luminaires et dos de canapé suffisent à créer des zones distinctes.",
+    "body": "Les espaces ouverts (cuisine + séjour + salle à manger) manquent souvent de structure. Sans cloison, on peut zoner avec :\n\n• Les tapis : un tapis par zone, qui délimite le salon et la salle à manger.\n• Les luminaires : une suspension au-dessus de la table, un lampadaire dans le coin lecture.\n• Le mobilier : un canapé dos à la cuisine crée une frontière naturelle ; une console derrière renforce l'effet.\n• Les plafonds et les sols : un changement de revêtement ou un faux plafond localisé.\n• Les couleurs : un mur ou un soubassement de couleur pour une zone précise.\n\nL'objectif : que chaque usage ait son « territoire » tout en gardant la fluidité.",
+    "takeaway": "Une suspension centrée au-dessus de la table à manger suffit souvent à créer une vraie « pièce » dans la pièce.",
+    "author": null
+  },
+  {
+    "id": "eames-besoin",
+    "category": "citation",
+    "title": "Reconnaître le besoin",
+    "teaser": "« Reconnaître le besoin est la condition première du design. » — Charles Eames",
+    "body": "Charles Eames a répété cette idée dans plusieurs entretiens : avant de dessiner, il faut comprendre précisément le problème à résoudre.\n\nPour un architecte d'intérieur, cela veut dire que l'entretien avec le client est un outil de conception à part entière : comment vit-il, que range-t-il, reçoit-il souvent, a-t-il des enfants ou des animaux, télétravaille-t-il ?\n\nLes Eames eux-mêmes ont passé leur vie à observer les usages, que ce soit pour des chaises, des films, des expositions ou des jouets.",
+    "takeaway": "Prépare un questionnaire d'usages précis pour chaque nouveau client : c'est la vraie base du projet.",
+    "author": "Charles Eames"
+  },
+  {
+    "id": "vitrines-stockage",
+    "category": "astuce",
+    "title": "Le rangement de 80 / 20",
+    "teaser": "Astuce de pro : 80 % de rangements fermés, 20 % ouverts pour exposer. L'intérieur reste calme et personnel.",
+    "body": "Les rangements ouverts (étagères, niches) sont beaux sur les photos mais se remplissent vite et accumulent la poussière. Les rangements entièrement fermés, eux, peuvent rendre une pièce froide.\n\nUn bon équilibre, souvent recommandé par les décorateurs : environ 80 % de rangements fermés pour le quotidien, et 20 % ouverts pour exposer livres, céramiques et objets qui racontent quelque chose.\n\nDans une cuisine, par exemple : des meubles hauts fermés et une seule étagère ouverte pour la vaisselle préférée.",
+    "takeaway": "Les rangements ouverts doivent être « éditables » : ce qu'on y pose doit pouvoir être exposé en permanence.",
+    "author": null
+  },
+  {
+    "id": "klein-ikb",
+    "category": "culture",
+    "title": "Un bleu qui porte un nom",
+    "teaser": "Yves Klein a mis au point son propre bleu, l'IKB, et en a déposé la formule en 1960.",
+    "body": "Fasciné par la profondeur du pigment bleu outremer, Yves Klein cherche un liant qui ne ternisse pas sa couleur. Avec le marchand de couleurs Édouard Adam, il met au point un liant à base de résine synthétique qui préserve l'éclat du pigment pur.\n\nEn 1960, il dépose une enveloppe Soleau pour protéger sa formule : c'est l'IKB, International Klein Blue.\n\nCe bleu intense, presque électrique, inspire encore les designers : en mur d'accent, sur un meuble laqué ou un textile, il agit comme une œuvre d'art à lui seul.",
+    "takeaway": "Une couleur très saturée fonctionne mieux sur une petite surface ou un objet bien choisi que sur tous les murs.",
+    "author": "Yves Klein"
+  },
+  {
+    "id": "mobilier-national",
+    "category": "culture",
+    "title": "Le Mobilier national, 400 ans de meubles",
+    "teaser": "Le Mobilier national, héritier du Garde-Meuble de la Couronne, conserve des dizaines de milliers d'objets.",
+    "body": "Héritier du Garde-Meuble de la Couronne créé au XVIIe siècle, le Mobilier national meuble aujourd'hui les palais de la République, les ministères et les ambassades.\n\nIl conserve des collections immenses de meubles, tapisseries, tapis et objets, du XVIIe siècle à nos jours. Il gère aussi des manufactures historiques comme les Gobelins, Beauvais et la Savonnerie.\n\nSurtout, il continue de commander du mobilier contemporain à des designers, via son atelier de recherche et de création (l'ARC), fondé en 1964.",
+    "takeaway": "La Galerie des Gobelins, à Paris, accueille régulièrement des expositions : une belle sortie d'inspiration.",
+    "author": null
+  },
+  {
+    "id": "chaise-thonet-14",
+    "category": "histoire",
+    "title": "La chaise de bistrot vendue à des millions d'exemplaires",
+    "teaser": "La chaise n°14 de Thonet (1859) est faite de 6 pièces de bois courbé et 10 vis. Un best-seller absolu.",
+    "body": "Michael Thonet, ébéniste allemand installé à Vienne, met au point une technique pour courber le bois de hêtre à la vapeur.\n\nSa chaise n°14, lancée en 1859, est composée de seulement quelques éléments : six pièces de bois, dix vis et deux écrous. Démontée, elle se transporte à plat : 36 chaises tenaient dans une caisse d'un mètre cube. C'est l'ancêtre du meuble en kit.\n\nElle s'est vendue à des dizaines de millions d'exemplaires et équipe encore les bistrots du monde entier. Le Corbusier disait l'admirer pour son élégance et son honnêteté.",
+    "takeaway": "Le cannage d'origine de la n°14 est réparable : une chaise Thonet chinée se restaure facilement.",
+    "author": "Michael Thonet"
+  },
+  {
+    "id": "couleur-echantillon",
+    "category": "conseil",
+    "title": "Ne jamais choisir une couleur sur un nuancier",
+    "teaser": "Une couleur paraît toujours plus foncée et plus saturée au mur que sur un petit échantillon de nuancier.",
+    "body": "C'est un phénomène bien connu des coloristes : sur une grande surface, une couleur paraît plus intense que sur une petite pastille. Les murs se reflètent aussi entre eux, ce qui amplifie la teinte dans les angles.\n\nLes réflexes des pros :\n• Peindre de grands échantillons (au moins 50 × 50 cm, ou sur une feuille A3 qu'on déplace).\n• Les placer sur plusieurs murs, loin des autres couleurs fortes.\n• Les observer à différents moments de la journée et à la lumière artificielle du soir.\n• En cas de doute entre deux teintes, choisir la plus claire et la plus « grisée ».",
+    "takeaway": "Une teinte qui paraît un peu trop terne sur le nuancier sera souvent parfaite au mur.",
+    "author": null
+  },
+  {
+    "id": "deco-entree",
+    "category": "conseil",
+    "title": "L'entrée donne le ton",
+    "teaser": "L'entrée est la première impression d'un intérieur : c'est souvent le meilleur endroit pour oser.",
+    "body": "Petite et peu utilisée en temps de vie, l'entrée est pourtant la première chose que l'on voit en arrivant. Elle annonce le style de toute la maison.\n\nParce qu'on n'y reste que quelques instants, on peut y oser davantage : un papier peint audacieux, une couleur profonde, un grand miroir ancien, un luminaire spectaculaire.\n\nCôté fonctionnel, elle doit accueillir : un endroit pour poser les clés, s'asseoir pour se déchausser, suspendre un manteau, et un miroir pour un dernier coup d'œil.",
+    "takeaway": "Check-list entrée : vide-poche, assise, patères, miroir, bonne lumière.",
+    "author": null
+  }
+]

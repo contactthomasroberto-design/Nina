@@ -1,0 +1,17 @@
+name: Notification du jour
+
+on:
+  schedule:
+    # 7h17 UTC = 8h17 à Paris en hiver (9h17 en été).
+    - cron: '17 7 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/notify.mjs

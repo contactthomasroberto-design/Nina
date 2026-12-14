@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nina · Carnet de design</title>
+  <meta name="description" content="Un fait de design d'intérieur par jour : histoire, culture, technique, astuces et paroles de grands designers.">
+  <meta name="theme-color" content="#f3ede3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Nina Design">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=DM+Sans:opsz,wght@9..40,400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-kicker" id="today-label"></span>
+      <h1>Le carnet de <em>Nina</em></h1>
+    </div>
+    <button class="icon-btn" id="open-notif" aria-label="Recevoir les notifications">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15L6 16Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+    </button>
+  </header>
+
+  <nav class="chips" id="chips" aria-label="Catégories"></nav>
+
+  <main>
+    <div class="deck" id="deck" aria-roledescription="carrousel"></div>
+    <div class="deck-foot">
+      <button class="nav-btn" id="prev" aria-label="Fait précédent">←</button>
+      <span class="counter" id="counter"></span>
+      <button class="nav-btn" id="next" aria-label="Fait suivant">→</button>
+    </div>
+    <p class="hint">Glisse pour découvrir les autres faits · touche une carte pour lire la suite</p>
+  </main>
+
+  <!-- Détail d'un fait -->
+  <section class="sheet" id="sheet" aria-modal="true" role="dialog" aria-labelledby="d-title" hidden>
+    <div class="sheet-bar">
+      <button class="icon-btn" id="close-sheet" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="sheet-actions">
+        <button class="icon-btn" id="fav-btn" aria-label="Ajouter aux favoris" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+        </button>
+        <button class="icon-btn" id="share-btn" aria-label="Partager">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5h14v-5"/></svg>
+        </button>
+      </div>
+    </div>
+    <article class="sheet-body" id="sheet-body">
+      <p class="d-cat" id="d-cat"></p>
+      <h2 id="d-title"></h2>
+      <p class="d-author" id="d-author"></p>
+      <p class="d-teaser" id="d-teaser"></p>
+      <div class="d-text" id="d-text"></div>
+      <aside class="d-take" id="d-take">
+        <span>À retenir</span>
+        <p id="d-take-text"></p>
+      </aside>
+      <div class="d-nav">
+        <button id="d-prev">← Précédent</button>
+        <button id="d-next">Suivant →</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- Réglage des notifications -->
+  <section class="sheet notif" id="notif" aria-modal="true" role="dialog" aria-labelledby="n-title" hidden>
+    <div class="sheet-bar">
+      <button class="icon-btn" id="close-notif" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <article class="sheet-body">
+      <p class="d-cat">Notifications</p>
+      <h2 id="n-title">Un fait chaque matin sur ton téléphone</h2>
+      <p class="d-teaser">Chaque jour vers 8 h, une notification t'envoie le fait du jour. Touche-la : l'app s'ouvre directement sur l'explication complète.</p>
+      <ol class="steps">
+        <li>
+          <strong>Installe l'app gratuite ntfy</strong>
+          <span>C'est elle qui reçoit les notifications, sans compte ni inscription.</span>
+          <div class="store-links">
+            <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a>
+            <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a>
+          </div>
+        </li>
+        <li>
+          <strong>Abonne-toi à ce sujet</strong>
+          <span>Dans ntfy, touche « + » puis colle ce nom :</span>
+          <div class="topic">
+            <code id="topic-name"></code>
+            <button id="copy-topic">Copier</button>
+          </div>
+        </li>
+        <li>
+          <strong>Ajoute ce carnet à ton écran d'accueil</strong>
+          <span>iPhone : bouton Partager → « Sur l'écran d'accueil ». Android : menu ⋮ → « Installer l'application ».</span>
+        </li>
+      </ol>
+      <button class="primary" id="test-notif">Envoyer une notification de test</button>
+      <p class="small" id="test-status" role="status"></p>
+    </article>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

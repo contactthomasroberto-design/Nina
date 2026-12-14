@@ -1,0 +1,9 @@
+{
+  "name": "nina-design-facts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "notify": "node scripts/notify.mjs",
+    "preview": "node scripts/notify.mjs --dry-run"
+  }
+}
