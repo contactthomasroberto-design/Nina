@@ -28,16 +28,24 @@
     </button>
   </header>
 
-  <nav class="chips" id="chips" aria-label="Catégories"></nav>
+  <div class="tabs" id="tabs" role="tablist">
+    <button class="tab" role="tab" data-view="facts" aria-selected="true">Faits</button>
+    <button class="tab" role="tab" data-view="news" aria-selected="false">Actus</button>
+  </div>
 
-  <main>
+  <main id="facts-view">
+    <nav class="chips" id="chips" aria-label="Catégories"></nav>
     <div class="deck" id="deck" aria-roledescription="carrousel"></div>
     <div class="deck-foot">
       <button class="nav-btn" id="prev" aria-label="Fait précédent">←</button>
       <span class="counter" id="counter"></span>
       <button class="nav-btn" id="next" aria-label="Fait suivant">→</button>
     </div>
-    <p class="hint">Glisse pour découvrir les autres faits · touche une carte pour lire la suite</p>
+    <p class="hint">Glisse pour découvrir les faits déjà débloqués · touche une carte pour lire la suite</p>
+  </main>
+
+  <main id="news-view" hidden>
+    <div class="news" id="news"></div>
   </main>
 
   <!-- Détail d'un fait -->
@@ -55,6 +63,10 @@
         </button>
       </div>
     </div>
+    <figure class="d-figure" id="d-figure" hidden>
+      <img id="d-img" alt="">
+      <figcaption id="d-credit"></figcaption>
+    </figure>
     <article class="sheet-body" id="sheet-body">
       <p class="d-cat" id="d-cat"></p>
       <h2 id="d-title"></h2>
@@ -65,6 +77,10 @@
         <span>À retenir</span>
         <p id="d-take-text"></p>
       </aside>
+      <section class="d-links" id="d-links" hidden>
+        <span>Pour aller plus loin</span>
+        <ul id="d-links-list"></ul>
+      </section>
       <div class="d-nav">
         <button id="d-prev">← Précédent</button>
         <button id="d-next">Suivant →</button>

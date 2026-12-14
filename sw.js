@@ -1,5 +1,5 @@
 // Service worker : l'app fonctionne hors ligne et se met à jour en arrière-plan.
-const CACHE = 'nina-v1';
+const CACHE = 'nina-v2';
 const ASSETS = ['./', 'index.html', 'style.css', 'app.js', 'daily.js', 'config.js', 'data/facts.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

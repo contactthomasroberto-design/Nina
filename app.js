@@ -1,4 +1,4 @@
-import { factOfTheDay } from './daily.js';
+import { unlockedFacts } from './daily.js';
 import { NTFY_SERVER, NTFY_TOPIC, SITE_URL } from './config.js';
 
 const CATEGORIES = {
@@ -18,17 +18,18 @@ const FILTERS = [
   ['astuce', 'Astuces'],
   ['conseil', 'Conseils'],
   ['citation', 'Citations'],
-  ['actualite', 'Tendances'],
+  ['actualite', 'Agenda'],
   ['fav', '♥ Favoris'],
 ];
 
 const $ = (id) => document.getElementById(id);
-const state = { order: [], today: null, filter: 'all', list: [], current: null };
+const state = { unlocked: [], byId: new Map(), tomorrow: null, today: null, total: 0, filter: 'all', list: [], current: null, view: 'facts', news: null };
 const favs = new Set(JSON.parse(localStorage.getItem('nina-favs') || '[]'));
 const saveFavs = () => localStorage.setItem('nina-favs', JSON.stringify([...favs]));
 
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const color = (cat) => `var(--c-${cat})`;
+const safeUrl = (u) => (/^https:\/\//.test(u || '') ? u : null);
 
 function toast(msg) {
   const t = $('toast');
@@ -42,10 +43,12 @@ function toast(msg) {
 async function load() {
   const res = await fetch('data/facts.json');
   const facts = await res.json();
-  const { fact, position, order } = factOfTheDay(facts);
-  // Le paquet commence au fait du jour, puis suit l'ordre des prochains jours.
-  state.order = [...order.slice(position), ...order.slice(0, position)];
-  state.today = fact.id;
+  const { list, tomorrow, total, order } = unlockedFacts(facts);
+  state.unlocked = list; // aujourd'hui d'abord, puis les jours précédents
+  state.today = list[0].id;
+  state.tomorrow = tomorrow;
+  state.total = total;
+  state.byId = new Map(facts.map((f) => [f.id, f]));
   state.number = new Map(order.map((f, i) => [f.id, i + 1]));
 }
 
@@ -58,31 +61,50 @@ function renderChips() {
 
 function computeList() {
   const f = state.filter;
-  state.list = state.order.filter((x) => (f === 'all' ? true : f === 'fav' ? favs.has(x.id) : x.category === f));
+  state.list = state.unlocked.filter((x) => (f === 'all' ? true : f === 'fav' ? favs.has(x.id) : x.category === f));
 }
 
 function cardHTML(f) {
-  const isToday = f.id === state.today && state.filter === 'all';
+  const isToday = f.id === state.today;
+  const cit = f.category === 'citation';
   return `
-    <button class="card ${f.category === 'citation' ? 'is-citation' : ''}" data-id="${f.id}" style="--c:${f.category === 'citation' ? '#e2b48f' : color(f.category)}">
-      <div class="card-top">
-        <span class="card-cat">${CATEGORIES[f.category]}</span>
-        <span class="card-num">N° ${state.number.get(f.id)}</span>
+    <button class="card ${cit ? 'is-citation' : ''} ${f.image ? 'has-img' : ''}" data-id="${f.id}" style="--c:${cit ? '#e2b48f' : color(f.category)}">
+      ${f.image ? `<div class="card-img"><img src="${esc(f.image.src)}" alt="" loading="lazy" decoding="async"></div>` : ''}
+      <div class="card-in">
+        <div class="card-top">
+          <span class="card-cat">${CATEGORIES[f.category]}</span>
+          <span class="card-num">${isToday ? '<span class="card-today">Aujourd’hui</span>' : `N° ${state.number.get(f.id)}`}</span>
+        </div>
+        <h3>${esc(f.title)}</h3>
+        <p>${esc(f.teaser)}</p>
+        <span class="card-more">Lire la suite →</span>
       </div>
-      ${isToday ? '<span class="card-today">Fait du jour</span>' : ''}
-      <h3>${esc(f.title)}</h3>
-      <p>${esc(f.teaser)}</p>
-      <span class="card-more">Lire la suite →</span>
       ${favs.has(f.id) ? '<span class="card-fav" aria-label="Favori">♥</span>' : ''}
     </button>`;
+}
+
+function lockedHTML() {
+  const t = state.tomorrow;
+  return `
+    <div class="card is-locked" style="--c:${color(t.category)}" aria-label="Fait de demain, encore caché">
+      <div class="card-in">
+        <div class="card-top"><span class="card-cat">Demain</span><span class="card-num">🔒</span></div>
+        <h3>Un fait ${CATEGORIES[t.category].toLowerCase()} t’attend demain matin</h3>
+        <p>Il se débloque avec la notification de demain. ${state.unlocked.length} faits débloqués sur ${state.total}.</p>
+      </div>
+    </div>`;
 }
 
 function renderDeck() {
   computeList();
   const deck = $('deck');
-  deck.innerHTML = state.list.length
-    ? state.list.map(cardHTML).join('')
-    : `<div class="empty">${state.filter === 'fav' ? 'Pas encore de favoris.<br>Touche ♥ dans un fait pour le garder ici.' : 'Rien ici pour le moment.'}</div>`;
+  if (!state.list.length) {
+    deck.innerHTML = `<div class="empty">${state.filter === 'fav' ? 'Pas encore de favoris.<br>Touche ♥ dans un fait pour le garder ici.' : 'Pas encore de fait débloqué dans cette catégorie.<br>Reviens demain !'}</div>`;
+  } else {
+    const cards = state.list.map(cardHTML);
+    if (state.filter === 'all' && state.unlocked.length < state.total) cards.splice(1, 0, lockedHTML());
+    deck.innerHTML = cards.join('');
+  }
   deck.scrollLeft = 0;
   updateCounter();
 }
@@ -91,25 +113,39 @@ function cardWidth() {
   const c = $('deck').querySelector('.card');
   return c ? c.getBoundingClientRect().width + 14 : 1;
 }
+function deckSize() {
+  return $('deck').querySelectorAll('.card').length;
+}
 function currentIndex() {
   return Math.round($('deck').scrollLeft / cardWidth());
 }
 function updateCounter() {
-  const n = state.list.length;
+  const n = deckSize();
   $('counter').textContent = n ? `${Math.min(currentIndex() + 1, n)} / ${n}` : '';
 }
 function scrollToIndex(i, smooth = true) {
-  const deck = $('deck');
-  deck.scrollTo({ left: i * cardWidth(), behavior: smooth ? 'smooth' : 'auto' });
+  $('deck').scrollTo({ left: i * cardWidth(), behavior: smooth ? 'smooth' : 'auto' });
 }
 
 /* ---------- Détail ---------- */
 function openFact(id, { push = true } = {}) {
-  const f = state.order.find((x) => x.id === id);
+  const f = state.byId.get(id);
   if (!f) return;
   state.current = f;
   const sheet = $('sheet');
   sheet.style.setProperty('--c', f.category === 'citation' ? 'var(--c-histoire)' : color(f.category));
+
+  const fig = $('d-figure');
+  if (f.image) {
+    $('d-img').src = f.image.src;
+    const src = safeUrl(f.image.source);
+    $('d-credit').innerHTML = `Photo : ${esc(f.image.credit)} · ${esc(f.image.license)}${src ? ` · <a href="${esc(src)}" target="_blank" rel="noopener">source</a>` : ''}`;
+    fig.hidden = false;
+  } else {
+    fig.hidden = true;
+    $('d-img').removeAttribute('src');
+  }
+
   $('d-cat').textContent = `${CATEGORIES[f.category]} · N° ${state.number.get(f.id)}`;
   $('d-title').textContent = f.title;
   $('d-author').textContent = f.author || '';
@@ -118,6 +154,11 @@ function openFact(id, { push = true } = {}) {
   $('d-text').innerHTML = f.body.split('\n\n').map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
   $('d-take-text').textContent = f.takeaway || '';
   $('d-take').hidden = !f.takeaway;
+
+  const links = (f.links || []).filter((l) => safeUrl(l.url));
+  $('d-links').hidden = !links.length;
+  $('d-links-list').innerHTML = links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`).join('');
+
   $('fav-btn').setAttribute('aria-pressed', favs.has(f.id));
   sheet.hidden = false;
   sheet.scrollTop = 0;
@@ -132,18 +173,60 @@ function closeFact({ push = true } = {}) {
   sheet.hidden = true;
   document.body.classList.remove('locked');
   document.title = 'Nina · Carnet de design';
-  // Remet la carte du fait lu sous les yeux.
-  const i = state.list.findIndex((x) => x.id === state.current?.id);
-  if (i >= 0) scrollToIndex(i, false);
+  const card = $('deck').querySelector(`[data-id="${state.current?.id}"]`);
+  if (card) scrollToIndex([...$('deck').children].indexOf(card), false);
   if (push) history.pushState(null, '', location.pathname + location.search);
 }
 
 function stepFact(dir) {
-  const list = state.list.some((x) => x.id === state.current?.id) ? state.list : state.order;
-  const i = list.findIndex((x) => x.id === state.current.id);
+  const list = state.list.some((x) => x.id === state.current?.id) ? state.list : state.unlocked;
+  const i = Math.max(0, list.findIndex((x) => x.id === state.current.id));
   const next = list[(i + dir + list.length) % list.length];
   openFact(next.id, { push: false });
   history.replaceState(null, '', `#/fait/${next.id}`);
+}
+
+/* ---------- Actus ---------- */
+const fmtDate = (iso) => (iso ? new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long' }).format(new Date(iso)) : '');
+
+async function renderNews() {
+  const box = $('news');
+  if (!state.news) {
+    box.innerHTML = '<p class="empty">Chargement des actus…</p>';
+    try {
+      const res = await fetch('data/news.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error();
+      state.news = await res.json();
+    } catch {
+      box.innerHTML = '<p class="empty">Les actus ne sont pas disponibles pour le moment.<br>Réessaie plus tard.</p>';
+      return;
+    }
+  }
+  const { items, updated } = state.news;
+  box.innerHTML =
+    `<p class="news-meta">Sélection mise à jour le ${fmtDate(updated)} · articles en ${[...new Set(items.map((x) => (x.lang === 'fr' ? 'français' : 'anglais')))].join(' et ')}</p>` +
+    items.map((n) => {
+      const link = safeUrl(n.link);
+      if (!link) return '';
+      const img = safeUrl(n.image);
+      return `
+      <a class="news-item" href="${esc(link)}" target="_blank" rel="noopener">
+        ${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
+        <div>
+          <span class="news-src">${esc(n.source)}${n.lang === 'en' ? ' · EN' : ''} · ${fmtDate(n.date)}</span>
+          <h3>${esc(n.title)}</h3>
+          ${n.summary ? `<p>${esc(n.summary)}</p>` : ''}
+        </div>
+      </a>`;
+    }).join('');
+}
+
+function setView(view) {
+  state.view = view;
+  document.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', t.dataset.view === view));
+  $('facts-view').hidden = view !== 'facts';
+  $('news-view').hidden = view !== 'news';
+  if (view === 'news') renderNews();
 }
 
 /* ---------- Notifications ---------- */
@@ -157,7 +240,7 @@ function closeNotif() {
   document.body.classList.remove('locked');
 }
 async function sendTest() {
-  const f = state.order.find((x) => x.id === state.today);
+  const f = state.byId.get(state.today);
   $('test-status').textContent = 'Envoi…';
   try {
     const res = await fetch(NTFY_SERVER, {
@@ -186,6 +269,10 @@ function route() {
 
 /* ---------- Démarrage ---------- */
 function bind() {
+  $('tabs').addEventListener('click', (e) => {
+    const t = e.target.closest('.tab');
+    if (t) setView(t.dataset.view);
+  });
   $('chips').addEventListener('click', (e) => {
     const b = e.target.closest('.chip');
     if (!b) return;
@@ -194,7 +281,7 @@ function bind() {
     renderDeck();
   });
   $('deck').addEventListener('click', (e) => {
-    const c = e.target.closest('.card');
+    const c = e.target.closest('.card[data-id]');
     if (c) openFact(c.dataset.id);
   });
   let raf;
@@ -203,7 +290,7 @@ function bind() {
     raf = requestAnimationFrame(updateCounter);
   });
   $('prev').addEventListener('click', () => scrollToIndex(Math.max(0, currentIndex() - 1)));
-  $('next').addEventListener('click', () => scrollToIndex(Math.min(state.list.length - 1, currentIndex() + 1)));
+  $('next').addEventListener('click', () => scrollToIndex(Math.min(deckSize() - 1, currentIndex() + 1)));
 
   $('close-sheet').addEventListener('click', () => closeFact());
   $('d-prev').addEventListener('click', () => stepFact(-1));

@@ -2,7 +2,8 @@
 // Le « fait du jour » est le même partout : ordre mélangé de façon déterministe,
 // puis un fait par jour (fuseau Europe/Paris).
 
-export const START_DATE = '2026-12-14';
+// Les faits se débloquent un par un, un par jour, depuis cette date.
+export const START_DATE = '2026-11-30';
 export const TIME_ZONE = 'Europe/Paris';
 
 function mulberry32(seed) {
@@ -42,4 +43,16 @@ export function factOfTheDay(facts, now = new Date()) {
   const order = dailyOrder(facts);
   const n = ((dayIndex(now) % order.length) + order.length) % order.length;
   return { fact: order[n], position: n, order };
+}
+
+// Faits déjà débloqués, du plus récent (aujourd'hui) au plus ancien,
+// et le fait de demain (encore caché).
+export function unlockedFacts(facts, now = new Date()) {
+  const order = dailyOrder(facts);
+  const n = order.length;
+  const day = dayIndex(now);
+  const count = Math.min(Math.max(day + 1, 1), n);
+  const list = [];
+  for (let k = 0; k < count; k++) list.push(order[(((day - k) % n) + n) % n]);
+  return { list, tomorrow: order[(((day + 1) % n) + n) % n], total: n, order };
 }

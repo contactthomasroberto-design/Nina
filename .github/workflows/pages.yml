@@ -3,16 +3,19 @@ name: Publier l'app (GitHub Pages)
 on:
   push:
     branches: [main]
+  schedule:
+    # Chaque matin (≈ 7h41 à Paris en hiver) pour rafraîchir les actus.
+    - cron: '41 6 * * *'
   workflow_dispatch: {}
 
 permissions:
-  contents: read
+  contents: write   # pour enregistrer les nouvelles images dans le repo
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -22,6 +25,29 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Images Wikimedia pour les nouveaux faits
+        continue-on-error: true
+        run: node scripts/fetch-images.mjs
+
+      - name: Enregistrer les images dans le repo
+        continue-on-error: true
+        run: |
+          if [ -n "$(git status --porcelain data/facts.json images)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/facts.json images
+            git commit -m "Images Wikimedia pour les faits"
+            git push
+          fi
+
+      - name: Actus du jour (flux RSS)
+        continue-on-error: true
+        run: node scripts/fetch-news.mjs
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
