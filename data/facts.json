@@ -167,7 +167,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Charlotte_Perriand"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "perriand-japon",
@@ -183,7 +184,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Charlotte_Perriand"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "eileen-gray",
@@ -331,7 +333,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Chaise_Tulipe"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "panton-chair",
@@ -391,7 +394,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Pierre_Paulin"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "gae-aulenti-orsay",
@@ -429,7 +433,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/India_Mahdavi"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "andree-putman",
@@ -467,7 +472,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Frank"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "iris-apfel",
@@ -499,7 +505,12 @@
   "body": "Billy Baldwin (1903–1983) est l'un des décorateurs américains les plus influents du XXe siècle. Il a notamment travaillé pour Jacqueline Kennedy Onassis, Cole Porter ou Diana Vreeland.\n\nSon style mêlait simplicité, coton blanc, laque, rotin et bibliothèques intégrées. Il est connu pour sa chaise pantoufle (slipper chair) et ses bibliothèques en laiton.\n\nCette phrase, souvent citée, rappelle qu'un intérieur réussi reflète la personnalité de ses habitants plutôt que les tendances du moment.",
   "takeaway": "Aide tes clients à identifier les objets qu'ils aiment depuis toujours : ce sont eux qui ancrent un projet dans le temps.",
   "author": "Billy Baldwin",
-  "wiki": "Billy Baldwin (designer)"
+  "wiki": [
+   "Billy Baldwin (interior designer)",
+   "Billy Baldwin (decorator)",
+   "Interior design"
+  ],
+  "image": null
  },
  {
   "id": "frank-lloyd-wright-vines",
@@ -559,7 +570,8 @@
     "label": "Wikipédia",
     "url": "https://en.wikipedia.org/wiki/Color_scheme"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "eclairage-3-couches",
@@ -576,12 +588,7 @@
     "url": "https://fr.wikipedia.org/wiki/%C3%89clairage"
    }
   ],
-  "image": {
-   "src": "images/eclairage-3-couches.jpg",
-   "credit": "Spirosparas",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Acropolis_Of_Athens_Greece_04.jpg"
-  }
+  "image": null
  },
  {
   "id": "kelvin-irc",
@@ -598,12 +605,7 @@
     "url": "https://fr.wikipedia.org/wiki/Temp%C3%A9rature_de_couleur"
    }
   ],
-  "image": {
-   "src": "images/kelvin-irc.png",
-   "credit": "en:User:PAR",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:PlanckianLocus.png"
-  }
+  "image": null
  },
  {
   "id": "tapis-taille",
@@ -685,7 +687,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Table_basse"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "triangle-activite",
@@ -855,7 +858,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Pantone_(entreprise)"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "salone-milano",
@@ -865,7 +869,12 @@
   "body": "Créé en 1961, le Salone del Mobile de Milan se tient chaque année au printemps (généralement en avril). C'est le plus grand salon mondial du mobilier et du design.\n\nAutour du salon officiel, la Milan Design Week (le « Fuorisalone ») transforme toute la ville : installations dans des palais, showrooms, cours intérieures, quartier de Brera, Tortona…\n\nC'est là que les grands éditeurs (Cassina, B&B Italia, Kartell, Vitra, etc.) présentent leurs nouveautés, et que se dessinent souvent les tendances des années suivantes.",
   "takeaway": "Même sans y aller, suivre les comptes des éditeurs pendant la Design Week donne une bonne lecture des tendances.",
   "author": null,
-  "wiki": "Salone del Mobile.Milano"
+  "wiki": [
+   "Salone del Mobile.Milano",
+   "Salone del Mobile",
+   "Milan Design Week"
+  ],
+  "image": null
  },
  {
   "id": "maison-objet",
@@ -875,7 +884,12 @@
   "body": "Organisé à Paris Nord Villepinte depuis 1995, Maison&Objet réunit deux fois par an (en janvier et en septembre) des milliers d'exposants : mobilier, luminaires, textiles, art de la table, objets.\n\nChaque édition met en avant un « Designer de l'année » et des thèmes de tendances, avec des espaces d'inspiration conçus par des designers invités.\n\nEn parallèle, la Paris Design Week investit galeries et boutiques de la capitale en septembre.",
   "takeaway": "Les salons pros sont parfaits pour trouver de nouveaux fournisseurs et éditeurs à proposer aux clients.",
   "author": null,
-  "wiki": "Maison&Objet"
+  "wiki": [
+   "Maison&Objet",
+   "Maison & Objet",
+   "Maison et Objet"
+  ],
+  "image": null
  },
  {
   "id": "japandi",
@@ -885,7 +899,12 @@
   "body": "Le Japandi associe la chaleur et le confort scandinaves à la sobriété et au raffinement japonais.\n\nSes codes : palette neutre et terreuse (beige, sable, gris chaud, touches de noir), bois clairs et foncés mêlés, lignes basses et épurées, matières naturelles (lin, papier, bambou, céramique), peu d'objets mais choisis avec soin.\n\nSa longévité tient à ce qu'il s'appuie sur deux traditions anciennes et compatibles : le fonctionnalisme nordique et l'esthétique zen.",
   "takeaway": "Pour éviter l'effet « catalogue », ajoute toujours un élément vraiment artisanal ou ancien à un intérieur Japandi.",
   "author": null,
-  "wiki": "Japanese interior design"
+  "wiki": [
+   "Japandi",
+   "Japanese interior design",
+   "Scandinavian design"
+  ],
+  "image": null
  },
  {
   "id": "un-objet-noir",
@@ -902,12 +921,7 @@
     "url": "https://fr.wikipedia.org/wiki/Noir"
    }
   ],
-  "image": {
-   "src": "images/un-objet-noir.png",
-   "credit": "Jon Bodsworth",
-   "license": "Copyrighted free use",
-   "source": "https://commons.wikimedia.org/wiki/File:Tutankhamun_jackal_(blacked).png"
-  }
+  "image": null
  },
  {
   "id": "regle-impairs",
@@ -924,12 +938,7 @@
     "url": "https://fr.wikipedia.org/wiki/Nature_morte"
    }
   ],
-  "image": {
-   "src": "images/regle-impairs.jpg",
-   "credit": "Juan Sánchez Cotán",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Juan_S%C3%A1nchez_Cot%C3%A1n_-_Still_Life_with_Game,_Vegetables_and_Fruit,_1602.jpg"
-  }
+  "image": null
  },
  {
   "id": "peinture-plafond",
@@ -968,12 +977,7 @@
     "url": "https://en.wikipedia.org/wiki/Light_reflectance_value"
    }
   ],
-  "image": {
-   "src": "images/lrv.png",
-   "credit": "Holly.purpler",
-   "license": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Reflectance_of_Electromagnetic_Energy.png"
-  }
+  "image": null
  },
  {
   "id": "orientation-lumiere",
@@ -989,7 +993,8 @@
     "label": "Wikipédia",
     "url": "https://en.wikipedia.org/wiki/Daylighting"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "plinthes-portes",
@@ -1006,12 +1011,7 @@
     "url": "https://fr.wikipedia.org/wiki/Plinthe"
    }
   ],
-  "image": {
-   "src": "images/plinthes-portes.png",
-   "credit": "Egmason",
-   "license": "CC BY 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Wall.svg"
-  }
+  "image": null
  },
  {
   "id": "moodboard",
@@ -1050,12 +1050,7 @@
     "url": "https://fr.wikipedia.org/wiki/Laiton"
    }
   ],
-  "image": {
-   "src": "images/metaux-mix.jpg",
-   "credit": "Muhammad Zaman al-Munajjim al-Asturlabi",
-   "license": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Planispheric_Astrolabe_MET_DP105325.jpg"
-  }
+  "image": null
  },
  {
   "id": "pieds-meubles",
@@ -1094,12 +1089,7 @@
     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9nagement_en_open_space"
    }
   ],
-  "image": {
-   "src": "images/sejour-zones.jpg",
-   "credit": "VeronicaTherese",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
-  }
+  "image": null
  },
  {
   "id": "eames-besoin",
@@ -1197,7 +1187,13 @@
   "body": "Michael Thonet, ébéniste allemand installé à Vienne, met au point une technique pour courber le bois de hêtre à la vapeur.\n\nSa chaise n°14, lancée en 1859, est composée de seulement quelques éléments : six pièces de bois, dix vis et deux écrous. Démontée, elle se transporte à plat : 36 chaises tenaient dans une caisse d'un mètre cube. C'est l'ancêtre du meuble en kit.\n\nElle s'est vendue à des dizaines de millions d'exemplaires et équipe encore les bistrots du monde entier. Le Corbusier disait l'admirer pour son élégance et son honnêteté.",
   "takeaway": "Le cannage d'origine de la n°14 est réparable : une chaise Thonet chinée se restaure facilement.",
   "author": "Michael Thonet",
-  "wiki": "Chair No. 14"
+  "wiki": [
+   "Chair No. 14",
+   "No. 14 chair",
+   "Thonet chair No. 14",
+   "Gebrüder Thonet"
+  ],
+  "image": null
  },
  {
   "id": "couleur-echantillon",
@@ -1301,7 +1297,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Villa_Savoye"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "barcelona-chair",
@@ -1384,12 +1381,7 @@
     "url": "https://fr.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte"
    }
   ],
-  "image": {
-   "src": "images/wiener-werkstatte.png",
-   "credit": "Unknown author Unknown author",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:WW_logo.svg"
-  }
+  "image": null
  },
  {
   "id": "palais-stoclet",
@@ -1538,12 +1530,7 @@
     "url": "https://fr.wikipedia.org/wiki/Style_Empire"
    }
   ],
-  "image": {
-   "src": "images/style-empire.jpg",
-   "credit": "Guillaume Abel Blouet / Jean-Nicolas Huyot / Louis-Robert Goust / Jean-François Chalgrin",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe,_Paris_5_February_2019.jpg"
-  }
+  "image": null
  },
  {
   "id": "recamier",
@@ -1663,7 +1650,12 @@
   "body": "Ébéniste de formation, Hans Wegner est l'un des maîtres du « Danish Modern ». La Wishbone, avec son dossier en forme de Y et son assise en corde de papier tressée à la main, est inspirée de chaises chinoises de la dynastie Ming.\n\nEn production continue chez Carl Hansen & Søn depuis 1950, chaque assise demande environ 120 mètres de corde de papier tressée à la main.",
   "takeaway": "Les assises en corde de papier se nettoient et se retressent : un bon argument « durable » pour les clients.",
   "author": "Hans Wegner",
-  "wiki": "Wishbone Chair"
+  "wiki": [
+   "Wishbone Chair",
+   "CH24",
+   "Hans Wegner"
+  ],
+  "image": null
  },
  {
   "id": "aalto-paimio",
@@ -1746,12 +1738,7 @@
     "url": "https://fr.wikipedia.org/wiki/Lampe_Arco"
    }
   ],
-  "image": {
-   "src": "images/arco.png",
-   "credit": "Andrea Pavanello",
-   "license": "CC BY-SA 3.0 it",
-   "source": "https://commons.wikimedia.org/wiki/File:-_ITALY_-_Lampada_Arco_di_Achille_Castiglioni_per_Flos_(_1962_).svg"
-  }
+  "image": null
  },
  {
   "id": "ikea-flat-pack",
@@ -1783,7 +1770,11 @@
   "body": "Pour Ligne Roset, Michel Ducaroy imagine un siège bas fait de plusieurs mousses de densités différentes, recouvertes d'une housse matelassée. Il le décrit comme un tube de dentifrice replié sur lui-même.\n\nBoudé par certains à sa sortie, le Togo devient un best-seller, puis connaît un énorme retour en grâce dans les années 2020, notamment sur les réseaux sociaux.",
   "takeaway": "Les sièges bas agrandissent visuellement une pièce : ils dégagent la hauteur des murs.",
   "author": "Michel Ducaroy",
-  "wiki": "Togo (sofa)"
+  "wiki": [
+   "Togo (sofa)",
+   "Ligne Roset"
+  ],
+  "image": null
  },
  {
   "id": "chandigarh",
@@ -1821,7 +1812,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Maison_de_verre_(Pierre_Chareau)"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "mallet-stevens",
@@ -1925,7 +1917,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Olivier_Mourgue"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "ball-chair",
@@ -1964,12 +1957,7 @@
     "url": "https://fr.wikipedia.org/wiki/Harry_Bertoia"
    }
   ],
-  "image": {
-   "src": "images/bertoia.jpg",
-   "credit": "Os2014",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bertoia_-_Firma.jpg"
-  }
+  "image": null
  },
  {
   "id": "mart-stam",
@@ -2140,12 +2128,7 @@
     "url": "https://fr.wikipedia.org/wiki/Lagom"
    }
   ],
-  "image": {
-   "src": "images/lagom.png",
-   "credit": "Hstoops",
-   "license": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:Swedish_Conservatism_Flags_Symbol.svg"
-  }
+  "image": null
  },
  {
   "id": "feng-shui",
@@ -2228,12 +2211,7 @@
     "url": "https://fr.wikipedia.org/wiki/Toile_de_Jouy"
    }
   ],
-  "image": {
-   "src": "images/toile-de-jouy.jpg",
-   "credit": "No machine-readable author provided. PKM assumed (based on copyright claims).",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Handkerchief.jpg"
-  }
+  "image": null
  },
  {
   "id": "zuber",
@@ -2404,12 +2382,7 @@
     "url": "https://fr.wikipedia.org/wiki/Design"
    }
   ],
-  "image": {
-   "src": "images/design-disegno.jpg",
-   "credit": "Phrontis",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Braun_ABW30_(schwarz).jpg"
-  }
+  "image": null
  },
  {
   "id": "mid-century-nom",
@@ -2447,7 +2420,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Brutalisme"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "cite-radieuse",
@@ -2727,7 +2701,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Vers_une_architecture"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "mies-briques",
@@ -2853,7 +2828,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Diana_Vreeland"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "eames-plaisir",
@@ -2870,12 +2846,7 @@
     "url": "https://fr.wikipedia.org/wiki/Eames_House"
    }
   ],
-  "image": {
-   "src": "images/eames-plaisir.jpg",
-   "credit": "Flickr.com user \"Ilpo's Sojourn\"",
-   "license": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Eames_House.jpg"
-  }
+  "image": null
  },
  {
   "id": "aalto-papier",
@@ -3017,7 +2988,12 @@
   "body": "Organisée par les équipes de Maison&Objet depuis 2011, la Paris Design Week propose pendant une dizaine de jours des parcours dans toute la ville : expositions, lancements de collections, installations.\n\nC'est un très bon moyen de découvrir les éditeurs, les galeries et les jeunes designers, souvent gratuitement.",
   "takeaway": "Prépare ton parcours à l'avance : le programme est souvent dense, organise-le par quartier.",
   "author": null,
-  "wiki": "Maison&Objet"
+  "wiki": [
+   "Paris Design Week",
+   "Maison & Objet",
+   "Maison et Objet"
+  ],
+  "image": null
  },
  {
   "id": "design-parade",
@@ -3055,7 +3031,8 @@
     "label": "Wikipédia",
     "url": "https://en.wikipedia.org/wiki/Dutch_Design_Week"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "3daysofdesign",
@@ -3065,7 +3042,12 @@
   "body": "Né en 2014, 3daysofdesign est devenu un rendez-vous incontournable du design scandinave. Les éditeurs (Carl Hansen & Søn, Fritz Hansen, &Tradition, Gubi, Louis Poulsen…) présentent leurs nouveautés dans leurs showrooms et des lieux éphémères à travers la ville.\n\nL'ambiance est plus détendue que les grands salons, et c'est l'occasion de découvrir Copenhague, ville très inspirante pour l'architecture intérieure.",
   "takeaway": "Copenhague est une destination idéale pour un voyage d'inspiration design.",
   "author": null,
-  "wiki": "3daysofdesign"
+  "wiki": [
+   "3daysofdesign",
+   "3 Days of Design",
+   "Danish design"
+  ],
+  "image": null
  },
  {
   "id": "jep",
@@ -3082,12 +3064,7 @@
     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9es_europ%C3%A9ennes_du_patrimoine"
    }
   ],
-  "image": {
-   "src": "images/jep.png",
-   "credit": "historicair 15:31, 16 September 2007 (UTC)",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:European_Heritage_Days_map.svg"
-  }
+  "image": null
  },
  {
   "id": "jema",
@@ -3097,7 +3074,11 @@
   "body": "Chaque année, généralement en avril, les JEMA permettent de rencontrer ébénistes, tapissiers, doreurs, céramistes, verriers, laqueurs… dans leurs ateliers.\n\nPour un architecte d'intérieur, c'est l'occasion idéale de constituer un carnet d'adresses d'artisans et de comprendre leurs techniques.",
   "takeaway": "Un bon carnet d'artisans de confiance est l'un des plus grands atouts d'un architecte d'intérieur.",
   "author": null,
-  "wiki": "Journées européennes des métiers d'art"
+  "wiki": [
+   "Journées européennes des métiers d'art",
+   "Métiers d'art"
+  ],
+  "image": null
  },
  {
   "id": "pritzker",
@@ -3113,7 +3094,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Prix_Pritzker"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "biennale-venise",
@@ -3129,7 +3111,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Exposition_internationale_d'architecture_de_Venise"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "blondel",
@@ -3190,12 +3173,7 @@
     "url": "https://fr.wikipedia.org/wiki/Plan_de_travail_(cuisine)"
    }
   ],
-  "image": {
-   "src": "images/plan-travail-hauteur.jpg",
-   "credit": "David Monniaux",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kitchen_050918_154652.jpg"
-  }
+  "image": null
  },
  {
   "id": "circulation-cuisine",
@@ -3233,7 +3211,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Loi_am%C3%A9liorant_la_protection_des_acqu%C3%A9reurs_de_lots_de_copropri%C3%A9t%C3%A9"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "volumes-sdb",
@@ -3249,7 +3228,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/NF_C_15-100"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "finitions-peinture",
@@ -3266,12 +3246,7 @@
     "url": "https://fr.wikipedia.org/wiki/Gloss_(peinture)"
    }
   ],
-  "image": {
-   "src": "images/finitions-peinture.jpg",
-   "credit": "Kotivalo",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:White_kitchen_with_dark_blue_tiling.jpg"
-  }
+  "image": null
  },
  {
   "id": "beton-cire",
@@ -3310,12 +3285,7 @@
     "url": "https://fr.wikipedia.org/wiki/Marbre"
    }
   ],
-  "image": {
-   "src": "images/marbre-citron.jpg",
-   "credit": "Zyance",
-   "license": "CC BY-SA 2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Marmo_z17.JPG"
-  }
+  "image": null
  },
  {
   "id": "bois-massif-placage",
@@ -3419,7 +3389,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_Martindale"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "lin-boucle-velours",
@@ -3502,12 +3473,7 @@
     "url": "https://fr.wikipedia.org/wiki/Couleur_m%C3%A9tam%C3%A8re"
    }
   ],
-  "image": {
-   "src": "images/metamerisme.png",
-   "credit": "cmglee, Vanessaezekowitz",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Metamerism_spectrum_example.svg"
-  }
+  "image": null
  },
  {
   "id": "nombre-or",
@@ -3545,7 +3511,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Armoire"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "fleche-etagere",
@@ -3562,12 +3529,7 @@
     "url": "https://fr.wikipedia.org/wiki/%C3%89tag%C3%A8re"
    }
   ],
-  "image": {
-   "src": "images/fleche-etagere.jpg",
-   "credit": "Joanbanjo",
-   "license": "CC BY-SA 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Atifells_de_cuina_andalusins,_Museu_Arqueol%C3%B2gic_Municipal_d%27Alcoi.JPG"
-  }
+  "image": null
  },
  {
   "id": "acoustique",
@@ -3583,7 +3545,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/R%C3%A9verb%C3%A9ration_(acoustique)"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "lux",
@@ -3622,12 +3585,7 @@
     "url": "https://fr.wikipedia.org/wiki/Dessin_d'architecture"
    }
   ],
-  "image": {
-   "src": "images/echelle-plan.jpg",
-   "credit": "user:Serein",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Plan_Port-Royal-des-Champs.jpg"
-  }
+  "image": null
  },
  {
   "id": "tailles-lits",
@@ -3644,12 +3602,7 @@
     "url": "https://en.wikipedia.org/wiki/Bed_size"
    }
   ],
-  "image": {
-   "src": "images/tailles-lits.jpg",
-   "credit": "Andrew Bossi",
-   "license": "CC BY-SA 2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:3399_-_Fiescheralp_-_Hotel_Eggishorn.JPG"
-  }
+  "image": null
  },
  {
   "id": "dim-to-warm",
@@ -3666,12 +3619,7 @@
     "url": "https://fr.wikipedia.org/wiki/Gradateur"
    }
   ],
-  "image": {
-   "src": "images/dim-to-warm.jpg",
-   "credit": "No machine-readable author provided. KeepOnTruckin assumed (based on copyright claims).",
-   "license": "CC BY 2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Colortran_dimmer.jpg"
-  }
+  "image": null
  },
  {
   "id": "tadao-ando-beton",
@@ -3709,7 +3657,8 @@
     "label": "Wikipédia",
     "url": "https://fr.wikipedia.org/wiki/Torch%C3%A8re"
    }
-  ]
+  ],
+  "image": null
  },
  {
   "id": "canape-decolle",
@@ -3836,12 +3785,7 @@
     "url": "https://fr.wikipedia.org/wiki/Peinture_(art)"
    }
   ],
-  "image": {
-   "src": "images/grand-tableau.jpg",
-   "credit": "Leonardo da Vinci",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
-  }
+  "image": null
  },
  {
   "id": "cables",
@@ -3880,12 +3824,7 @@
     "url": "https://en.wikipedia.org/wiki/Interior_design"
    }
   ],
-  "image": {
-   "src": "images/fil-conducteur.jpg",
-   "credit": "Dough4872",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg"
-  }
+  "image": null
  },
  {
   "id": "chanel-retirer",
@@ -3917,7 +3856,10 @@
   "body": "À force de vivre dans un lieu, on ne le voit plus. La photo crée une distance : elle aplatit l'espace et montre la composition comme un tableau.\n\nLes designers l'utilisent pour vérifier l'équilibre visuel d'une pièce, l'alignement des cadres, la répartition des couleurs. Passer la photo en noir et blanc aide à juger les contrastes.",
   "takeaway": "Photographie toujours les pièces à la fin d'une installation, avant de partir : tu verras ce qui reste à ajuster.",
   "author": null,
-  "wiki": "Interior photography"
+  "wiki": [
+   "Architectural photography"
+  ],
+  "image": null
  },
  {
   "id": "plante-grande",
@@ -3978,12 +3920,7 @@
     "url": "https://fr.wikipedia.org/wiki/Meuble"
    }
   ],
-  "image": {
-   "src": "images/mesurer-acces.jpg",
-   "credit": "Artist Unknown",
-   "license": "CC0",
-   "source": "https://commons.wikimedia.org/wiki/File:8th_Century_BCE_Assyrian_Plaque_from_Fort_Shalmaneser._in_Nimrud.jpg"
-  }
+  "image": null
  },
  {
   "id": "plan-eclairage-avant",
@@ -4044,12 +3981,7 @@
     "url": "https://en.wikipedia.org/wiki/Interior_design"
    }
   ],
-  "image": {
-   "src": "images/brief-client.jpg",
-   "credit": "Dough4872",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg"
-  }
+  "image": null
  },
  {
   "id": "trois-devis",
@@ -4059,7 +3991,10 @@
   "body": "Pour des travaux, on demande en général au moins trois devis. Mais pour comparer, il faut vérifier :\n• Les quantités et les surfaces prises en compte.\n• Les matériaux précis (marques, références, épaisseurs).\n• Ce qui est inclus : préparation des supports, évacuation des gravats, protections, finitions.\n• Les délais et les modalités de paiement.\n• Les assurances (décennale pour les travaux concernés).\n\nUn cahier des charges commun envoyé à tous les artisans rend la comparaison bien plus simple.",
   "takeaway": "Envoie la même description détaillée à chaque artisan : les devis deviennent enfin comparables.",
   "author": null,
-  "wiki": "Construction estimating"
+  "wiki": [
+   "Cost estimate"
+  ],
+  "image": null
  },
  {
   "id": "miroir-entree-astuce",
@@ -4120,12 +4055,7 @@
     "url": "https://fr.wikipedia.org/wiki/Swatch"
    }
   ],
-  "image": {
-   "src": "images/conseil-echantillons-tissus.jpg",
-   "credit": "MHM55",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Swatch-Bienne-4.jpg"
-  }
+  "image": null
  },
  {
   "id": "conseil-photos-avant",
@@ -4135,6 +4065,9 @@
   "body": "Les photos « avant » permettent de vérifier un détail sans retourner sur place (emplacement d'une prise, d'un radiateur, d'une moulure), de montrer la transformation au client, et de constituer un portfolio.\n\nPrends les photos depuis les angles de la pièce, à hauteur d'yeux, puis les détails : plafonds, sols, menuiseries, tableau électrique, arrivées d'eau.",
   "takeaway": "Refais exactement les mêmes cadrages à la fin : les comparaisons avant / après seront parlantes.",
   "author": null,
-  "wiki": "Interior photography"
+  "wiki": [
+   "Architectural photography"
+  ],
+  "image": null
  }
 ]

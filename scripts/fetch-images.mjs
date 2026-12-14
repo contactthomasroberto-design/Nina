@@ -29,7 +29,16 @@ async function get(url, asJson = true, tries = 4) {
 const strip = (s = '') => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/\s+/g, ' ').trim();
 
 // Trouve l'article Wikipédia (anglais puis français), son image principale libre et son équivalent français.
-async function lookup(title) {
+// « wiki » peut être un titre ou une liste de titres essayés dans l'ordre.
+async function lookup(titles) {
+  for (const title of [].concat(titles)) {
+    const page = await lookupOne(title);
+    if (page) return page;
+  }
+  return null;
+}
+
+async function lookupOne(title) {
   for (const lang of ['en', 'fr']) {
     const q = new URL(`https://${lang}.wikipedia.org/w/api.php`);
     Object.entries({ action: 'query', format: 'json', formatversion: '2', redirects: '1', titles: title, prop: 'pageimages|langlinks|info', piprop: 'name', pilicense: 'free', lllang: lang === 'en' ? 'fr' : 'en', inprop: 'url' })
@@ -70,7 +79,8 @@ let added = 0, missing = [];
 for (const f of facts) {
   if (only.length && !only.includes(f.id)) continue;
   if (!f.wiki) continue;
-  if (f.image && f.links && !force) continue;
+  // image === null : pas d'image libre ou image écartée à la relecture (relancer avec --force pour réessayer)
+  if (f.image !== undefined && f.links && !force) continue;
   try {
     console.log(`→ ${f.id} (${f.wiki})`);
     const page = await lookup(f.wiki);
@@ -87,7 +97,7 @@ for (const f of facts) {
         added++;
       }
     }
-    if (!f.image) missing.push(f.id);
+    if (!f.image) { f.image = null; missing.push(f.id); }
   } catch (e) {
     console.warn(`  ⚠️ ${e.message}`);
     missing.push(f.id);
