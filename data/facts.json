@@ -510,7 +510,13 @@
    "Billy Baldwin (decorator)",
    "Interior design"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Billy_Baldwin_(decorator)"
+   }
+  ]
  },
  {
   "id": "frank-lloyd-wright-vines",
@@ -874,7 +880,18 @@
    "Salone del Mobile",
    "Milan Design Week"
   ],
-  "image": null
+  "image": {
+   "src": "images/salone-milano.jpg",
+   "credit": "Lord Brummel",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Il_salone_%C3%A8_mobile_color_chairs.jpg"
+  },
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Salon_international_du_meuble_de_Milan"
+   }
+  ]
  },
  {
   "id": "maison-objet",
@@ -889,7 +906,13 @@
    "Maison & Objet",
    "Maison et Objet"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Maison_et_Objet"
+   }
+  ]
  },
  {
   "id": "japandi",
@@ -904,7 +927,18 @@
    "Japanese interior design",
    "Scandinavian design"
   ],
-  "image": null
+  "image": {
+   "src": "images/japandi.jpg",
+   "credit": "Araisyohei",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:WikiGap_Japan_2019-09-29_(1)_sa.jpg"
+  },
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Style_Japandi"
+   }
+  ]
  },
  {
   "id": "un-objet-noir",
@@ -1193,7 +1227,18 @@
    "Thonet chair No. 14",
    "Gebrüder Thonet"
   ],
-  "image": null
+  "image": {
+   "src": "images/chaise-thonet-14.jpg",
+   "credit": "Holger.Ellgaard",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Michael_Thonet_14.jpg"
+  },
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chaise_no_14"
+   }
+  ]
  },
  {
   "id": "couleur-echantillon",
@@ -1655,7 +1700,13 @@
    "CH24",
    "Hans Wegner"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Hans_Wegner"
+   }
+  ]
  },
  {
   "id": "aalto-paimio",
@@ -1774,7 +1825,13 @@
    "Togo (sofa)",
    "Ligne Roset"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Roset_(entreprise)"
+   }
+  ]
  },
  {
   "id": "chandigarh",
@@ -2993,7 +3050,13 @@
    "Maison & Objet",
    "Maison et Objet"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Maison_et_Objet"
+   }
+  ]
  },
  {
   "id": "design-parade",
@@ -3047,7 +3110,18 @@
    "3 Days of Design",
    "Danish design"
   ],
-  "image": null
+  "image": {
+   "src": "images/3daysofdesign.jpg",
+   "credit": "seier+seier",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arne_jacobsen,_glostrup_town_hall,_1953-1959_(4712539449).jpg"
+  },
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Design_danois"
+   }
+  ]
  },
  {
   "id": "jep",
@@ -3078,7 +3152,13 @@
    "Journées européennes des métiers d'art",
    "Métiers d'art"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Arts_appliqu%C3%A9s"
+   }
+  ]
  },
  {
   "id": "pritzker",
@@ -3859,7 +3939,18 @@
   "wiki": [
    "Architectural photography"
   ],
-  "image": null
+  "image": {
+   "src": "images/photo-piece.jpg",
+   "credit": "Francisco Peralta Torrejón",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Copenhagenoperahouse_8696-Peralta.jpg"
+  },
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Photographie_d'architecture"
+   }
+  ]
  },
  {
   "id": "plante-grande",
@@ -3994,7 +4085,13 @@
   "wiki": [
    "Cost estimate"
   ],
-  "image": null
+  "image": null,
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Cost_estimate"
+   }
+  ]
  },
  {
   "id": "miroir-entree-astuce",
@@ -4068,6 +4165,17 @@
   "wiki": [
    "Architectural photography"
   ],
-  "image": null
+  "image": {
+   "src": "images/conseil-photos-avant.jpg",
+   "credit": "Francisco Peralta Torrejón",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Copenhagenoperahouse_8696-Peralta.jpg"
+  },
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Photographie_d'architecture"
+   }
+  ]
  }
 ]
