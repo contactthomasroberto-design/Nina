@@ -53,6 +53,9 @@ async function lookupOne(title) {
   return null;
 }
 
+// « No machine-readable author provided. X assumed (…) » → « X »
+const cleanCredit = (c) => (c.match(/^No machine-readable author provided\.\s*(.+?) assumed/)?.[1] || c).replace('~commonswiki', '').trim().slice(0, 120);
+
 async function commonsInfo(file) {
   const q = new URL('https://commons.wikimedia.org/w/api.php');
   Object.entries({ action: 'query', format: 'json', formatversion: '2', titles: `File:${file}`, prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: String(WIDTH) })
@@ -67,7 +70,7 @@ async function commonsInfo(file) {
   if (/fair use|non-free/i.test(license)) return null;
   return {
     thumb: info.thumburl || info.url,
-    credit: strip(m.Artist?.value) || 'Wikimedia Commons',
+    credit: cleanCredit(strip(m.Artist?.value)) || 'Wikimedia Commons',
     license,
     source: info.descriptionurl,
   };
