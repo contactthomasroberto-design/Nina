@@ -7,7 +7,19 @@
   "body": "Walter Gropius fonde le Bauhaus à Weimar en 1919 avec une idée radicale : réunir artistes, artisans et architectes dans une même école, sans hiérarchie entre « beaux-arts » et « arts appliqués ».\n\nL'école déménage à Dessau en 1925, dans un bâtiment devenu iconique, puis à Berlin, avant de fermer en 1933 sous la pression du régime nazi. Ses enseignants (Gropius, Mies van der Rohe, Marcel Breuer, Josef Albers…) émigrent alors, surtout aux États-Unis, et diffusent ses principes dans le monde entier.\n\nCe qu'on lui doit au quotidien : les meubles en tube d'acier, la typographie sans empattement, la cuisine pensée comme un outil, et l'idée que le beau doit pouvoir être produit en série.",
   "takeaway": "Quand un objet est à la fois simple, fonctionnel et produit industriellement, il a souvent un peu de Bauhaus dans son ADN.",
   "author": null,
-  "wiki": "Bauhaus"
+  "wiki": "Bauhaus",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bauhaus"
+   }
+  ],
+  "image": {
+   "src": "images/bauhaus-1919.jpg",
+   "credit": "Spyrosdrakopoulos",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:6265_Dessau.JPG"
+  }
  },
  {
   "id": "wassily-velo",
@@ -17,7 +29,19 @@
   "body": "En 1925, Marcel Breuer, jeune enseignant au Bauhaus, est fasciné par la légèreté et la solidité du tube d'acier cintré de sa bicyclette. Il se demande : pourquoi ne pas l'utiliser pour des meubles ?\n\nLe résultat, le fauteuil B3, est une structure de tubes chromés tendue de toile ou de cuir. Il sera rebaptisé « Wassily » des décennies plus tard, en hommage au peintre Wassily Kandinsky, collègue de Breuer au Bauhaus qui en possédait un.\n\nC'est l'un des premiers meubles en tube d'acier de l'histoire, et il est toujours édité aujourd'hui.",
   "takeaway": "L'innovation en design vient souvent d'un matériau emprunté à un tout autre domaine.",
   "author": "Marcel Breuer",
-  "wiki": "Wassily Chair"
+  "wiki": "Wassily Chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chaise_Wassily"
+   }
+  ],
+  "image": {
+   "src": "images/wassily-velo.png",
+   "credit": "No machine-readable author provided. Borowski~commonswiki assumed (based on copyright claims).",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bauhaus_Chair_Breuer.png"
+  }
  },
  {
   "id": "less-is-more",
@@ -27,7 +51,19 @@
   "body": "Ludwig Mies van der Rohe, dernier directeur du Bauhaus, a popularisé cette formule devenue le slogan du modernisme : retirer tout ce qui n'est pas essentiel pour laisser parler la structure, les proportions et les matériaux.\n\nPour Mies, le minimalisme n'était pas pauvre : ses intérieurs utilisaient de l'onyx, du travertin, du chrome, de la soie. Moins d'éléments, mais chacun d'une qualité exceptionnelle.\n\nEn 1966, l'architecte Robert Venturi lui répond avec malice dans « Complexity and Contradiction in Architecture » : « Less is a bore » (le moins, c'est ennuyeux). Ce clin d'œil ouvre la voie au postmodernisme.",
   "takeaway": "Le minimalisme réussi repose sur la qualité des matériaux, pas seulement sur le vide.",
   "author": "Ludwig Mies van der Rohe",
-  "wiki": "Ludwig Mies van der Rohe"
+  "wiki": "Ludwig Mies van der Rohe",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe"
+   }
+  ],
+  "image": {
+   "src": "images/less-is-more.jpg",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture,_June_1960_issue.jpg"
+  }
  },
  {
   "id": "god-in-details",
@@ -37,7 +73,19 @@
   "body": "Cette maxime est très souvent attribuée à Mies van der Rohe (même si son origine exacte reste débattue). Elle rappelle qu'un intérieur ne se juge pas seulement à son plan général, mais à la jonction d'une plinthe, au choix d'une poignée, à l'alignement d'un joint de carrelage.\n\nDans ses bâtiments, Mies dessinait lui-même des détails que la plupart des architectes délèguent : les profils des montants, les fixations, les angles.\n\nCharles Eames dira la même chose autrement : « Les détails ne sont pas des détails. Ils font le design. »",
   "takeaway": "Avant de livrer un projet, fais un dernier tour uniquement pour regarder les jonctions, les finitions et les quincailleries.",
   "author": "Mies van der Rohe / Charles Eames",
-  "wiki": "Charles and Ray Eames"
+  "wiki": "Charles and Ray Eames",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Charles_and_Ray_Eames"
+   }
+  ],
+  "image": {
+   "src": "images/god-in-details.jpg",
+   "credit": "\"Charles & Ray Eames. The Power of Design\" by HeinzDS is licensed under CC BY-SA 2.0.",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Charles_%26_Ray_Eames._The_Power_of_Design.jpg"
+  }
  },
  {
   "id": "william-morris",
@@ -47,7 +95,19 @@
   "body": "William Morris, figure du mouvement Arts & Crafts en Angleterre, prononce cette phrase en 1880 lors d'une conférence intitulée « The Beauty of Life ».\n\nEn pleine révolution industrielle, Morris s'oppose aux objets produits en masse, médiocres et surchargés. Il défend l'artisanat, les matériaux honnêtes et les motifs inspirés de la nature : ses papiers peints (Strawberry Thief, Willow Bough…) sont encore édités aujourd'hui.\n\nSa règle est d'une modernité étonnante : c'est presque, 140 ans avant, le principe du désencombrement.",
   "takeaway": "Une bonne question à poser à un client : « Cet objet, il est utile ou il est beau pour vous ? » S'il n'est ni l'un ni l'autre, il peut partir.",
   "author": "William Morris",
-  "wiki": "William Morris"
+  "wiki": "William Morris",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/William_Morris"
+   }
+  ],
+  "image": {
+   "src": "images/william-morris.jpg",
+   "credit": "Frederick Hollyer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:William_Morris_age_53.jpg"
+  }
  },
  {
   "id": "form-follows-function",
@@ -57,7 +117,19 @@
   "body": "En 1896, l'architecte de Chicago Louis Sullivan écrit « form ever follows function » dans un article sur les immeubles de grande hauteur. Il observe que, dans la nature, la forme d'un être découle de ce qu'il fait.\n\nLa formule a été reprise par les modernistes pour justifier la suppression de l'ornement. Ironie : Sullivan lui-même adorait l'ornement, et ses façades sont couvertes de motifs végétaux sculptés !\n\nEn intérieur, ce principe se traduit simplement : on part des usages (circulation, rangement, lumière, gestes du quotidien) avant de choisir le style.",
   "takeaway": "Commence toujours un projet par les usages réels : qui vit là, à quelle heure, pour faire quoi.",
   "author": "Louis Sullivan",
-  "wiki": "Louis Sullivan"
+  "wiki": "Louis Sullivan",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Louis_Sullivan"
+   }
+  ],
+  "image": {
+   "src": "images/form-follows-function.jpg",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Louis_Sullivan_circa_1895.jpg"
+  }
  },
  {
   "id": "machine-a-habiter",
@@ -67,7 +139,19 @@
   "body": "Dans « Vers une architecture » (1923), Le Corbusier compare la maison aux paquebots, aux avions et aux automobiles : des objets parfaitement adaptés à leur fonction. Pourquoi l'habitat ne le serait-il pas ?\n\nLa formule choque à l'époque, car elle semble nier la poésie du foyer. Mais Le Corbusier parle surtout de lumière, d'air, d'hygiène et de rationalité, à une époque où beaucoup de logements sont insalubres.\n\nSes « cinq points de l'architecture moderne » (pilotis, toit-jardin, plan libre, fenêtre en bandeau, façade libre) en découlent directement.",
   "takeaway": "Le « plan libre » de Le Corbusier est l'ancêtre direct de nos espaces de vie ouverts.",
   "author": "Le Corbusier",
-  "wiki": "Le Corbusier"
+  "wiki": "Le Corbusier",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Le_Corbusier"
+   }
+  ],
+  "image": {
+   "src": "images/machine-a-habiter.jpg",
+   "credit": "Joop van Bilsen for Anefo",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Le_Corbusier_(1964).jpg"
+  }
  },
  {
   "id": "lc4-perriand",
@@ -77,7 +161,13 @@
   "body": "En 1927, Charlotte Perriand, 24 ans, se présente à l'atelier de Le Corbusier. Il l'aurait accueillie d'un « Ici, on ne brode pas de coussins ». Elle est pourtant embauchée pour diriger le mobilier de l'agence.\n\nEn 1928, elle conçoit avec Le Corbusier et Pierre Jeanneret la chaise longue basculante (LC4), le fauteuil Grand Confort (LC2) et le fauteuil à dossier basculant (LC1). La célèbre photo de la LC4 montre d'ailleurs Perriand elle-même allongée dessus, le visage tourné vers le mur.\n\nPendant des décennies, ces meubles ont été attribués au seul Le Corbusier. Aujourd'hui, Cassina les édite sous les trois noms.",
   "takeaway": "Quand tu cites une pièce iconique, vérifie qui l'a réellement dessinée : l'histoire du design a souvent oublié les femmes.",
   "author": "Charlotte Perriand",
-  "wiki": "Charlotte Perriand"
+  "wiki": "Charlotte Perriand",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Charlotte_Perriand"
+   }
+  ]
  },
  {
   "id": "perriand-japon",
@@ -87,7 +177,13 @@
   "body": "Invitée en 1940 comme conseillère pour l'art industriel par le ministère japonais du Commerce, Charlotte Perriand découvre les intérieurs japonais : modularité, tatamis, rangements intégrés, bambou, vide assumé.\n\nElle en rapporte une vision très différente du modernisme métallique des années 1920 : du bois, des formes libres, des meubles bas, des rangements muraux. Sa célèbre bibliothèque « Nuage » et ses tables en forme libre en sont les héritières.\n\nOn peut voir en elle une pionnière de ce qu'on appelle aujourd'hui le « Japandi ».",
   "takeaway": "Le dialogue Europe–Japon ne date pas d'Instagram : il irrigue le design depuis plus de 80 ans.",
   "author": "Charlotte Perriand",
-  "wiki": "Charlotte Perriand"
+  "wiki": "Charlotte Perriand",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Charlotte_Perriand"
+   }
+  ]
  },
  {
   "id": "eileen-gray",
@@ -97,7 +193,19 @@
   "body": "Eileen Gray, née en Irlande en 1878, débute à Paris comme laqueuse, puis devient décoratrice et designer. Sans diplôme d'architecte, elle conçoit entre 1926 et 1929 la villa E-1027 à Roquebrune-Cap-Martin, avec Jean Badovici.\n\nChaque meuble y est pensé pour un usage précis : tables réglables, rangements pivotants, fauteuil Bibendum, table E-1027 dont la hauteur s'ajuste pour prendre le petit-déjeuner au lit.\n\nLe Corbusier, fasciné par la villa, y peindra plus tard des fresques sans l'accord de Gray, qui le vivra comme une intrusion. La maison, restaurée, se visite aujourd'hui.",
   "takeaway": "La table E-1027 est l'exemple parfait d'un meuble né d'un besoin intime et très concret.",
   "author": "Eileen Gray",
-  "wiki": "E-1027"
+  "wiki": "E-1027",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Villa_E-1027"
+   }
+  ],
+  "image": {
+   "src": "images/eileen-gray.jpg",
+   "credit": "Tangopaso",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Sea_shore_at_Roquebrune.jpg"
+  }
  },
  {
   "id": "elsie-de-wolfe",
@@ -107,7 +215,19 @@
   "body": "Au début du XXe siècle, l'Américaine Elsie de Wolfe, ancienne actrice, transforme la décoration en métier à part entière, rémunéré et reconnu.\n\nElle chasse les intérieurs victoriens sombres et chargés au profit de pièces claires, de miroirs, de toiles de Jouy, de treillages et de mobilier français du XVIIIe siècle. Son livre « The House in Good Taste » (1913) devient un best-seller.\n\nOn lui prête beaucoup de formules, dont son amour du blanc cassé et du beige… à une époque où ces teintes étaient jugées fades.",
   "takeaway": "La lumière et le blanc comme base d'un intérieur, c'était une révolution il y a à peine plus d'un siècle.",
   "author": "Elsie de Wolfe",
-  "wiki": "Elsie de Wolfe"
+  "wiki": "Elsie de Wolfe",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Elsie_de_Wolfe"
+   }
+  ],
+  "image": {
+   "src": "images/elsie-de-wolfe.jpg",
+   "credit": "Bain News Service, publisher",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elsie_de_Wolfe,_1914_March_3.jpg"
+  }
  },
  {
   "id": "art-deco-1925",
@@ -117,7 +237,19 @@
   "body": "En 1925, Paris accueille l'Exposition internationale des Arts décoratifs et industriels modernes. On y découvre le style de Jacques-Émile Ruhlmann, Jean Dunand, Pierre Chareau ou Sonia Delaunay : géométrie, matières précieuses (laque, galuchat, ébène de Macassar, ivoire), luxe et modernité.\n\nÀ l'époque, on parle simplement de « style 1925 » ou de « style moderne ». Le terme « Art déco » ne s'impose qu'à partir de 1966, lors d'une exposition rétrospective au Musée des Arts décoratifs à Paris.\n\nLe style traverse ensuite l'Atlantique et façonne les gratte-ciel de New York, comme le Chrysler Building.",
   "takeaway": "Signes reconnaissables de l'Art déco : motifs en éventail, chevrons, laiton, laque, symétrie forte.",
   "author": null,
-  "wiki": "International Exhibition of Modern Decorative and Industrial Arts"
+  "wiki": "International Exhibition of Modern Decorative and Industrial Arts",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Exposition_internationale_des_arts_d%C3%A9coratifs_et_industriels_modernes"
+   }
+  ],
+  "image": {
+   "src": "images/art-deco-1925.jpg",
+   "credit": "SiefkinDR",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Postcard_of_Exposition_des_Art_Decoratifs_et_Industriels_Modernes.jpg"
+  }
  },
  {
   "id": "galerie-des-glaces",
@@ -127,7 +259,19 @@
   "body": "Construite entre 1678 et 1684 sous la direction de Jules Hardouin-Mansart, la galerie des Glaces fait face aux jardins et réfléchit la lumière de ses 17 fenêtres dans 17 arcades de miroirs.\n\nAu XVIIe siècle, Venise détient le quasi-monopole des grands miroirs. Colbert crée en 1665 la Manufacture royale de glaces (ancêtre de Saint-Gobain) et fait même venir des artisans vénitiens pour percer leurs secrets. Les miroirs de la galerie prouvent que la France sait désormais les fabriquer.\n\nLe principe décoratif reste valable aujourd'hui : un miroir face à une fenêtre double la lumière naturelle.",
   "takeaway": "Place un grand miroir perpendiculaire ou face à une source de lumière pour agrandir et éclairer une pièce.",
   "author": "Jules Hardouin-Mansart",
-  "wiki": "Hall of Mirrors"
+  "wiki": "Hall of Mirrors",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Galerie_des_Glaces"
+   }
+  ],
+  "image": {
+   "src": "images/galerie-des-glaces.jpg",
+   "credit": "Myrabella",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chateau_Versailles_Galerie_des_Glaces.jpg"
+  }
  },
  {
   "id": "haussmann-etage-noble",
@@ -137,7 +281,19 @@
   "body": "Avant l'ascenseur, monter les escaliers était une contrainte : plus on habitait haut, moins c'était prestigieux. Le 1er étage était exposé à la poussière et au bruit de la rue ; le 2e offrait le meilleur compromis.\n\nC'est donc l'« étage noble » : plafonds les plus hauts, moulures les plus riches, balcon continu en fer forgé. Le 5e étage, lui aussi doté d'un balcon filant, est plus simple, et les chambres de bonne sous les combles étaient réservées au personnel.\n\nL'arrivée de l'ascenseur a inversé la hiérarchie : aujourd'hui, ce sont souvent les étages élevés avec vue qui se vendent le plus cher.",
   "takeaway": "En rénovation haussmannienne, la hauteur sous plafond et les moulures se protègent : ce sont elles qui font la valeur.",
   "author": null,
-  "wiki": "Haussmann's renovation of Paris"
+  "wiki": "Haussmann's renovation of Paris",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Transformations_de_Paris_sous_le_Second_Empire"
+   }
+  ],
+  "image": {
+   "src": "images/haussmann-etage-noble.jpg",
+   "credit": "Camille Pissarro",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PISSARRO_Camille_L%27Avenue_de_l%27Op%C3%A9ra_Huile_sur_toile.jpg"
+  }
  },
  {
   "id": "eames-lounge",
@@ -147,7 +303,19 @@
   "body": "Présenté en 1956 à la télévision américaine, le Lounge Chair et son ottoman sont conçus par Charles et Ray Eames pour Herman Miller. Leur idée : moderniser le fauteuil club anglais.\n\nLa coque est en contreplaqué moulé (une technique que le couple maîtrisait depuis la Seconde Guerre mondiale, où ils fabriquaient des attelles pour la marine américaine), garnie de coussins en cuir.\n\nLe premier exemplaire aurait été offert au réalisateur Billy Wilder, ami du couple. C'est aujourd'hui l'un des meubles les plus copiés au monde.",
   "takeaway": "Ray Eames était peintre et a beaucoup contribué aux formes et aux couleurs : on parle bien « des » Eames.",
   "author": "Charles & Ray Eames",
-  "wiki": "Eames Lounge Chair"
+  "wiki": "Eames Lounge Chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Eames_Lounge_Chair"
+   }
+  ],
+  "image": {
+   "src": "images/eames-lounge.jpg",
+   "credit": "The original uploader was Sonett72 at English Wikipedia .",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Eameslounch.jpg"
+  }
  },
  {
   "id": "tulip-saarinen",
@@ -157,7 +325,13 @@
   "body": "Pour l'architecte finlandais-américain Eero Saarinen, le dessous des tables et chaises formait un chaos visuel. Il veut un pied central unique.\n\nEn 1956, il conçoit pour Knoll la collection Pedestal : chaise Tulip et table ronde reposant sur un seul pied évasé. Il rêvait d'un objet en un seul matériau, mais la technologie de l'époque l'oblige à associer une coque en fibre de verre à un pied en aluminium, peints de la même couleur pour l'illusion.\n\nLa table Tulip est aujourd'hui une star des petites salles à manger : sans pieds aux angles, on y glisse plus de chaises.",
   "takeaway": "Dans un petit espace, une table ronde sur pied central fluidifie la circulation et le regard.",
   "author": "Eero Saarinen",
-  "wiki": "Tulip chair"
+  "wiki": "Tulip chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chaise_Tulipe"
+   }
+  ]
  },
  {
   "id": "panton-chair",
@@ -167,7 +341,19 @@
   "body": "Verner Panton, designer danois, imagine à la fin des années 1950 une chaise sans aucun assemblage : assise, dossier et piétement forment une seule courbe en S.\n\nIl lui faudra près de dix ans et la collaboration avec Vitra pour trouver le bon matériau et le bon procédé. La chaise est produite en série à partir de 1967.\n\nPanton était aussi célèbre pour ses intérieurs psychédéliques entièrement colorés, comme le « Visiona 2 » de 1970, où murs, sols et sièges se confondent.",
   "takeaway": "La Panton est l'exemple parfait du design qui attend que la technique rattrape l'idée.",
   "author": "Verner Panton",
-  "wiki": "Panton Chair"
+  "wiki": "Panton Chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Panton_Chair"
+   }
+  ],
+  "image": {
+   "src": "images/panton-chair.png",
+   "credit": "Robogate",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Esemplare_in_fibra_di_vetro_anni_60%27.png"
+  }
  },
  {
   "id": "starck-ghost",
@@ -177,7 +363,19 @@
   "body": "Éditée par Kartell, la Louis Ghost reprend la silhouette d'un fauteuil classique français, mais moulée d'une seule pièce en polycarbonate transparent.\n\nSon succès tient à ce double jeu : elle évoque l'histoire tout en étant presque invisible, ce qui la rend facile à intégrer dans des intérieurs très différents, du haussmannien au loft.\n\nStarck avait déjà marqué Paris en 1984 avec le Café Costes, puis en concevant des meubles pour les appartements privés de François Mitterrand à l'Élysée.",
   "takeaway": "Les meubles transparents permettent d'ajouter des assises sans « charger » visuellement une petite pièce.",
   "author": "Philippe Starck",
-  "wiki": "Philippe Starck"
+  "wiki": "Philippe Starck",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Philippe_Starck"
+   }
+  ],
+  "image": {
+   "src": "images/starck-ghost.jpg",
+   "credit": "jikatu",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Phillippe_Starck_2011_(3x4_cropped).jpg"
+  }
  },
  {
   "id": "paulin-elysee",
@@ -187,7 +385,13 @@
   "body": "Grand amateur d'art contemporain, le président Georges Pompidou veut moderniser le palais. Le designer Pierre Paulin, célèbre pour ses sièges sculpturaux recouverts de jersey extensible (Mushroom, Ribbon, Tongue), crée un salon, une salle à manger et un fumoir futuristes au cœur du palais.\n\nLes plafonds en lamelles, les assises enveloppantes et les couleurs franches contrastent totalement avec les ors du XVIIIe siècle.\n\nLe Mobilier national a depuis reconstitué ce décor, qui a été présenté au public lors d'expositions.",
   "takeaway": "Le contraste radical entre un décor historique et un mobilier très contemporain peut sublimer les deux.",
   "author": "Pierre Paulin",
-  "wiki": "Pierre Paulin"
+  "wiki": "Pierre Paulin",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Pierre_Paulin"
+   }
+  ]
  },
  {
   "id": "gae-aulenti-orsay",
@@ -197,7 +401,19 @@
   "body": "La gare d'Orsay, construite pour l'Exposition universelle de 1900, était devenue inadaptée aux trains modernes. Dans les années 1970, on décide d'en faire un musée consacré à l'art du XIXe siècle.\n\nL'architecte et designer Gae Aulenti est chargée de l'aménagement intérieur. Elle conserve l'immense nef et sa verrière, et y insère des volumes en pierre qui structurent les salles. Le musée ouvre en 1986.\n\nGae Aulenti a aussi signé des objets cultes comme la lampe Pipistrello (1965).",
   "takeaway": "La réhabilitation, c'est garder l'âme d'un lieu et insérer de nouveaux usages sans l'effacer.",
   "author": "Gae Aulenti",
-  "wiki": "Musée d'Orsay"
+  "wiki": "Musée d'Orsay",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay"
+   }
+  ],
+  "image": {
+   "src": "images/gae-aulenti-orsay.jpg",
+   "credit": "DXR",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27Orsay,_North-West_view,_Paris_7e_140402.jpg"
+  }
  },
  {
   "id": "india-mahdavi-sketch",
@@ -207,7 +423,13 @@
   "body": "L'architecte et designer India Mahdavi, installée à Paris, est connue pour son usage joyeux et assumé de la couleur.\n\nPour la Gallery du Sketch à Londres, elle recouvre tout (murs, banquettes en velours, fauteuils) d'un rose poudré, en dialogue avec les dessins de l'artiste David Shrigley accrochés aux murs. La salle devient l'un des intérieurs les plus photographiés au monde, et contribue à lancer la vague du « millennial pink ».\n\nPreuve qu'un monochrome bien maîtrisé peut devenir une signature.",
   "takeaway": "Pour réussir un monochrome, varie les matières (velours, laque, mat, brillant) plutôt que les couleurs.",
   "author": "India Mahdavi",
-  "wiki": "India Mahdavi"
+  "wiki": "India Mahdavi",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/India_Mahdavi"
+   }
+  ]
  },
  {
   "id": "andree-putman",
@@ -217,7 +439,19 @@
   "body": "Andrée Putman (1925–2013) commence tard sa carrière de designer. Avec sa société Écart, fondée en 1978, elle réédite des pièces oubliées d'Eileen Gray, Mallet-Stevens ou Jean-Michel Frank et les fait redécouvrir.\n\nEn 1984, elle conçoit à New York le Morgans Hotel, souvent présenté comme l'un des premiers « boutique hotels ». Ses salles de bains en carrelage noir et blanc, simples et graphiques, font sensation.\n\nSon style : épure, mélange d'ancien et de moderne, matériaux modestes rendus luxueux par la mise en scène.",
   "takeaway": "Un matériau modeste (carrelage blanc basique) devient chic grâce à la rigueur de sa pose et de ses proportions.",
   "author": "Andrée Putman",
-  "wiki": "Andrée Putman"
+  "wiki": "Andrée Putman",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9e_Putman"
+   }
+  ],
+  "image": {
+   "src": "images/andree-putman.jpg",
+   "credit": "Putman",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9e_Putman_in_black_and_white.jpg"
+  }
  },
  {
   "id": "jean-michel-frank",
@@ -227,7 +461,13 @@
   "body": "Décorateur parisien des années 1920-1930, Jean-Michel Frank invente un minimalisme luxueux : volumes simples, couleurs neutres, mais matériaux inattendus.\n\nIl recouvre les murs de marqueterie de paille, les meubles de parchemin ou de galuchat, utilise le gypse, le mica, le cuir. On parle de « luxe pauvre » : des formes dépouillées, mais un travail artisanal extraordinaire.\n\nSon salon pour le vicomte et la vicomtesse de Noailles à Paris reste l'un des intérieurs les plus influents du siècle.",
   "takeaway": "Le « quiet luxury » d'aujourd'hui doit beaucoup à Jean-Michel Frank : la richesse est dans la matière, pas dans le décor.",
   "author": "Jean-Michel Frank",
-  "wiki": "Jean-Michel Frank"
+  "wiki": "Jean-Michel Frank",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Frank"
+   }
+  ]
  },
  {
   "id": "iris-apfel",
@@ -237,7 +477,19 @@
   "body": "Avant de devenir une icône de style à plus de 90 ans, Iris Apfel était décoratrice d'intérieur. Avec son mari Carl, elle fonde en 1950 Old World Weavers, une entreprise de reproduction de textiles anciens.\n\nLeur maison travaille pour de nombreuses restaurations, dont des projets à la Maison-Blanche sous plusieurs présidences.\n\nSa devise, clin d'œil au « Less is more » de Mies, résume l'esprit maximaliste : superposer motifs, couleurs et objets chinés avec assurance.",
   "takeaway": "Le maximalisme réussi a toujours un fil conducteur : une palette, une époque ou un motif qui revient.",
   "author": "Iris Apfel",
-  "wiki": "Iris Apfel"
+  "wiki": "Iris Apfel",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Iris_Apfel"
+   }
+  ],
+  "image": {
+   "src": "images/iris-apfel.jpg",
+   "credit": "MiamiFilmFestival",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iris_Apfel_at_MIFF_(cropped).jpg"
+  }
  },
  {
   "id": "billy-baldwin",
@@ -257,7 +509,19 @@
   "body": "Frank Lloyd Wright, l'architecte de la Fallingwater et du Guggenheim de New York, avait un humour féroce. Cette phrase rappelle qu'une erreur de conception, elle, reste visible pendant des décennies.\n\nWright concevait souvent tout : maison, meubles, vitraux, luminaires, et parfois même la vaisselle. Il voulait une « œuvre d'art totale » cohérente jusque dans le moindre détail.\n\nSa Fallingwater (1935-1939), construite au-dessus d'une cascade en Pennsylvanie, illustre son « architecture organique » : un bâtiment en harmonie avec son site.",
   "takeaway": "Les choix structurels (cloisons, électricité, plomberie) se valident deux fois : ils sont bien plus difficiles à corriger qu'une couleur.",
   "author": "Frank Lloyd Wright",
-  "wiki": "Fallingwater"
+  "wiki": "Fallingwater",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Maison_sur_la_cascade"
+   }
+  ],
+  "image": {
+   "src": "images/frank-lloyd-wright-vines.jpg",
+   "credit": "lachrimae72",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg"
+  }
  },
  {
   "id": "dieter-rams-10",
@@ -267,7 +531,19 @@
   "body": "Designer chez Braun pendant plus de 40 ans, Dieter Rams a formulé dans les années 1970-1980 dix principes. Un bon design est : innovant, utile, esthétique, compréhensible, discret, honnête, durable, précis jusque dans le détail, respectueux de l'environnement, et aussi peu design que possible.\n\nSa devise « Weniger, aber besser » (moins, mais mieux) nuance le « Less is more » : il ne s'agit pas de faire moins, mais de faire mieux avec moins.\n\nSon étagère modulaire 606 pour Vitsœ, dessinée en 1960, est toujours produite et compatible avec les modules d'origine.",
   "takeaway": "Avant d'ajouter un objet dans un projet, demande-toi s'il est « honnête » : fait-il vraiment ce qu'il prétend faire ?",
   "author": "Dieter Rams",
-  "wiki": "Dieter Rams"
+  "wiki": "Dieter Rams",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Dieter_Rams"
+   }
+  ],
+  "image": {
+   "src": "images/dieter-rams-10.jpg",
+   "credit": "Vitsœ at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Designer-Dieter_Rams.jpg"
+  }
  },
  {
   "id": "regle-60-30-10",
@@ -277,7 +553,13 @@
   "body": "Cette règle classique de décoration répartit les couleurs d'une pièce ainsi :\n\n• 60 % : la couleur dominante (murs, grands tapis, gros meubles). Souvent un neutre.\n• 30 % : la couleur secondaire (rideaux, fauteuils, un mur d'accent, le linge de lit).\n• 10 % : la couleur d'accent (coussins, objets, art, luminaires).\n\nCe ratio fonctionne parce qu'il crée une hiérarchie claire : l'œil sait où se reposer et où être stimulé.\n\nC'est un point de départ, pas une loi : les designers la cassent volontiers, mais savoir la cadrer aide énormément en début de projet.",
   "takeaway": "Pour tester une palette, fais une planche avec des échantillons découpés aux proportions 60/30/10.",
   "author": null,
-  "wiki": "Color scheme"
+  "wiki": "Color scheme",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Color_scheme"
+   }
+  ]
  },
  {
   "id": "eclairage-3-couches",
@@ -287,7 +569,19 @@
   "body": "Les éclairagistes distinguent trois couches :\n\n• L'éclairage d'ambiance (général) : il permet de circuler et de voir l'ensemble. Plafonnier, spots encastrés, corniches lumineuses.\n• L'éclairage fonctionnel (de tâche) : là où l'on lit, cuisine, se maquille. Lampe de bureau, réglette sous meuble haut, applique de miroir.\n• L'éclairage d'accentuation : il met en valeur une œuvre, une matière, une niche. Spots orientables, rubans LED, lampes d'appoint.\n\nUne pièce qui ne repose que sur un plafonnier paraît plate et peu accueillante. L'idéal est d'avoir plusieurs sources à différentes hauteurs, idéalement sur des circuits séparés ou avec variateurs.",
   "takeaway": "Vise au moins 3 sources lumineuses par pièce de vie, à 3 hauteurs différentes.",
   "author": null,
-  "wiki": "Lighting"
+  "wiki": "Lighting",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89clairage"
+   }
+  ],
+  "image": {
+   "src": "images/eclairage-3-couches.jpg",
+   "credit": "Spirosparas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Acropolis_Of_Athens_Greece_04.jpg"
+  }
  },
  {
   "id": "kelvin-irc",
@@ -297,7 +591,19 @@
   "body": "La température de couleur se mesure en kelvins (K) :\n• 2700 K : blanc chaud, proche de l'ampoule à incandescence. Idéal pour salon et chambre.\n• 3000 K : blanc chaud neutre, polyvalent (cuisine, salle de bains).\n• 4000 K et plus : blanc neutre à froid, plutôt pour bureaux ou zones de travail.\n\nL'IRC (indice de rendu des couleurs, ou CRI) indique la fidélité des couleurs sous la lumière, sur 100. Un IRC de 80 est courant mais peut ternir les couleurs ; viser 90 ou plus fait une vraie différence sur les teintes de peinture, le bois et les carnations.\n\nMélanger des températures différentes dans une même pièce donne souvent un effet « bricolé ».",
   "takeaway": "Garde une température de couleur homogène par pièce et choisis un IRC ≥ 90 dans les pièces de vie.",
   "author": null,
-  "wiki": "Color temperature"
+  "wiki": "Color temperature",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Temp%C3%A9rature_de_couleur"
+   }
+  ],
+  "image": {
+   "src": "images/kelvin-irc.png",
+   "credit": "en:User:PAR",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PlanckianLocus.png"
+  }
  },
  {
   "id": "tapis-taille",
@@ -307,7 +613,19 @@
   "body": "Un tapis trop petit « flotte » au milieu de la pièce et la fait paraître plus petite. Quelques repères :\n\n• Salon : au minimum, les pieds avant du canapé et des fauteuils posés sur le tapis. Idéalement, il dépasse le canapé de 15 à 20 cm de chaque côté.\n• Salle à manger : le tapis doit dépasser la table d'environ 60 cm de chaque côté, pour que les chaises restent dessus même reculées.\n• Chambre : il dépasse le lit d'au moins 50 à 60 cm sur les côtés, pour poser les pieds dessus au lever.\n\nEn cas de doute, prends la taille au-dessus.",
   "takeaway": "Délimite le tapis au sol avec du ruban de masquage avant de l'acheter pour visualiser sa taille réelle.",
   "author": null,
-  "wiki": "Carpet"
+  "wiki": "Carpet",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tapis"
+   }
+  ],
+  "image": {
+   "src": "images/tapis-taille.jpg",
+   "credit": "Ryj",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wollteppich_1.jpg"
+  }
  },
  {
   "id": "hauteur-tableaux",
@@ -317,7 +635,19 @@
   "body": "La plupart des gens accrochent leurs tableaux trop haut. La règle des galeries : le centre de l'œuvre se place à environ 145-150 cm du sol, soit à peu près la hauteur des yeux d'un adulte.\n\nAu-dessus d'un meuble (canapé, console, buffet), laisse environ 15 à 25 cm entre le haut du meuble et le bas du cadre, pour que les deux forment un ensemble.\n\nPour une composition de plusieurs cadres, considère l'ensemble comme une seule œuvre : c'est le centre de la composition qui se place à 145-150 cm.",
   "takeaway": "Découpe des gabarits en papier kraft à la taille des cadres et scotche-les au mur avant de percer.",
   "author": null,
-  "wiki": "Picture frame"
+  "wiki": "Picture frame",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Encadrement_(art)"
+   }
+  ],
+  "image": {
+   "src": "images/hauteur-tableaux.jpg",
+   "credit": "Tim Evanson from Cleveland Heights, Ohio, USA",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Carved_frame_01_(27133614537).jpg"
+  }
  },
  {
   "id": "rideaux-haut-large",
@@ -327,7 +657,19 @@
   "body": "C'est l'une des astuces les plus utilisées par les décorateurs.\n\n• En hauteur : place la tringle à mi-chemin entre le haut de la fenêtre et le plafond, voire juste sous le plafond. Le regard monte et la hauteur sous plafond semble augmenter.\n• En largeur : dépasse la fenêtre de 15 à 30 cm de chaque côté. Rideaux ouverts, ils couvrent le mur et non la vitre, ce qui laisse entrer un maximum de lumière et donne l'impression d'une fenêtre plus large.\n• En longueur : les rideaux doivent effleurer le sol (ou casser légèrement dessus pour un effet plus romantique). Des rideaux qui s'arrêtent au-dessus du sol paraissent trop courts.",
   "takeaway": "Haut, large, jusqu'au sol : la règle des trois pour des rideaux qui agrandissent la pièce.",
   "author": null,
-  "wiki": "Curtain"
+  "wiki": "Curtain",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Rideau"
+   }
+  ],
+  "image": {
+   "src": "images/rideaux-haut-large.jpg",
+   "credit": "Nieuw~commonswiki",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gordijnen_aan_venster.JPG"
+  }
  },
  {
   "id": "table-basse",
@@ -337,7 +679,13 @@
   "body": "Quelques repères éprouvés pour un salon confortable :\n\n• Longueur : environ deux tiers de la longueur du canapé.\n• Distance : 40 à 45 cm entre le canapé et la table basse, assez pour passer les jambes, assez près pour y poser un verre.\n• Hauteur : à peu près la hauteur de l'assise du canapé, ou légèrement en dessous.\n• Circulation : prévois idéalement 80 à 90 cm pour les passages principaux dans la pièce.\n\nDans un petit salon, une table ronde ou ovale évite les angles dans les zones de passage.",
   "takeaway": "Note toujours la hauteur d'assise du canapé client : elle détermine la hauteur de la table basse.",
   "author": null,
-  "wiki": "Coffee table"
+  "wiki": "Coffee table",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Table_basse"
+   }
+  ]
  },
  {
   "id": "triangle-activite",
@@ -347,7 +695,19 @@
   "body": "Développé aux États-Unis dans les années 1940, le principe du triangle d'activité relie les trois postes les plus utilisés : le froid (réfrigérateur), le lavage (évier) et la cuisson (plaques).\n\nIdée : ces trois points doivent être assez proches pour limiter les pas, sans être collés. On cite souvent un périmètre total d'environ 4 à 8 mètres, aucun côté ne devant être traversé par un passage principal.\n\nAujourd'hui, on raisonne plutôt en « zones » (stockage, préparation, cuisson, lavage, rangement) dans l'ordre du geste, mais le triangle reste un excellent test pour une petite cuisine.",
   "takeaway": "Le plan de travail le plus précieux est celui entre l'évier et la plaque : c'est là qu'on prépare.",
   "author": null,
-  "wiki": "Kitchen work triangle"
+  "wiki": "Kitchen work triangle",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Kitchen_work_triangle"
+   }
+  ],
+  "image": {
+   "src": "images/triangle-activite.jpg",
+   "credit": "Peter Oreilly",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Work_triangle.jpg"
+  }
  },
  {
   "id": "chevron-hongrie",
@@ -357,7 +717,19 @@
   "body": "Deux parquets classiques souvent confondus :\n\n• Bâtons rompus : les lames sont rectangulaires, coupées droit. Elles s'assemblent en quinconce, l'extrémité d'une lame venant buter contre le flanc de la suivante. En anglais : herringbone (arête de hareng).\n• Point de Hongrie : les lames sont coupées en biais aux extrémités (souvent à 45° ou 60°). Elles se rejoignent bout à bout et forment une ligne en zigzag continue. En anglais : chevron.\n\nLe point de Hongrie est typique des appartements bourgeois et haussmanniens ; les bâtons rompus, plus anciens, sont présents dès le XVIIe siècle.",
   "takeaway": "Astuce mnémotechnique : au point de Hongrie, les pointes forment des flèches nettes ; aux bâtons rompus, les lames « se cognent ».",
   "author": null,
-  "wiki": "Parquetry"
+  "wiki": "Parquetry",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Parquet_(construction)"
+   }
+  ],
+  "image": {
+   "src": "images/chevron-hongrie.jpg",
+   "credit": "Donar Reiskoffer",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:De_Notelaer_(048).jpg"
+  }
  },
  {
   "id": "terrazzo",
@@ -367,7 +739,19 @@
   "body": "Le terrazzo (« terrasse » en italien) apparaît dans la région de Venise il y a plusieurs siècles. Les artisans récupèrent les éclats de marbre des chantiers de palais, les noient dans un mortier, puis poncent la surface pour obtenir un sol lisse et brillant.\n\nC'est donc à l'origine un matériau d'économie circulaire. Le terrazzo a connu un grand succès dans l'architecture moderniste, puis un retour spectaculaire dans les années 2010, en sols, plans de travail, carreaux et même objets.\n\nAujourd'hui, on trouve des terrazzos intégrant verre recyclé, coquillages ou brique.",
   "takeaway": "Le terrazzo est très résistant mais poreux : prévois un traitement de surface, surtout en cuisine.",
   "author": null,
-  "wiki": "Terrazzo"
+  "wiki": "Terrazzo",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Granito"
+   }
+  ],
+  "image": {
+   "src": "images/terrazzo.jpg",
+   "credit": "Ned Hartley",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Terrazzo_entryway.jpg"
+  }
  },
  {
   "id": "tadelakt",
@@ -377,7 +761,19 @@
   "body": "Originaire de la région de Marrakech, le tadelakt est un enduit à la chaux traditionnellement utilisé dans les hammams.\n\nAprès application, l'artisan le serre et le lustre avec un galet, puis le traite au savon noir. Une réaction entre la chaux et le savon le rend imperméable à l'eau, avec un aspect satiné et doux au toucher, sans joints.\n\nC'est pour cela qu'il est très apprécié dans les salles de bains contemporaines, pour les douches à l'italienne ou les vasques. Sa pose demande un vrai savoir-faire : c'est un travail d'artisan.",
   "takeaway": "Le tadelakt nécessite un entretien au savon noir régulier : à expliquer au client avant de le proposer.",
   "author": null,
-  "wiki": "Tadelakt"
+  "wiki": "Tadelakt",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tadelakt"
+   }
+  ],
+  "image": {
+   "src": "images/tadelakt.jpg",
+   "credit": "Stéphane Baron",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Echantillon_Tadelakt-St%C3%A9phane_Baron.jpg"
+  }
  },
  {
   "id": "wabi-sabi",
@@ -387,7 +783,19 @@
   "body": "Issu de l'esthétique liée au bouddhisme zen et à la cérémonie du thé, le wabi-sabi valorise ce qui est simple, modeste, imparfait et marqué par le temps.\n\nEn intérieur, cela se traduit par : des matières brutes et naturelles (bois non traité, lin froissé, argile, enduits à la chaux), des céramiques faites main aux formes irrégulières, une palette terreuse et une certaine sobriété.\n\nLe kintsugi, l'art de réparer une céramique cassée à la laque et à la poudre d'or, en est une expression célèbre : la cicatrice devient une beauté.",
   "takeaway": "Une patine, une fissure réparée, un bois usé racontent une histoire : ne cherche pas toujours à tout remplacer par du neuf.",
   "author": null,
-  "wiki": "Kintsugi"
+  "wiki": "Kintsugi",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Kintsugi"
+   }
+  ],
+  "image": {
+   "src": "images/wabi-sabi.jpg",
+   "credit": "Daderot",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tea_bowl,_Korea,_Joseon_dynasty,_16th_century_AD,_Mishima-hakeme_type,_buncheong_ware,_stoneware_with_white_engobe_and_translucent,_greenish-gray_glaze,_gold_lacquer_-_Ethnological_Museum,_Berlin_-_DSC02061.JPG"
+  }
  },
  {
   "id": "hygge",
@@ -397,7 +805,19 @@
   "body": "Au Danemark, le hygge (à prononcer à peu près « hu-gueu ») est un état d'esprit : se sentir bien, au chaud, en confiance, souvent en compagnie de proches.\n\nEn décoration, il se traduit par : une lumière douce et basse (les Danois sont parmi les plus grands consommateurs de bougies d'Europe), des matières chaleureuses (laine, bois, céramique), des coins cocooning pour lire ou discuter.\n\nLe design scandinave (Arne Jacobsen, Hans Wegner, Poul Henningsen…) est né en partie de cette culture : des intérieurs pensés pour les longs hivers sombres.",
   "takeaway": "Le hygge passe surtout par la lumière : remplace un éclairage zénithal par plusieurs lampes basses et chaudes.",
   "author": null,
-  "wiki": "Hygge"
+  "wiki": "Hygge",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Hygge"
+   }
+  ],
+  "image": {
+   "src": "images/hygge.jpg",
+   "credit": "Bob Jenkin",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Hygge_moment.jpg"
+  }
  },
  {
   "id": "ph-lamp",
@@ -407,7 +827,19 @@
   "body": "Dans les années 1920, l'arrivée de l'ampoule électrique crée une lumière jugée agressive. Le designer danois Poul Henningsen se donne pour mission de la rendre douce.\n\nSes lampes PH (dès 1925-1926) utilisent plusieurs abat-jour superposés, calculés pour diriger la lumière, la diffuser et masquer complètement la source, quel que soit l'angle de vue. Sa célèbre suspension PH Artichoke (1958) pousse le principe à l'extrême avec ses dizaines de « feuilles ».\n\nC'est l'un des fondements de l'éclairage scandinave : une lumière agréable compte plus que la puissance.",
   "takeaway": "Teste toujours une suspension en t'asseyant : si tu vois l'ampoule depuis le canapé ou la table, c'est éblouissant.",
   "author": "Poul Henningsen",
-  "wiki": "PH-lamp"
+  "wiki": "PH-lamp",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/PH-lamp"
+   }
+  ],
+  "image": {
+   "src": "images/ph-lamp.jpg",
+   "credit": "Holger Damgaard (1870-1945)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PH_Lampen.jpg"
+  }
  },
  {
   "id": "pantone-annee",
@@ -417,7 +849,13 @@
   "body": "Depuis 2000 (et un premier choix, Cerulean, un bleu ciel), l'institut Pantone annonce chaque année en décembre une couleur censée refléter l'air du temps pour l'année suivante.\n\nLe choix est fait après des mois d'observation des tendances en mode, art, design, technologie et voyages. Il influence ensuite les collections de textiles, d'objets et de peintures.\n\nPour un architecte d'intérieur, c'est surtout un indicateur de tendance : rarement une couleur à poser sur tous les murs, mais une bonne piste pour les accents, textiles et accessoires.",
   "takeaway": "Utilise la couleur de l'année en 10 % d'accent (cf. règle 60-30-10) : elle se renouvelle facilement.",
   "author": null,
-  "wiki": "Pantone"
+  "wiki": "Pantone",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Pantone_(entreprise)"
+   }
+  ]
  },
  {
   "id": "salone-milano",
@@ -457,7 +895,19 @@
   "body": "Une pièce entièrement claire peut paraître fade ou flotter visuellement. Une petite touche de noir (un pied de lampe, un cadre, une poignée, une chaise, un vase) donne de la profondeur et structure l'espace.\n\nLe noir agit comme la ponctuation d'une phrase : il aide l'œil à se poser.\n\nCette astuce circule chez de nombreux décorateurs. Elle fonctionne aussi avec un bronze très foncé ou un bleu nuit si le noir pur semble trop dur.",
   "takeaway": "Regarde une photo de la pièce en noir et blanc : si tout est gris moyen, il manque du contraste.",
   "author": null,
-  "wiki": "Black"
+  "wiki": "Black",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Noir"
+   }
+  ],
+  "image": {
+   "src": "images/un-objet-noir.png",
+   "credit": "Jon Bodsworth",
+   "license": "Copyrighted free use",
+   "source": "https://commons.wikimedia.org/wiki/File:Tutankhamun_jackal_(blacked).png"
+  }
  },
  {
   "id": "regle-impairs",
@@ -467,7 +917,19 @@
   "body": "Sur une console, une étagère ou une table basse, les compositions en nombre impair (3, 5) paraissent plus dynamiques et moins figées que les paires.\n\nPour réussir un trio d'objets :\n• Varie les hauteurs (un grand, un moyen, un bas), en formant un triangle.\n• Varie les formes (vertical, rond, horizontal).\n• Garde un point commun (couleur, matière ou style) pour la cohérence.\n\nLa symétrie (deux lampes identiques de part et d'autre d'un buffet) reste très élégante dans un esprit classique : l'impair est surtout utile pour les petits objets.",
   "takeaway": "Pense « grand, moyen, petit » et superpose légèrement les objets pour créer de la profondeur.",
   "author": null,
-  "wiki": "Still life"
+  "wiki": "Still life",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Nature_morte"
+   }
+  ],
+  "image": {
+   "src": "images/regle-impairs.jpg",
+   "credit": "Juan Sánchez Cotán",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Juan_S%C3%A1nchez_Cot%C3%A1n_-_Still_Life_with_Game,_Vegetables_and_Fruit,_1602.jpg"
+  }
  },
  {
   "id": "peinture-plafond",
@@ -477,7 +939,19 @@
   "body": "Le plafond est presque toujours laissé blanc, alors qu'il représente une grande surface.\n\nQuelques effets possibles :\n• Plafond plus foncé que les murs : il descend visuellement et crée une atmosphère enveloppante, parfait pour une chambre ou une salle à manger.\n• Plafond dans la même couleur que les murs (« color drenching ») : les angles disparaissent, la pièce paraît plus haute et plus enveloppante à la fois.\n• Plafond légèrement teinté (un blanc rosé, un bleu très pâle) : il réchauffe ou rafraîchit subtilement la lumière.\n\nEn finition, le mat est conseillé pour masquer les défauts.",
   "takeaway": "Essaie le « color drenching » (murs, plinthes, portes et plafond d'une même teinte) pour un effet très contemporain.",
   "author": null,
-  "wiki": "Ceiling"
+  "wiki": "Ceiling",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Plafond_(architecture)"
+   }
+  ],
+  "image": {
+   "src": "images/peinture-plafond.jpg",
+   "credit": "Gianni Careddu",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ravenna,_basilica_di_San_Vitale_(036).jpg"
+  }
  },
  {
   "id": "lrv",
@@ -487,7 +961,19 @@
   "body": "Le LRV (Light Reflectance Value, ou coefficient de réflexion lumineuse) est un chiffre de 0 à 100 que beaucoup de fabricants indiquent sur leurs nuanciers.\n\n• Au-dessus de 70 environ : couleurs très claires, qui renvoient beaucoup de lumière.\n• Autour de 50 : couleurs moyennes.\n• En dessous de 20 : couleurs sombres, qui absorbent la lumière.\n\nC'est très utile pour une pièce peu lumineuse : on peut choisir une couleur avec du caractère mais un LRV encore assez élevé. Le LRV sert aussi en accessibilité, pour garantir un contraste suffisant entre murs, sols et portes pour les personnes malvoyantes.",
   "takeaway": "Dans une pièce orientée au nord, privilégie des teintes chaudes avec un LRV élevé.",
   "author": null,
-  "wiki": "Light reflectance value"
+  "wiki": "Light reflectance value",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Light_reflectance_value"
+   }
+  ],
+  "image": {
+   "src": "images/lrv.png",
+   "credit": "Holly.purpler",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Reflectance_of_Electromagnetic_Energy.png"
+  }
  },
  {
   "id": "orientation-lumiere",
@@ -497,7 +983,13 @@
   "body": "La lumière naturelle n'a pas la même couleur selon l'orientation (repères valables dans l'hémisphère nord) :\n\n• Nord : lumière froide, bleutée et stable. Les couleurs froides y paraissent tristes ; privilégie des teintes chaudes (beiges rosés, ocres, terracotta, blancs crème).\n• Sud : lumière chaude et intense. Presque toutes les couleurs fonctionnent ; les teintes froides apportent de la fraîcheur.\n• Est : lumière chaude le matin, plus froide l'après-midi.\n• Ouest : lumière douce le matin, très chaude et dorée en fin de journée.\n\nC'est pour ça qu'un échantillon ne se juge jamais en magasin.",
   "takeaway": "Peins de grands échantillons (au moins A3) sur plusieurs murs et observe-les le matin, l'après-midi et le soir.",
   "author": null,
-  "wiki": "Daylighting"
+  "wiki": "Daylighting",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Daylighting"
+   }
+  ]
  },
  {
   "id": "plinthes-portes",
@@ -507,7 +999,19 @@
   "body": "Dans beaucoup d'intérieurs, les plinthes, encadrements et portes sont peints en blanc par habitude. Résultat : ils découpent les murs en morceaux.\n\nLes peindre dans la même teinte que les murs (dans une finition un peu plus satinée, plus résistante) crée une continuité qui agrandit l'espace et donne un aspect très « architecte ».\n\nÀ l'inverse, peindre les boiseries dans une teinte plus foncée ou contrastée les met en valeur : une option intéressante dans les intérieurs anciens aux moulures remarquables.",
   "takeaway": "Même teinte, finition différente : mat pour les murs, satiné pour les boiseries.",
   "author": null,
-  "wiki": "Baseboard"
+  "wiki": "Baseboard",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Plinthe"
+   }
+  ],
+  "image": {
+   "src": "images/plinthes-portes.png",
+   "credit": "Egmason",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wall.svg"
+  }
  },
  {
   "id": "moodboard",
@@ -517,7 +1021,19 @@
   "body": "Un moodboard numérique est utile, mais un intérieur se vit avec les mains et à la lumière réelle. Les designers travaillent souvent avec une planche physique :\n\n• Échantillons de sol (bois, pierre, carrelage).\n• Nuances de peinture.\n• Tissus (rideaux, canapé, coussins).\n• Métaux (poignées, robinetterie, luminaires).\n\nPose-les ensemble, à plat, dans la pièce concernée, et observe-les à différents moments de la journée. Les associations qui fonctionnent à l'écran ne fonctionnent pas toujours en vrai.",
   "takeaway": "Dans ta planche, respecte les proportions : un grand échantillon pour le sol, un petit pour les accents.",
   "author": null,
-  "wiki": "Mood board"
+  "wiki": "Mood board",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mood_board"
+   }
+  ],
+  "image": {
+   "src": "images/moodboard.jpg",
+   "credit": "Aminabell",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moodboard.jpg"
+  }
  },
  {
   "id": "metaux-mix",
@@ -527,7 +1043,19 @@
   "body": "Mélanger les finitions métalliques donne un intérieur plus riche et moins « tout sorti du même catalogue ». Quelques règles :\n\n• Limite-toi à 2, voire 3 finitions par pièce.\n• Choisis un métal dominant (par exemple le laiton) et un métal secondaire (par exemple le noir mat).\n• Répète chaque métal au moins deux fois dans la pièce pour qu'il paraisse voulu.\n• Harmonise les températures : métaux chauds (laiton, cuivre, bronze) et froids (chrome, nickel, inox) peuvent cohabiter, mais avec un fil conducteur.\n\nEn salle de bains, robinetterie et accessoires d'une même zone gagnent à être identiques.",
   "takeaway": "Règle simple : un métal dominant, un secondaire, chacun répété au moins deux fois.",
   "author": null,
-  "wiki": "Brass"
+  "wiki": "Brass",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Laiton"
+   }
+  ],
+  "image": {
+   "src": "images/metaux-mix.jpg",
+   "credit": "Muhammad Zaman al-Munajjim al-Asturlabi",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Planispheric_Astrolabe_MET_DP105325.jpg"
+  }
  },
  {
   "id": "pieds-meubles",
@@ -537,7 +1065,19 @@
   "body": "Quand l'œil voit le sol continuer sous un canapé, un buffet ou une baignoire, il perçoit plus de surface. Les meubles posés directement au sol, eux, « coupent » l'espace.\n\nC'est pourquoi le mobilier mid-century, souvent haut sur pieds fins, fonctionne si bien dans les appartements compacts.\n\nMême principe pour les meubles suspendus (vasques, meubles TV, chevets) : ils libèrent le sol, facilitent le ménage et allègent la pièce.",
   "takeaway": "Dans un petit salon, vise au moins un canapé ou un meuble principal posé sur pieds apparents.",
   "author": null,
-  "wiki": "Mid-century modern"
+  "wiki": "Mid-century modern",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Mid-century_modern"
+   }
+  ],
+  "image": {
+   "src": "images/pieds-meubles.jpg",
+   "credit": "GeorgeLouis",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_Mid-Century_Modern_Home_with_open-beam_ceiling_1960.jpg"
+  }
  },
  {
   "id": "sejour-zones",
@@ -547,7 +1087,19 @@
   "body": "Les espaces ouverts (cuisine + séjour + salle à manger) manquent souvent de structure. Sans cloison, on peut zoner avec :\n\n• Les tapis : un tapis par zone, qui délimite le salon et la salle à manger.\n• Les luminaires : une suspension au-dessus de la table, un lampadaire dans le coin lecture.\n• Le mobilier : un canapé dos à la cuisine crée une frontière naturelle ; une console derrière renforce l'effet.\n• Les plafonds et les sols : un changement de revêtement ou un faux plafond localisé.\n• Les couleurs : un mur ou un soubassement de couleur pour une zone précise.\n\nL'objectif : que chaque usage ait son « territoire » tout en gardant la fluidité.",
   "takeaway": "Une suspension centrée au-dessus de la table à manger suffit souvent à créer une vraie « pièce » dans la pièce.",
   "author": null,
-  "wiki": "Open plan"
+  "wiki": "Open plan",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Am%C3%A9nagement_en_open_space"
+   }
+  ],
+  "image": {
+   "src": "images/sejour-zones.jpg",
+   "credit": "VeronicaTherese",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:OpenPlanRedBalloon1.jpg"
+  }
  },
  {
   "id": "eames-besoin",
@@ -557,7 +1109,19 @@
   "body": "Charles Eames a répété cette idée dans plusieurs entretiens : avant de dessiner, il faut comprendre précisément le problème à résoudre.\n\nPour un architecte d'intérieur, cela veut dire que l'entretien avec le client est un outil de conception à part entière : comment vit-il, que range-t-il, reçoit-il souvent, a-t-il des enfants ou des animaux, télétravaille-t-il ?\n\nLes Eames eux-mêmes ont passé leur vie à observer les usages, que ce soit pour des chaises, des films, des expositions ou des jouets.",
   "takeaway": "Prépare un questionnaire d'usages précis pour chaque nouveau client : c'est la vraie base du projet.",
   "author": "Charles Eames",
-  "wiki": "Charles Eames"
+  "wiki": "Charles Eames",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Charles_Eames"
+   }
+  ],
+  "image": {
+   "src": "images/eames-besoin.jpg",
+   "credit": "Herbert Matter [1]",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Charles_Eames_in_Arts_%26_Architecture,_January_1945_(page_41_crop).jpg"
+  }
  },
  {
   "id": "vitrines-stockage",
@@ -567,7 +1131,19 @@
   "body": "Les rangements ouverts (étagères, niches) sont beaux sur les photos mais se remplissent vite et accumulent la poussière. Les rangements entièrement fermés, eux, peuvent rendre une pièce froide.\n\nUn bon équilibre, souvent recommandé par les décorateurs : environ 80 % de rangements fermés pour le quotidien, et 20 % ouverts pour exposer livres, céramiques et objets qui racontent quelque chose.\n\nDans une cuisine, par exemple : des meubles hauts fermés et une seule étagère ouverte pour la vaisselle préférée.",
   "takeaway": "Les rangements ouverts doivent être « éditables » : ce qu'on y pose doit pouvoir être exposé en permanence.",
   "author": null,
-  "wiki": "Shelf (storage)"
+  "wiki": "Shelf (storage)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89tag%C3%A8re"
+   }
+  ],
+  "image": {
+   "src": "images/vitrines-stockage.jpg",
+   "credit": "Joanbanjo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Atifells_de_cuina_andalusins,_Museu_Arqueol%C3%B2gic_Municipal_d%27Alcoi.JPG"
+  }
  },
  {
   "id": "klein-ikb",
@@ -577,7 +1153,19 @@
   "body": "Fasciné par la profondeur du pigment bleu outremer, Yves Klein cherche un liant qui ne ternisse pas sa couleur. Avec le marchand de couleurs Édouard Adam, il met au point un liant à base de résine synthétique qui préserve l'éclat du pigment pur.\n\nEn 1960, il dépose une enveloppe Soleau pour protéger sa formule : c'est l'IKB, International Klein Blue.\n\nCe bleu intense, presque électrique, inspire encore les designers : en mur d'accent, sur un meuble laqué ou un textile, il agit comme une œuvre d'art à lui seul.",
   "takeaway": "Une couleur très saturée fonctionne mieux sur une petite surface ou un objet bien choisi que sur tous les murs.",
   "author": "Yves Klein",
-  "wiki": "International Klein Blue"
+  "wiki": "International Klein Blue",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/International_Klein_Blue"
+   }
+  ],
+  "image": {
+   "src": "images/klein-ikb.jpg",
+   "credit": "Yves Klein",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:IKB_191.jpg"
+  }
  },
  {
   "id": "mobilier-national",
@@ -587,7 +1175,19 @@
   "body": "Héritier du Garde-Meuble de la Couronne créé au XVIIe siècle, le Mobilier national meuble aujourd'hui les palais de la République, les ministères et les ambassades.\n\nIl conserve des collections immenses de meubles, tapisseries, tapis et objets, du XVIIe siècle à nos jours. Il gère aussi des manufactures historiques comme les Gobelins, Beauvais et la Savonnerie.\n\nSurtout, il continue de commander du mobilier contemporain à des designers, via son atelier de recherche et de création (l'ARC), fondé en 1964.",
   "takeaway": "La Galerie des Gobelins, à Paris, accueille régulièrement des expositions : une belle sortie d'inspiration.",
   "author": null,
-  "wiki": "Mobilier national"
+  "wiki": "Mobilier national",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Mobilier_national"
+   }
+  ],
+  "image": {
+   "src": "images/mobilier-national.jpg",
+   "credit": "Titlutin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_du_Mobilier_national_-_rue_Berbier-du-Mets_-_2024_(02).jpg"
+  }
  },
  {
   "id": "chaise-thonet-14",
@@ -607,7 +1207,19 @@
   "body": "C'est un phénomène bien connu des coloristes : sur une grande surface, une couleur paraît plus intense que sur une petite pastille. Les murs se reflètent aussi entre eux, ce qui amplifie la teinte dans les angles.\n\nLes réflexes des pros :\n• Peindre de grands échantillons (au moins 50 × 50 cm, ou sur une feuille A3 qu'on déplace).\n• Les placer sur plusieurs murs, loin des autres couleurs fortes.\n• Les observer à différents moments de la journée et à la lumière artificielle du soir.\n• En cas de doute entre deux teintes, choisir la plus claire et la plus « grisée ».",
   "takeaway": "Une teinte qui paraît un peu trop terne sur le nuancier sera souvent parfaite au mur.",
   "author": null,
-  "wiki": "Paint"
+  "wiki": "Paint",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Peinture_(mati%C3%A8re)"
+   }
+  ],
+  "image": {
+   "src": "images/couleur-echantillon.jpg",
+   "credit": "Joyful spherical creature",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Multicolored_tempera_paints.jpg"
+  }
  },
  {
   "id": "deco-entree",
@@ -617,7 +1229,19 @@
   "body": "Petite et peu utilisée en temps de vie, l'entrée est pourtant la première chose que l'on voit en arrivant. Elle annonce le style de toute la maison.\n\nParce qu'on n'y reste que quelques instants, on peut y oser davantage : un papier peint audacieux, une couleur profonde, un grand miroir ancien, un luminaire spectaculaire.\n\nCôté fonctionnel, elle doit accueillir : un endroit pour poser les clés, s'asseoir pour se déchausser, suspendre un manteau, et un miroir pour un dernier coup d'œil.",
   "takeaway": "Check-list entrée : vide-poche, assise, patères, miroir, bonne lumière.",
   "author": null,
-  "wiki": "Foyer"
+  "wiki": "Foyer",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Hall_d'immeuble"
+   }
+  ],
+  "image": {
+   "src": "images/deco-entree.jpg",
+   "credit": "Sdkb",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apartment_building_lobby.jpg"
+  }
  },
  {
   "id": "rietveld-rouge-bleu",
@@ -627,7 +1251,19 @@
   "body": "Dessinée vers 1917-1918 par le menuisier néerlandais Gerrit Rietveld, la chaise est d'abord en bois brut. Elle reçoit ses couleurs primaires vers 1923, quand Rietveld rejoint le mouvement De Stijl, celui de Piet Mondrian.\n\nSes planches et baguettes standardisées se croisent sans s'emboîter, comme des lignes dans l'espace. Elle n'est pas réputée confortable : c'est une démonstration de ce que pourrait être un mobilier simple, constructible en série et abstrait.",
   "takeaway": "Certains meubles iconiques sont des idées avant d'être des objets : on les expose plus qu'on ne s'y assoit.",
   "author": "Gerrit Rietveld",
-  "wiki": "Red and Blue Chair"
+  "wiki": "Red and Blue Chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chaise_rouge_et_bleue"
+   }
+  ],
+  "image": {
+   "src": "images/rietveld-rouge-bleu.jpg",
+   "credit": "Sailko",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gerrit_thomas_rietveld,_red-blue_chair,_1946-56_ca.jpg"
+  }
  },
  {
   "id": "maison-schroder",
@@ -637,7 +1273,19 @@
   "body": "Truus Schröder, jeune veuve, demande à Gerrit Rietveld une maison pour vivre avec ses trois enfants. À l'étage, des panneaux coulissants permettent de passer en quelques gestes d'un grand espace ouvert le jour à plusieurs chambres la nuit.\n\nLa maison applique les couleurs et les plans de De Stijl à l'architecture. Elle est inscrite au patrimoine mondial de l'UNESCO depuis 2000.",
   "takeaway": "Les cloisons mobiles ne sont pas une idée de loft contemporain : elles ont un siècle.",
   "author": "Gerrit Rietveld",
-  "wiki": "Rietveld Schröder House"
+  "wiki": "Rietveld Schröder House",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Maison_Schr%C3%B6der_de_Rietveld"
+   }
+  ],
+  "image": {
+   "src": "images/maison-schroder.jpg",
+   "credit": "User:Husky",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG"
+  }
  },
  {
   "id": "villa-savoye",
@@ -647,7 +1295,13 @@
   "body": "Pilotis, toit-jardin, plan libre, fenêtre en bandeau, façade libre : tout y est. Conçue par Le Corbusier et Pierre Jeanneret pour la famille Savoye comme maison de week-end, elle semble flotter au-dessus de la prairie.\n\nÀ l'intérieur, une rampe relie les niveaux et crée une « promenade architecturale ». La maison a pourtant eu de gros problèmes d'infiltrations, au grand désespoir de ses propriétaires. Elle se visite aujourd'hui.",
   "takeaway": "La « promenade architecturale » : penser un intérieur comme un parcours, avec des points de vue qui se dévoilent.",
   "author": "Le Corbusier",
-  "wiki": "Villa Savoye"
+  "wiki": "Villa Savoye",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Villa_Savoye"
+   }
+  ]
  },
  {
   "id": "barcelona-chair",
@@ -657,7 +1311,19 @@
   "body": "Ludwig Mies van der Rohe et Lilly Reich conçoivent le pavillon allemand de l'Exposition internationale de Barcelone de 1929 : un espace de marbre, d'onyx, de verre et d'eau. Ils y placent des sièges d'apparat, en acier et cuir capitonné, prévus pour l'accueil du roi Alphonse XIII.\n\nLe pavillon a été démonté après l'exposition puis reconstruit à l'identique dans les années 1980. La chaise, elle, est éditée par Knoll et reste un classique des halls d'entrée.",
   "takeaway": "Le capitonnage de la Barcelona est fait de bandes de cuir cousues : c'est ce qui permet de reconnaître une bonne édition d'une copie.",
   "author": "Mies van der Rohe & Lilly Reich",
-  "wiki": "Barcelona chair"
+  "wiki": "Barcelona chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chaise_Barcelone"
+   }
+  ],
+  "image": {
+   "src": "images/barcelona-chair.jpg",
+   "credit": "sailko",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngv_design,_ludwig_mies_van_der_rohe_%26_co,_barcelona_chair.JPG"
+  }
  },
  {
   "id": "lilly-reich",
@@ -667,7 +1333,19 @@
   "body": "Designer allemande spécialiste du textile et de l'aménagement d'expositions, Lilly Reich collabore avec Mies van der Rohe de 1926 à la fin des années 1930. Elle participe notamment au pavillon de Barcelone et à la villa Tugendhat à Brno.\n\nElle est aussi l'une des rares femmes à avoir dirigé un atelier au Bauhaus (l'atelier d'aménagement intérieur et de tissage). Son rôle a été longtemps minimisé ; les historiens le réévaluent aujourd'hui.",
   "takeaway": "Derrière beaucoup de « grands noms » se cachent des collaborations : citer les deux est plus juste.",
   "author": "Lilly Reich",
-  "wiki": "Lilly Reich"
+  "wiki": "Lilly Reich",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Lilly_Reich"
+   }
+  ],
+  "image": {
+   "src": "images/lilly-reich.jpg",
+   "credit": "design TOP 100",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lillyreich04.jpg"
+  }
  },
  {
   "id": "villa-tugendhat",
@@ -677,7 +1355,19 @@
   "body": "Construite entre 1928 et 1930 à Brno, en actuelle Tchéquie, par Mies van der Rohe (avec Lilly Reich pour l'intérieur), la villa Tugendhat possède un grand séjour ouvert délimité par un mur d'onyx doré venu du Maroc et une cloison semi-circulaire en ébène de Macassar.\n\nLes immenses baies vitrées pouvaient descendre électriquement dans le sol, une prouesse pour l'époque. La villa est inscrite au patrimoine mondial de l'UNESCO.",
   "takeaway": "Un seul matériau exceptionnel peut suffire à structurer et sublimer un grand espace ouvert.",
   "author": "Mies van der Rohe",
-  "wiki": "Villa Tugendhat"
+  "wiki": "Villa Tugendhat",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Villa_Tugendhat"
+   }
+  ],
+  "image": {
+   "src": "images/villa-tugendhat.jpg",
+   "credit": "Petr1987",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vila_Tugendhat_exterior_Dvorak2.JPG"
+  }
  },
  {
   "id": "wiener-werkstatte",
@@ -687,7 +1377,19 @@
   "body": "Josef Hoffmann et Koloman Moser fondent la Wiener Werkstätte (« ateliers viennois ») avec l'industriel Fritz Waerndorfer. Inspirés par les Arts & Crafts anglais, ils produisent meubles, orfèvrerie, textiles, bijoux, avec une esthétique géométrique faite de carrés et de quadrillages.\n\nLeur idéal est l'œuvre d'art totale (Gesamtkunstwerk) : architecture, décor et objets forment un tout cohérent.",
   "takeaway": "Le quadrillage noir et blanc qu'on retrouve dans beaucoup d'intérieurs graphiques vient tout droit de Hoffmann.",
   "author": "Josef Hoffmann",
-  "wiki": "Wiener Werkstätte"
+  "wiki": "Wiener Werkstätte",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Wiener_Werkst%C3%A4tte"
+   }
+  ],
+  "image": {
+   "src": "images/wiener-werkstatte.png",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:WW_logo.svg"
+  }
  },
  {
   "id": "palais-stoclet",
@@ -697,7 +1399,19 @@
   "body": "Construit entre 1905 et 1911 pour le banquier Adolphe Stoclet, le palais est l'exemple le plus complet d'œuvre d'art totale de la Sécession viennoise. Josef Hoffmann et la Wiener Werkstätte dessinent tout : façades, meubles, luminaires, argenterie.\n\nDans la salle à manger, Gustav Klimt réalise une frise en mosaïque, avec son célèbre « Arbre de vie ». Le palais, toujours propriété privée, est inscrit au patrimoine mondial de l'UNESCO.",
   "takeaway": "Une palette de matériaux réduite et répétée partout donne une incroyable cohérence à un lieu.",
   "author": "Josef Hoffmann",
-  "wiki": "Stoclet Palace"
+  "wiki": "Stoclet Palace",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Palais_Stoclet"
+   }
+  ],
+  "image": {
+   "src": "images/palais-stoclet.jpg",
+   "credit": "PtrQs",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:20120923_Brussels_PalaisStoclet_Hoffmann_DSC06725_PtrQs.jpg"
+  }
  },
  {
   "id": "mackintosh",
@@ -707,7 +1421,19 @@
   "body": "Architecte et designer de Glasgow, Charles Rennie Mackintosh travaille autour de 1900 avec sa femme, l'artiste Margaret Macdonald. Leur style mêle lignes verticales, motifs de roses stylisées et intérieurs blancs lumineux.\n\nSes chaises à très haut dossier, comme celles des salons de thé de Miss Cranston à Glasgow, servent à créer des « pièces dans la pièce » autour des tables. La Hill House, près de Glasgow, est l'une de ses maisons les plus complètes.",
   "takeaway": "Le mobilier peut aussi être de l'architecture : un haut dossier délimite un espace sans cloison.",
   "author": "Charles Rennie Mackintosh",
-  "wiki": "Charles Rennie Mackintosh"
+  "wiki": "Charles Rennie Mackintosh",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Charles_Rennie_Mackintosh"
+   }
+  ],
+  "image": {
+   "src": "images/mackintosh.jpg",
+   "credit": "James Craig Annan",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Charles-Rennie-Mackintosh.jpg"
+  }
  },
  {
   "id": "hotel-tassel",
@@ -717,7 +1443,19 @@
   "body": "L'architecte belge Victor Horta y dessine un escalier où le fer forgé, les peintures murales et la mosaïque du sol se prolongent en courbes végétales, la fameuse « ligne coup de fouet ».\n\nHorta conçoit aussi le plan autour de la lumière, avec un puits central qui éclaire le cœur de la maison. L'hôtel Tassel et trois autres maisons de Horta à Bruxelles sont inscrits au patrimoine mondial de l'UNESCO.",
   "takeaway": "Pour reconnaître l'Art nouveau : courbes inspirées des plantes, fer forgé, vitraux et asymétrie.",
   "author": "Victor Horta",
-  "wiki": "Hôtel Tassel"
+  "wiki": "Hôtel Tassel",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_Tassel"
+   }
+  ],
+  "image": {
+   "src": "images/hotel-tassel.jpg",
+   "credit": "Karl Stas",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Victor_Horta_Hotel_Tassel.JPG"
+  }
  },
  {
   "id": "guimard-metro",
@@ -727,7 +1465,19 @@
   "body": "Pour l'ouverture du métro parisien en 1900, Hector Guimard conçoit des édicules et entourages en fonte peinte, en éléments standardisés et démontables, aux formes végétales.\n\nTrès critiquées à l'époque, beaucoup ont été détruites. Celles qui restent sont protégées ; les deux édicules à verrière d'origine encore en place se trouvent à Porte Dauphine et Abbesses (cette dernière déménagée depuis l'Hôtel de Ville).",
   "takeaway": "L'Art nouveau a aussi su penser la série : les pièces de Guimard étaient modulaires et fabriquées en fonderie.",
   "author": "Hector Guimard",
-  "wiki": "Hector Guimard"
+  "wiki": "Hector Guimard",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Hector_Guimard"
+   }
+  ],
+  "image": {
+   "src": "images/guimard-metro.jpg",
+   "credit": "Unknown photographer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hector-Guimard-(1907).jpg"
+  }
  },
  {
   "id": "ecole-nancy",
@@ -737,7 +1487,19 @@
   "body": "En 1901, Émile Gallé fonde l'Alliance provinciale des industries d'art, qu'on appelle l'École de Nancy. Ébénistes, verriers et ferronniers y puisent leur inspiration dans la flore lorraine : ombelles, nénuphars, libellules.\n\nLouis Majorelle signe des meubles aux bronzes sculptés, la maison Daum des verreries. Le musée de l'École de Nancy et la villa Majorelle permettent de découvrir ces intérieurs.",
   "takeaway": "La villa Majorelle à Nancy est une belle visite pour voir un intérieur Art nouveau complet.",
   "author": "Émile Gallé",
-  "wiki": "École de Nancy"
+  "wiki": "École de Nancy",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89cole_de_Nancy_(art)"
+   }
+  ],
+  "image": {
+   "src": "images/ecole-nancy.jpg",
+   "credit": "dalbera from Paris, France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vitrail_de_Jacques_Gruber_(mus%C3%A9e_de_lEcole_de_Nancy)_(7932913588).jpg"
+  }
  },
  {
   "id": "styles-louis",
@@ -747,7 +1509,19 @@
   "body": "• Louis XIV : majesté et symétrie, lignes droites, bois doré, marqueterie Boulle (écaille et laiton).\n• Louis XV (style rocaille) : tout s'arrondit. Pieds galbés en « cabriole », dossiers chantournés, motifs de coquilles, meubles plus intimes et confortables.\n• Louis XVI : retour à la ligne droite après les fouilles de Pompéi et d'Herculanum. Pieds fuselés et cannelés, médaillons, guirlandes et motifs antiques.\n\nLes styles débordent souvent des règnes : le style Louis XVI apparaît avant le couronnement de 1774.",
   "takeaway": "Le plus simple pour dater un siège : regarde les pieds. Galbés = Louis XV, droits et cannelés = Louis XVI.",
   "author": null,
-  "wiki": "Louis XV style"
+  "wiki": "Louis XV style",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Style_Louis_XV"
+   }
+  ],
+  "image": {
+   "src": "images/styles-louis.jpg",
+   "credit": "NonOmnisMoriar",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Salon_de_la_princesse_hotel_de_soubise.jpg"
+  }
  },
  {
   "id": "style-empire",
@@ -757,7 +1531,19 @@
   "body": "Charles Percier et Pierre-François-Léonard Fontaine aménagent les résidences impériales et diffusent leurs modèles dans un recueil de décorations intérieures publié à partir de 1801.\n\nLe style Empire est solennel : formes massives et symétriques, acajou, bronzes dorés, motifs antiques et symboles du pouvoir (aigles, abeilles, couronnes de laurier, sphinx rapportés de la campagne d'Égypte). C'est un style au service du prestige impérial.",
   "takeaway": "Abeilles et aigles sur un meuble ? C'est presque toujours une signature Empire.",
   "author": "Percier et Fontaine",
-  "wiki": "Empire style"
+  "wiki": "Empire style",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Style_Empire"
+   }
+  ],
+  "image": {
+   "src": "images/style-empire.jpg",
+   "credit": "Guillaume Abel Blouet / Jean-Nicolas Huyot / Louis-Robert Goust / Jean-François Chalgrin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe,_Paris_5_February_2019.jpg"
+  }
  },
  {
   "id": "recamier",
@@ -767,7 +1553,19 @@
   "body": "En 1800, le peintre Jacques-Louis David commence le portrait de Madame Récamier, allongée sur un lit de repos à l'antique. Le tableau, resté inachevé, est aujourd'hui au Louvre.\n\nLe meuble, aux deux chevets enroulés de hauteur égale ou inégale, prend ensuite son nom. On parle aussi de méridienne pour les modèles à un seul dossier montant.",
   "takeaway": "Récamier, méridienne, chaise longue : trois noms, trois formes. Un bon vocabulaire rassure les clients.",
   "author": null,
-  "wiki": "Portrait of Madame Récamier"
+  "wiki": "Portrait of Madame Récamier",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Portrait_de_madame_R%C3%A9camier"
+   }
+  ],
+  "image": {
+   "src": "images/recamier.jpg",
+   "credit": "Jacques-Louis David",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg"
+  }
  },
  {
   "id": "bergere-cabriolet",
@@ -777,7 +1575,19 @@
   "body": "• Le fauteuil à la reine a un dossier plat : il est fait pour être placé contre un mur, dans les pièces d'apparat.\n• Le cabriolet a un dossier incurvé vers l'arrière : plus léger, il se déplace dans la pièce pour la conversation.\n• La bergère est un fauteuil large et profond, aux joues pleines et au coussin d'assise posé : c'est le fauteuil du confort.\n• La marquise, elle, est une bergère élargie, presque une petite causeuse pour deux.",
   "takeaway": "Dans un salon, mélange un canapé contemporain avec une paire de cabriolets anciens : c'est un grand classique parisien.",
   "author": null,
-  "wiki": "Bergère"
+  "wiki": "Bergère",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Berg%C3%A8re_(si%C3%A8ge)"
+   }
+  ],
+  "image": {
+   "src": "images/bergere-cabriolet.jpg",
+   "credit": "Allot rené",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:N%C2%B0333_berg%C3%A8re_%22Delannois%22_de_style_Transition.jpg"
+  }
  },
  {
   "id": "chippendale",
@@ -787,7 +1597,19 @@
   "body": "« The Gentleman and Cabinet-Maker's Director » réunit des centaines de dessins de meubles, dans le goût rococo, gothique ou chinois. C'est un succès immédiat : des artisans de toute l'Europe et des colonies américaines s'en inspirent.\n\nC'est pour cela qu'on parle de « style Chippendale » pour des meubles que Chippendale n'a jamais fabriqués lui-même.",
   "takeaway": "Un style porte parfois le nom de celui qui l'a publié, pas de celui qui l'a inventé.",
   "author": "Thomas Chippendale",
-  "wiki": "Thomas Chippendale"
+  "wiki": "Thomas Chippendale",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Thomas_Chippendale"
+   }
+  ],
+  "image": {
+   "src": "images/chippendale.jpg",
+   "credit": "Mtaylor848",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thomas_Chippendale_statue,_Otley_(29th_August_2017)_(cropped).jpg"
+  }
  },
  {
   "id": "memphis",
@@ -797,7 +1619,19 @@
   "body": "Le collectif tire son nom d'une chanson de Bob Dylan (« Stuck Inside of Mobile with the Memphis Blues Again ») qui passait en boucle pendant une soirée de réunion. Formes géométriques, stratifiés imprimés, couleurs acidulées : Memphis prend le contre-pied du « bon goût » moderniste.\n\nKarl Lagerfeld meuble son appartement de Monte-Carlo entièrement en Memphis. Le style revient régulièrement à la mode, notamment depuis les années 2010.",
   "takeaway": "Une seule pièce Memphis suffit à donner de l'humour à un intérieur sobre.",
   "author": "Ettore Sottsass",
-  "wiki": "Memphis Group"
+  "wiki": "Memphis Group",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Groupe_Memphis"
+   }
+  ],
+  "image": {
+   "src": "images/memphis.jpg",
+   "credit": "Zanone",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Memphis-Milano_Movement.jpg"
+  }
  },
  {
   "id": "egg-chair",
@@ -807,7 +1641,19 @@
   "body": "Pour cet hôtel de 1960, l'architecte danois Arne Jacobsen dessine le bâtiment, mais aussi les meubles, luminaires, textiles et couverts. Le fauteuil Egg et le fauteuil Swan (1958) sont créés pour le hall et les chambres.\n\nLa coque enveloppante de l'Egg isole un peu du bruit et du regard : un petit refuge au milieu d'un espace public. La chambre 606 a été conservée avec son mobilier d'origine.",
   "takeaway": "Un fauteuil enveloppant crée une bulle d'intimité dans un espace ouvert.",
   "author": "Arne Jacobsen",
-  "wiki": "Egg (chair)"
+  "wiki": "Egg (chair)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Egg_(fauteuil)"
+   }
+  ],
+  "image": {
+   "src": "images/egg-chair.jpg",
+   "credit": "Scott Anderson from Jakarta, Indonesia",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Egg_Chair.jpg"
+  }
  },
  {
   "id": "wishbone",
@@ -827,7 +1673,19 @@
   "body": "Pour le sanatorium de Paimio en Finlande (achevé en 1933), Alvar Aalto pense tout en fonction des malades de la tuberculose : couleurs apaisantes, lavabos silencieux, éclairage indirect. Le fauteuil Paimio, en contreplaqué de bouleau cintré, incline le dos pour faciliter la respiration.\n\nAalto fonde en 1935 avec sa femme Aino et deux associés la société Artek pour éditer ses meubles, toujours produits aujourd'hui.",
   "takeaway": "Le design centré sur l'usager n'est pas nouveau : Aalto le pratiquait dans les années 1930.",
   "author": "Alvar Aalto",
-  "wiki": "Paimio Chair"
+  "wiki": "Paimio Chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Artek_(entreprise)"
+   }
+  ],
+  "image": {
+   "src": "images/aalto-paimio.jpg",
+   "credit": "Vadelmavene",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Artek_Shop.jpg"
+  }
  },
  {
   "id": "prouve-standard",
@@ -837,7 +1695,19 @@
   "body": "Ferronnier de formation, Jean Prouvé (1901-1984) conçoit à Nancy des meubles et des bâtiments comme des structures. Sa chaise Standard (1934) a des pieds arrière en tôle d'acier pliée, plus larges là où les efforts sont les plus forts, quand on se balance.\n\nIl invente aussi des maisons démontables, des façades industrielles et des maisons d'urgence pour les sinistrés. Ses pièces sont aujourd'hui rééditées par Vitra et très recherchées en vente aux enchères.",
   "takeaway": "Une forme expressive peut naître uniquement de la logique des forces : regarde où un meuble « travaille ».",
   "author": "Jean Prouvé",
-  "wiki": "Jean Prouvé"
+  "wiki": "Jean Prouvé",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jean_Prouv%C3%A9"
+   }
+  ],
+  "image": {
+   "src": "images/prouve-standard.jpg",
+   "credit": "Rob Croes for Anefo",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean_Prouv%C3%A9_(1981).jpg"
+  }
  },
  {
   "id": "noguchi-table",
@@ -847,7 +1717,19 @@
   "body": "Sculpteur américano-japonais, Isamu Noguchi dessine en 1944 pour Herman Miller une table basse dont la base est formée de deux éléments en bois identiques, inversés et emboîtés, sous un épais plateau de verre.\n\nNoguchi a aussi créé à partir de 1951 les lampes Akari, en papier washi et bambou, inspirées des lanternes de pêcheurs de Gifu au Japon. Elles sont toujours fabriquées là-bas.",
   "takeaway": "Une lampe Akari en papier diffuse une lumière très douce, idéale pour adoucir une pièce trop géométrique.",
   "author": "Isamu Noguchi",
-  "wiki": "Noguchi table"
+  "wiki": "Noguchi table",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Table_basse_Noguchi"
+   }
+  ],
+  "image": {
+   "src": "images/noguchi-table.jpg",
+   "credit": "lartnouveauenfrance",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Isamu_Noguchi,_Coffee_table,_1959_(5646039032).jpg"
+  }
  },
  {
   "id": "arco",
@@ -857,7 +1739,19 @@
   "body": "Créée en 1962 par Achille et Pier Giacomo Castiglioni pour Flos, l'Arco répond à un problème simple : éclairer une table sans percer le plafond. Son arc d'acier porte la lumière à plus de 2 mètres de sa base.\n\nLe socle en marbre de Carrare pèse environ 65 kg, d'où le trou prévu pour le transporter avec un manche. Ses angles sont arrondis pour éviter de s'y blesser.",
   "takeaway": "L'Arco est la solution classique pour éclairer une table sans point lumineux au plafond.",
   "author": "Achille Castiglioni",
-  "wiki": "Arco (lamp)"
+  "wiki": "Arco (lamp)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Lampe_Arco"
+   }
+  ],
+  "image": {
+   "src": "images/arco.png",
+   "credit": "Andrea Pavanello",
+   "license": "CC BY-SA 3.0 it",
+   "source": "https://commons.wikimedia.org/wiki/File:-_ITALY_-_Lampada_Arco_di_Achille_Castiglioni_per_Flos_(_1962_).svg"
+  }
  },
  {
   "id": "ikea-flat-pack",
@@ -867,7 +1761,19 @@
   "body": "IKEA est fondé en 1943 par Ingvar Kamprad en Suède. Dans les années 1950, le designer Gillis Lundgren, n'arrivant pas à faire entrer une table dans une voiture pour une séance photo, en démonte les pieds. L'idée du paquet plat est née.\n\nLe principe réduit les coûts de transport et de stockage, et transforme le client en monteur. Le meuble en kit existait déjà (pense à la chaise Thonet), mais IKEA l'a généralisé.",
   "takeaway": "Un meuble IKEA bien choisi, mélangé à des pièces chinées, peut parfaitement trouver sa place dans un projet soigné.",
   "author": null,
-  "wiki": "IKEA"
+  "wiki": "IKEA",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ikea"
+   }
+  ],
+  "image": {
+   "src": "images/ikea-flat-pack.jpg",
+   "credit": "News Oresund",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ikea_Hubhult.jpg"
+  }
  },
  {
   "id": "togo",
@@ -887,7 +1793,19 @@
   "body": "Dans les années 1950, Le Corbusier dessine la nouvelle capitale du Pendjab, Chandigarh. Son cousin Pierre Jeanneret y reste des années pour diriger le chantier et dessine des centaines de meubles pour les bâtiments publics : chaises de bureau en teck et cannage, à piétement en V ou en compas.\n\nAbandonnées pendant des décennies, entassées ou vendues au poids, elles ont été redécouvertes au début des années 2000 et sont devenues des pièces très cotées.",
   "takeaway": "Le cannage revient en force : il allège visuellement un meuble et laisse passer la lumière.",
   "author": "Pierre Jeanneret",
-  "wiki": "Pierre Jeanneret"
+  "wiki": "Pierre Jeanneret",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Pierre_Jeanneret"
+   }
+  ],
+  "image": {
+   "src": "images/chandigarh.jpg",
+   "credit": "Harvinder Chandigarh",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:File_photo_of_Pierre_Jeanneret_at_Le_Corbusier_Centre_Chandigarh_03.jpg"
+  }
  },
  {
   "id": "maison-de-verre",
@@ -897,7 +1815,13 @@
   "body": "Le docteur Dalsace et sa femme veulent une maison moderne, mais la locataire du dernier étage de leur immeuble refuse de partir. Pierre Chareau, avec Bernard Bijvoet et le ferronnier Louis Dalbet, construit alors la maison sous l'étage conservé.\n\nBriques de verre, acier, cloisons coulissantes ou pivotantes, escalier escamotable : l'intérieur est une machine sur mesure. La maison est rarement ouverte au public.",
   "takeaway": "Les briques de verre apportent de la lumière tout en préservant l'intimité : idéal pour une salle de bains sans fenêtre.",
   "author": "Pierre Chareau",
-  "wiki": "Maison de Verre"
+  "wiki": "Maison de Verre",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Maison_de_verre_(Pierre_Chareau)"
+   }
+  ]
  },
  {
   "id": "mallet-stevens",
@@ -907,7 +1831,19 @@
   "body": "Robert Mallet-Stevens, architecte et décorateur, construit cet ensemble de villas cubistes pour lui-même et des artistes. Il réalise aussi la villa Noailles à Hyères, pour Charles et Marie-Laure de Noailles, grands mécènes de l'avant-garde.\n\nMallet-Stevens est l'un des fondateurs de l'Union des artistes modernes (UAM) en 1929, avec notamment Eileen Gray, Charlotte Perriand et Pierre Chareau.",
   "takeaway": "La villa Noailles accueille aujourd'hui un centre d'art et le festival Design Parade.",
   "author": "Robert Mallet-Stevens",
-  "wiki": "Robert Mallet-Stevens"
+  "wiki": "Robert Mallet-Stevens",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Robert_Mallet-Stevens"
+   }
+  ],
+  "image": {
+   "src": "images/mallet-stevens.jpg",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Robert_Mallet-Stevens_-_portrait_photo.jpg"
+  }
  },
  {
   "id": "gio-ponti",
@@ -917,7 +1853,19 @@
   "body": "Gio Ponti, architecte milanais et fondateur de la revue Domus en 1928, s'inspire des chaises traditionnelles de Chiavari, en Ligurie, pour dessiner pour Cassina une chaise ultralégère en frêne, aux montants triangulaires.\n\nPour démontrer sa solidité, une publicité de l'époque montrait la chaise lancée depuis un immeuble, rebondissant sans se casser.",
   "takeaway": "La légèreté est une qualité : des chaises légères se déplacent facilement autour d'une table.",
   "author": "Gio Ponti",
-  "wiki": "Gio Ponti"
+  "wiki": "Gio Ponti",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gio_Ponti"
+   }
+  ],
+  "image": {
+   "src": "images/gio-ponti.jpg",
+   "credit": "Unknown (Mondadori Publishers)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gio_Ponti_1950s.jpg"
+  }
  },
  {
   "id": "joe-colombo",
@@ -927,7 +1875,19 @@
   "body": "Mort jeune en 1971, Joe Colombo a eu une carrière courte mais visionnaire. Ses Tube Chairs (1969) sont des tubes en plastique recouverts de mousse qu'on combine à volonté et qui se rangent les uns dans les autres.\n\nIl conçoit aussi des unités d'habitation compactes regroupant toutes les fonctions d'un logement, présentées notamment au MoMA en 1972 : les ancêtres de nos micro-appartements optimisés.",
   "takeaway": "Pour un petit espace, pense en « blocs fonctionnels » qui regroupent plusieurs usages.",
   "author": "Joe Colombo",
-  "wiki": "Joe Colombo"
+  "wiki": "Joe Colombo",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Joseph_Colombo"
+   }
+  ],
+  "image": {
+   "src": "images/joe-colombo.jpg",
+   "credit": "J. Spencer Jones / Associated Press",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Joseph_Colombo_speaking_to_newsmen_1971.jpg"
+  }
  },
  {
   "id": "pesce-up",
@@ -937,7 +1897,19 @@
   "body": "Livré compressé sous vide dans un emballage plat, le fauteuil en mousse reprenait sa forme une fois déballé, comme par magie. Pour Gaetano Pesce, ce siège aux formes généreuses, attaché à son pouf rond, dénonçait la condition des femmes « prisonnières » des préjugés.\n\nLe fauteuil est édité par B&B Italia. Pesce a toujours défendu un design expressif, coloré et imparfait.",
   "takeaway": "Un meuble peut porter un message : n'hésite pas à raconter l'histoire d'une pièce aux clients.",
   "author": "Gaetano Pesce",
-  "wiki": "Gaetano Pesce"
+  "wiki": "Gaetano Pesce",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gaetano_Pesce"
+   }
+  ],
+  "image": {
+   "src": "images/pesce-up.jpg",
+   "credit": "GSAPPstudent",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gaetano_Pesce_Lectures_at_Columbia_GSAPP_(cropped).jpg"
+  }
  },
  {
   "id": "djinn-2001",
@@ -947,7 +1919,13 @@
   "body": "Créés en 1965 pour Airborne, les sièges Djinn, bas et ondulants, recouverts de jersey, incarnent le futur vu par les années 1960. Stanley Kubrick les choisit pour le hall de la station spatiale de son film de 1968.\n\nLe cinéma a souvent fait connaître le design : la chaise Tulip dans Star Trek, la Ball Chair d'Eero Aarnio dans de nombreux films et clips.",
   "takeaway": "Les films sont une excellente source d'inspiration et de culture pour un architecte d'intérieur.",
   "author": "Olivier Mourgue",
-  "wiki": "Olivier Mourgue"
+  "wiki": "Olivier Mourgue",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Olivier_Mourgue"
+   }
+  ]
  },
  {
   "id": "ball-chair",
@@ -957,7 +1935,19 @@
   "body": "Le designer finlandais Eero Aarnio dessine une sphère en fibre de verre, ouverte sur un côté et posée sur un pied pivotant. À l'intérieur, on est presque isolé du monde, avec une acoustique feutrée.\n\nPrésentée au salon du meuble de Cologne en 1966, elle devient une icône de l'ère spatiale. Aarnio a raconté qu'il avait fabriqué le premier moule lui-même.",
   "takeaway": "Un siège-cocon peut créer un coin lecture spectaculaire dans un grand séjour.",
   "author": "Eero Aarnio",
-  "wiki": "Ball Chair"
+  "wiki": "Ball Chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ball_Chair"
+   }
+  ],
+  "image": {
+   "src": "images/ball-chair.jpg",
+   "credit": "sailko",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Ngv_design,_eero_aarnio,_globe_chair_1963-65_01.JPG"
+  }
  },
  {
   "id": "bertoia",
@@ -967,7 +1957,19 @@
   "body": "Sculpteur avant d'être designer, Harry Bertoia dessine pour Knoll en 1952 une série de sièges en fil d'acier soudé. Il expliquait que, si on les regarde bien, ces chaises sont surtout faites d'air : l'espace traverse la forme.\n\nCes sièges en treillis métallique sont restés en production depuis. Ils apportent une présence graphique sans boucher la vue.",
   "takeaway": "Des sièges ajourés (fil métallique, cannage) gardent une pièce légère même quand ils sont nombreux.",
   "author": "Harry Bertoia",
-  "wiki": "Harry Bertoia"
+  "wiki": "Harry Bertoia",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Harry_Bertoia"
+   }
+  ],
+  "image": {
+   "src": "images/bertoia.jpg",
+   "credit": "Os2014",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bertoia_-_Firma.jpg"
+  }
  },
  {
   "id": "mart-stam",
@@ -977,7 +1979,19 @@
   "body": "L'architecte néerlandais Mart Stam présente en 1927 une chaise en tubes d'acier sans pieds arrière, la structure formant un « traîneau ». Mies van der Rohe et Marcel Breuer développent aussi leurs versions, comme la célèbre Cesca de Breuer (1928), avec son assise cannée.\n\nUne bataille juridique a suivi sur la paternité du principe ; les tribunaux allemands ont reconnu à Mart Stam des droits sur la forme.",
   "takeaway": "La Cesca de Breuer, avec son cannage, reste l'une des chaises de salle à manger les plus faciles à intégrer.",
   "author": "Mart Stam",
-  "wiki": "Cantilever chair"
+  "wiki": "Cantilever chair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chaise_en_porte-%C3%A0-faux"
+   }
+  ],
+  "image": {
+   "src": "images/mart-stam.jpg",
+   "credit": "The original uploader was Dibe at German Wikipedia .",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Breuer-FREISCHWINGER.JPG"
+  }
  },
  {
   "id": "eames-dsw",
@@ -987,7 +2001,19 @@
   "body": "Le Museum of Modern Art de New York lance en 1948 le concours « International Competition for Low-Cost Furniture Design ». Charles et Ray Eames y proposent des coques moulées, d'abord pensées en métal.\n\nLa version en fibre de verre est commercialisée à partir de 1950 par Herman Miller, avec différents piétements : bois (DSW), métal « tour Eiffel » (DSR), à bascule (RAR). Aujourd'hui, Vitra les produit en polypropylène pour l'Europe.",
   "takeaway": "Le piétement change tout : la même coque passe de la cuisine au bureau ou à la chambre de bébé.",
   "author": "Charles & Ray Eames",
-  "wiki": "Eames Fiberglass Armchair"
+  "wiki": "Eames Fiberglass Armchair",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Eames_Fiberglass_Armchair"
+   }
+  ],
+  "image": {
+   "src": "images/eames-dsw.jpg",
+   "credit": "Rama",
+   "license": "CC BY-SA 2.0 fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Eames_chair-IMG_4624.jpg"
+  }
  },
  {
   "id": "nelson-marshmallow",
@@ -997,7 +2023,19 @@
   "body": "Édité par Herman Miller sous la direction de George Nelson, ce canapé est souvent attribué au designer Irving Harper, qui travaillait dans le bureau de Nelson. À l'origine, il devait utiliser des coussins moulés bon marché, mais la technique n'a pas fonctionné et ils ont été réalisés à la main.\n\nGeorge Nelson a aussi inventé le « storage wall », un mur de rangement intégré, ancêtre de nos bibliothèques murales.",
   "takeaway": "Un canapé graphique peut être l'œuvre d'art d'une pièce : garde alors le reste très sobre.",
   "author": "George Nelson / Irving Harper",
-  "wiki": "Marshmallow sofa"
+  "wiki": "Marshmallow sofa",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Marshmallow_Sofa"
+   }
+  ],
+  "image": {
+   "src": "images/nelson-marshmallow.jpg",
+   "credit": "Adele Prince",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Circular.jpg"
+  }
  },
  {
   "id": "william-morris-red-house",
@@ -1007,7 +2045,19 @@
   "body": "Conçue par l'architecte Philip Webb pour William Morris et sa femme Jane, la Red House, près de Londres, est décorée par leurs amis préraphaélites : peintures murales, vitraux, meubles, broderies.\n\nCette expérience mène à la création de l'entreprise Morris, Marshall, Faulkner & Co. en 1861, et au mouvement Arts & Crafts. La maison appartient aujourd'hui au National Trust et se visite.",
   "takeaway": "Le « fait main » revient en force aujourd'hui : c'est un héritage direct d'Arts & Crafts.",
   "author": "William Morris",
-  "wiki": "Red House, Bexleyheath"
+  "wiki": "Red House, Bexleyheath",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Red_House"
+   }
+  ],
+  "image": {
+   "src": "images/william-morris-red-house.jpg",
+   "credit": "Ethan Doyle White",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Philip_Webb%27s_Red_House_in_Upton.jpg"
+  }
  },
  {
   "id": "svenskt-tenn",
@@ -1017,7 +2067,19 @@
   "body": "Architecte autrichien, Josef Frank fuit l'Europe des années 1930 et s'installe à Stockholm, où il travaille avec Estrid Ericson, fondatrice de Svenskt Tenn. Il refuse l'austérité de certains modernes et défend un intérieur confortable, où l'on mélange les styles au gré de la vie.\n\nSes imprimés botaniques foisonnants (Manhattan, Vegetable Tree…) sont toujours édités et très demandés.",
   "takeaway": "Un imprimé très riche fonctionne bien sur un seul élément fort : un canapé, des rideaux ou un abat-jour.",
   "author": "Josef Frank",
-  "wiki": "Josef Frank (architect)"
+  "wiki": "Josef Frank (architect)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Josef_Frank"
+   }
+  ],
+  "image": {
+   "src": "images/svenskt-tenn.jpg",
+   "credit": "Lennart Nilsson",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Josef_Frank_1960.jpg"
+  }
  },
  {
   "id": "ma-japonais",
@@ -1027,7 +2089,19 @@
   "body": "Le concept japonais de « ma » (間) parle de l'espace et du temps entre deux éléments : la pause dans une musique, le vide autour d'un vase, le silence dans une conversation.\n\nDans un intérieur, cela signifie accepter des zones vides, ne pas remplir chaque mur ni chaque étagère. Le vide n'est pas un manque : il met en valeur ce qui est présent.",
   "takeaway": "Avant d'ajouter un objet, demande-toi si l'espace vide ne fait pas déjà mieux le travail.",
   "author": null,
-  "wiki": "Ma (negative space)"
+  "wiki": "Ma (negative space)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ma_(esth%C3%A9tique)"
+   }
+  ],
+  "image": {
+   "src": "images/ma-japonais.jpg",
+   "credit": "Hasegawa Tōhaku",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_left_hand_screen.jpg"
+  }
  },
  {
   "id": "tatami",
@@ -1037,7 +2111,19 @@
   "body": "Le tatami est un tapis de paille de riz tressée, aux dimensions standardisées (environ 1,8 m sur 0,9 m, avec des variantes régionales). Sa forme rectangulaire de proportion 2:1 permet de nombreuses dispositions.\n\nLes annonces immobilières japonaises utilisent toujours le « jō » (畳), l'unité de surface d'un tatami. C'est un exemple rare d'un objet du quotidien devenu module d'architecture.",
   "takeaway": "Penser l'espace en modules répétés (carreaux, panneaux, lames) aide à concevoir des plans harmonieux.",
   "author": null,
-  "wiki": "Tatami"
+  "wiki": "Tatami",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tatami"
+   }
+  ],
+  "image": {
+   "src": "images/tatami.jpg",
+   "credit": "Ita140188",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Enk%C5%8D-ji,_Kyoto_Inside.jpg"
+  }
  },
  {
   "id": "lagom",
@@ -1047,7 +2133,19 @@
   "body": "Le mot suédois lagom n'a pas d'équivalent exact en français : ni trop, ni trop peu, la juste mesure. En décoration, cela se traduit par des intérieurs fonctionnels, sans ostentation, où chaque objet a sa place.\n\nLagom privilégie les meubles durables, les matériaux naturels et une certaine sobriété, sans tomber dans la froideur.",
   "takeaway": "Lagom est une bonne boussole pour un client qui hésite entre minimalisme strict et accumulation.",
   "author": null,
-  "wiki": "Lagom"
+  "wiki": "Lagom",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Lagom"
+   }
+  ],
+  "image": {
+   "src": "images/lagom.png",
+   "credit": "Hstoops",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Swedish_Conservatism_Flags_Symbol.svg"
+  }
  },
  {
   "id": "feng-shui",
@@ -1057,7 +2155,19 @@
   "body": "Le feng shui est une pratique chinoise ancienne d'organisation de l'espace. L'un de ses principes les plus connus est la « position de commande » : on place le lit, le bureau ou le canapé de façon à voir la porte d'entrée de la pièce, sans être directement dans son axe.\n\nQu'on y croie ou non, cette règle rejoint une intuition très partagée : on se sent plus en sécurité quand on voit qui entre.",
   "takeaway": "Dans une chambre, évite si possible que la tête de lit soit sous une fenêtre ou dos à la porte.",
   "author": null,
-  "wiki": "Feng shui"
+  "wiki": "Feng shui",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Feng_shui"
+   }
+  ],
+  "image": {
+   "src": "images/feng-shui.png",
+   "credit": "Sheng Jiang",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Xiping-era_earthenware_feng_shui_gray_pottery.png"
+  }
  },
  {
   "id": "zellige",
@@ -1067,7 +2177,19 @@
   "body": "Ces petits carreaux de terre cuite émaillée sont fabriqués artisanalement, notamment à Fès. Chaque carreau a une teinte, une épaisseur et une surface légèrement différentes, ce qui crée des reflets vibrants.\n\nTraditionnellement, les carreaux sont taillés en petites formes géométriques pour composer des mosaïques complexes. Aujourd'hui, le zellige carré ou rectangulaire posé en monochrome est très prisé dans les salles de bains et cuisines.",
   "takeaway": "Prévenir le client : un zellige artisanal n'est jamais uniforme, et c'est voulu.",
   "author": null,
-  "wiki": "Zellij"
+  "wiki": "Zellij",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Zellige"
+   }
+  ],
+  "image": {
+   "src": "images/zellige.jpg",
+   "credit": "إيان",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%B8%D8%B1%D8%A9_%D9%85%D9%82%D8%B1%D8%A8%D8%A9_%D9%84%D9%84%D8%B2%D9%84%D9%8A%D8%AC_%D9%81%D9%8A_%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D8%A8%D9%86_%D9%8A%D9%88%D8%B3%D9%81.jpeg"
+  }
  },
  {
   "id": "azulejos",
@@ -1077,7 +2199,19 @@
   "body": "Héritiers des techniques arabo-andalouses, les azulejos se développent au Portugal à partir du XVe-XVIe siècle. Au XVIIe et XVIIIe siècle, le style bleu et blanc, influencé par la porcelaine chinoise et la faïence de Delft, devient dominant.\n\nIls racontent des scènes entières sur les murs des églises, palais, gares (comme la gare de São Bento à Porto). Le Museu Nacional do Azulejo à Lisbonne leur est consacré.",
   "takeaway": "Un panneau de carreaux décorés anciens peut devenir une œuvre d'art murale dans une cuisine.",
   "author": null,
-  "wiki": "Azulejo"
+  "wiki": "Azulejo",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Azulejos"
+   }
+  ],
+  "image": {
+   "src": "images/azulejos.jpg",
+   "credit": "Alvesgaspar",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Azulejos_Parque_Eduardo_VII-2.jpg"
+  }
  },
  {
   "id": "toile-de-jouy",
@@ -1087,7 +2221,19 @@
   "body": "Oberkampf, d'origine allemande, s'installe près de Versailles pour imprimer des toiles de coton. Sa manufacture devient l'une des plus importantes d'Europe. Les motifs les plus célèbres sont des scènes pastorales ou historiques monochromes (rouge, bleu, sépia) sur fond écru.\n\nLe musée de la Toile de Jouy, à Jouy-en-Josas, retrace cette histoire. Le motif est régulièrement revisité par les éditeurs de tissus et de papiers peints.",
   "takeaway": "La toile de Jouy en total look (murs, rideaux, tête de lit) est une signature des chambres à la française.",
   "author": null,
-  "wiki": "Toile de Jouy"
+  "wiki": "Toile de Jouy",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Toile_de_Jouy"
+   }
+  ],
+  "image": {
+   "src": "images/toile-de-jouy.jpg",
+   "credit": "No machine-readable author provided. PKM assumed (based on copyright claims).",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Handkerchief.jpg"
+  }
  },
  {
   "id": "zuber",
@@ -1097,7 +2243,19 @@
   "body": "Fondée en 1797, la manufacture Zuber est célèbre pour ses papiers peints panoramiques : de grands paysages continus qui font le tour d'une pièce. Elle conserve une collection de plusieurs milliers de planches de bois gravées du XIXe siècle, toujours utilisées.\n\nCertains de ses décors ornent des lieux prestigieux, comme la Maison-Blanche (le décor « Vues de l'Amérique du Nord » dans la Diplomatic Reception Room).",
   "takeaway": "Un papier peint panoramique transforme une salle à manger en paysage : à garder pour une pièce où l'on s'assoit.",
   "author": null,
-  "wiki": "Zuber & Cie"
+  "wiki": "Zuber & Cie",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Manufacture_Zuber"
+   }
+  ],
+  "image": {
+   "src": "images/zuber.jpg",
+   "credit": "Ji-Elle",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rixheim-Mus%C3%A9e_du_papier_peint_(2).jpg"
+  }
  },
  {
   "id": "aubusson",
@@ -1107,7 +2265,19 @@
   "body": "Dans la Creuse, à Aubusson et Felletin, on tisse des tapisseries depuis le XVe-XVIe siècle. Les lissiers travaillent sur des métiers horizontaux (basse lisse) à partir d'un « carton », le modèle peint à l'échelle.\n\nAu XXe siècle, le peintre Jean Lurçat relance la tapisserie contemporaine. La Cité internationale de la tapisserie d'Aubusson continue de commander des œuvres à des artistes actuels.",
   "takeaway": "Une tapisserie murale améliore aussi l'acoustique d'une pièce : beau et utile.",
   "author": null,
-  "wiki": "Aubusson tapestry"
+  "wiki": "Aubusson tapestry",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tapisserie_d'Aubusson"
+   }
+  ],
+  "image": {
+   "src": "images/aubusson.jpg",
+   "credit": "Daderot",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aubusson_-_Fables_de_La_Fontaine_1.JPG"
+  }
  },
  {
   "id": "sevres",
@@ -1117,7 +2287,19 @@
   "body": "Fondée à Vincennes en 1740, puis installée à Sèvres en 1756 grâce au soutien de Madame de Pompadour, la manufacture devient manufacture royale. Elle invente des couleurs de fond célèbres, comme le « bleu de Sèvres », profond et lumineux.\n\nToujours active aujourd'hui, elle collabore avec des designers et artistes contemporains tout en perpétuant des gestes vieux de plus de 250 ans.",
   "takeaway": "Les manufactures nationales (Sèvres, Gobelins) sont des sources d'inspiration ouvertes au public.",
   "author": null,
-  "wiki": "Manufacture nationale de Sèvres"
+  "wiki": "Manufacture nationale de Sèvres",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Manufacture_nationale_de_S%C3%A8vres"
+   }
+  ],
+  "image": {
+   "src": "images/sevres.jpg",
+   "credit": "Jean-Charles-François Leloy, Louis-Victor Godin, Louis-Honoré Boquet, Charles-Louis Constant, Jean-Charles Develly , Charles-Christian-Marie Durosey",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%A8vres_Clodion_vase.jpg"
+  }
  },
  {
   "id": "murano",
@@ -1127,7 +2309,19 @@
   "body": "Les fours de verriers représentaient un grand danger dans une ville en bois serrée comme Venise. Les déplacer sur Murano protégeait la ville… et permettait aussi de mieux garder les secrets de fabrication : les verriers étaient très surveillés.\n\nMurano reste aujourd'hui célèbre pour ses lustres, ses vases et son verre soufflé coloré, notamment les techniques de murrine et de verre filigrané.",
   "takeaway": "Un lustre de Murano ancien chiné peut être restauré et électrifié aux normes actuelles.",
   "author": null,
-  "wiki": "Murano glass"
+  "wiki": "Murano glass",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Verre_de_Murano"
+   }
+  ],
+  "image": {
+   "src": "images/murano.jpg",
+   "credit": "Pauly & C. – Compagnia Venezia Murano",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bowl_MET_DP100236.jpg"
+  }
  },
  {
   "id": "damas",
@@ -1137,7 +2331,19 @@
   "body": "Le damas est un tissu réversible dont le motif apparaît grâce au contraste entre des zones mates et brillantes, obtenu par le tissage (et non l'impression). Damas était au Moyen Âge un grand centre de commerce de ces étoffes.\n\nLe mot « damassé » s'emploie aussi pour le linge de table tissé de cette façon, et a donné son nom aux papiers peints « damask » aux grands motifs floraux symétriques.",
   "takeaway": "Un damas ton sur ton apporte du relief sans ajouter de couleur.",
   "author": null,
-  "wiki": "Damask"
+  "wiki": "Damask",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Damas_(tissu)"
+   }
+  ],
+  "image": {
+   "src": "images/damas.jpg",
+   "credit": "The original uploader was Brian0918 at English Wikipedia . ( Original text: The New York Public Library )",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ItalianSilkDamask.jpg"
+  }
  },
  {
   "id": "beni-ourain",
@@ -1147,7 +2353,19 @@
   "body": "Les tribus Beni Ouarain du Moyen Atlas marocain tissent ces tapis en laine épaisse et naturelle pour se protéger du froid. Les motifs géométriques, souvent des losanges, varient d'une tisserande à l'autre.\n\nLe Corbusier, Alvar Aalto ou Charles et Ray Eames en possédaient : leur simplicité graphique se marie parfaitement avec le mobilier moderniste.",
   "takeaway": "Un tapis à poils longs en laine réchauffe instantanément un intérieur minimaliste.",
   "author": null,
-  "wiki": "Berber carpet"
+  "wiki": "Berber carpet",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Tapis_berb%C3%A8re"
+   }
+  ],
+  "image": {
+   "src": "images/beni-ourain.jpg",
+   "credit": "Quadell",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Swatches_of_berber_carpet.jpg"
+  }
  },
  {
   "id": "kilim",
@@ -1157,7 +2375,19 @@
   "body": "• Le kilim : technique de tissage plat, la trame colorée forme directement le motif. Il est fin, réversible, léger, souvent géométrique. On le trouve en Turquie, en Iran, dans le Caucase, au Maghreb…\n• Le tapis noué : chaque nœud est noué à la main sur les fils de chaîne puis coupé, ce qui forme les poils. Plus il y a de nœuds au cm², plus le motif peut être fin (et plus le tapis demande de travail).\n\nLe kilim est idéal là où l'on veut de la souplesse et peu d'épaisseur ; le tapis noué apporte confort et isolation.",
   "takeaway": "Retourne un tapis : sur un tapis noué main, on voit nettement les nœuds et le motif au dos.",
   "author": null,
-  "wiki": "Kilim"
+  "wiki": "Kilim",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Kilim"
+   }
+  ],
+  "image": {
+   "src": "images/kilim.jpg",
+   "credit": "Wikimedia Commons",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Hotamis_Kilim.jpg"
+  }
  },
  {
   "id": "design-disegno",
@@ -1167,7 +2397,19 @@
   "body": "À la Renaissance, le « disegno » désigne à la fois le dessin et l'idée, le projet. Le français a gardé les deux sens dans « dessin » et « dessein ».\n\nL'anglais « design » réunit les deux : concevoir une intention et lui donner forme. Le mot est entré dans l'usage français au XXe siècle, notamment à partir des années 1950-1960.",
   "takeaway": "Le design, c'est un dessin avec un dessein : une forme au service d'une intention.",
   "author": null,
-  "wiki": "Design"
+  "wiki": "Design",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Design"
+   }
+  ],
+  "image": {
+   "src": "images/design-disegno.jpg",
+   "credit": "Phrontis",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Braun_ABW30_(schwarz).jpg"
+  }
  },
  {
   "id": "mid-century-nom",
@@ -1177,7 +2419,19 @@
   "body": "Les meubles des années 1945-1970 (Eames, Saarinen, Nelson, Wegner…) n'avaient pas de nom commun à l'époque. Le livre « Mid-Century Modern: Furniture of the 1950s » de Cara Greenberg (1984) a popularisé l'expression.\n\nLe style a connu un énorme retour à partir des années 2000, aidé par la série Mad Men (2007-2015), dont les décors mettaient en valeur ce mobilier.",
   "takeaway": "Signes du mid-century : pieds fuselés, bois de teck ou noyer, lignes basses et formes organiques.",
   "author": null,
-  "wiki": "Mid-century modern"
+  "wiki": "Mid-century modern",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Mid-century_modern"
+   }
+  ],
+  "image": {
+   "src": "images/mid-century-nom.jpg",
+   "credit": "GeorgeLouis",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:California_Mid-Century_Modern_Home_with_open-beam_ceiling_1960.jpg"
+  }
  },
  {
   "id": "brutalisme",
@@ -1187,7 +2441,13 @@
   "body": "Dans les années 1950, le béton laissé brut de décoffrage, avec les traces des planches de coffrage, devient une esthétique à part entière. La Cité radieuse de Marseille (1952) de Le Corbusier en est un exemple célèbre.\n\nLe critique anglais Reyner Banham popularise le terme « New Brutalism » en 1955. Longtemps mal aimé, le brutalisme fascine à nouveau, et le béton brut s'invite dans les intérieurs.",
   "takeaway": "Le béton brut se marie très bien avec le bois chaud et les textiles doux pour éviter l'effet froid.",
   "author": null,
-  "wiki": "Brutalist architecture"
+  "wiki": "Brutalist architecture",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Brutalisme"
+   }
+  ]
  },
  {
   "id": "cite-radieuse",
@@ -1197,7 +2457,19 @@
   "body": "Achevée en 1952, l'Unité d'habitation de Marseille compte environ 337 appartements en duplex, imbriqués comme des tiroirs dans une structure en béton. Aux 3e et 4e niveaux, une rue intérieure accueillait boulangerie, épicerie, hôtel.\n\nLes cuisines ont été conçues avec Charlotte Perriand. Le toit-terrasse accueille une école, une piscine pour enfants et un gymnase. Le bâtiment est inscrit au patrimoine mondial de l'UNESCO.",
   "takeaway": "On peut dormir à l'hôtel de la Cité radieuse : une façon unique de vivre l'architecture.",
   "author": "Le Corbusier",
-  "wiki": "Unité d'habitation (Marseille)"
+  "wiki": "Unité d'habitation (Marseille)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_radieuse_de_Marseille"
+   }
+  ],
+  "image": {
+   "src": "images/cite-radieuse.jpg",
+   "credit": "Anonymous Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Le_Corbusier_Marseille_Paris_Match_1952.jpg"
+  }
  },
  {
   "id": "hollywood-regency",
@@ -1207,7 +2479,19 @@
   "body": "Ce style glamour mêle des influences néoclassiques (Regency anglais), Art déco et chinoises, avec une bonne dose de théâtralité. Les décorateurs de stars comme William Haines (ancien acteur devenu décorateur) l'ont popularisé.\n\nDorothy Draper l'a aussi décliné à grande échelle dans les hôtels, avec ses rayures, ses grands motifs floraux et ses couleurs saturées.",
   "takeaway": "Pour une touche Hollywood Regency sans excès : un miroir doré, une table laquée et une paire de lampes en laiton.",
   "author": null,
-  "wiki": "Hollywood Regency"
+  "wiki": "Hollywood Regency",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Hollywood_Regency"
+   }
+  ],
+  "image": {
+   "src": "images/hollywood-regency.jpg",
+   "credit": "PoshSurfside.com from Surfside Beach, SC, USA",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Living_Room_with_Modern_Regency_Style_(4140811059).jpg"
+  }
  },
  {
   "id": "style-gustavien",
@@ -1217,7 +2501,19 @@
   "body": "Le roi Gustave III de Suède, admiratif de Versailles, importe le goût néoclassique français. Mais en Suède, les meubles sont souvent en pin, peints dans des tons clairs (gris, blanc cassé, bleu pâle) pour refléter la faible lumière hivernale.\n\nLe résultat est élégant et lumineux : lignes droites Louis XVI, finitions patinées, textiles à carreaux ou rayures. Ce style inspire encore beaucoup le « shabby chic » et le style campagne chic.",
   "takeaway": "Les meubles peints en couleurs claires sont une réponse ancienne au manque de lumière naturelle.",
   "author": null,
-  "wiki": "Gustavian style"
+  "wiki": "Gustavian style",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Gustavian_style"
+   }
+  ],
+  "image": {
+   "src": "images/style-gustavien.jpg",
+   "credit": "Erik Liljeroth",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:S%C3%B6dertuna_slott,_interi%C3%B6r,_1967.jpg"
+  }
  },
  {
   "id": "biedermeier",
@@ -1227,7 +2523,19 @@
   "body": "Après les guerres napoléoniennes, la bourgeoisie d'Europe centrale se recentre sur la vie familiale. Les meubles Biedermeier simplifient le style Empire : bois clairs (merisier, bouleau, poirier), formes géométriques douces, peu d'ornements.\n\nCe style est souvent vu comme un précurseur du design moderne, par sa sobriété et son attention à l'usage.",
   "takeaway": "Un meuble Biedermeier ancien en bois blond se marie très bien avec des intérieurs contemporains.",
   "author": null,
-  "wiki": "Biedermeier"
+  "wiki": "Biedermeier",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Biedermeier"
+   }
+  ],
+  "image": {
+   "src": "images/biedermeier.jpg",
+   "credit": "Carl Spitzweg",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Sonntagsspaziergang.jpg"
+  }
  },
  {
   "id": "chinoiserie",
@@ -1237,7 +2545,19 @@
   "body": "Avec le commerce de la porcelaine, de la laque et des soieries, les Européens découvrent l'art asiatique. Les artistes inventent alors un décor fantaisiste : pagodes, oiseaux exotiques, personnages en costumes, branches fleuries.\n\nPapiers peints peints à la main, laques imitées (le « vernis Martin » en France), porcelaines : la chinoiserie est une Chine rêvée, pas une copie fidèle. Le style revient régulièrement, notamment en papier peint.",
   "takeaway": "Un papier peint chinoiserie à fond coloré transforme une petite pièce (entrée, toilettes) en écrin.",
   "author": null,
-  "wiki": "Chinoiserie"
+  "wiki": "Chinoiserie",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Chinoiserie"
+   }
+  ],
+  "image": {
+   "src": "images/chinoiserie.jpg",
+   "credit": "James Roberts (1800–1867)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Yellow_Drawing_Room_at_Buckingham_Palace_%E2%80%93_James_Roberts.jpg"
+  }
  },
  {
   "id": "cabinet-curiosites",
@@ -1247,7 +2567,19 @@
   "body": "Aux XVIe et XVIIe siècles, princes, savants et riches amateurs rassemblent dans une pièce ou un meuble des objets étonnants : naturalia (minéraux, coquillages, animaux naturalisés) et artificialia (œuvres d'art, instruments scientifiques).\n\nCes collections sont les ancêtres des musées. En décoration, l'esprit « cabinet de curiosités » consiste à accumuler et mettre en scène des objets chinés et naturels avec soin.",
   "takeaway": "Pour une étagère « curiosités » réussie : un fil conducteur (couleur, matière, thème) et beaucoup de sincérité.",
   "author": null,
-  "wiki": "Cabinet of curiosities"
+  "wiki": "Cabinet of curiosities",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Cabinet_de_curiosit%C3%A9s"
+   }
+  ],
+  "image": {
+   "src": "images/cabinet-curiosites.jpg",
+   "credit": "Ole Worm",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Museum_Wormiani_Historia_1655_Wellcome_L0000128.jpg"
+  }
  },
  {
   "id": "enfilade",
@@ -1257,7 +2589,19 @@
   "body": "Dans les palais baroques, les pièces d'apparat se succèdent avec des portes alignées sur un même axe, souvent près des fenêtres. On voit ainsi d'un bout à l'autre de l'appartement : un effet de profondeur spectaculaire et une démonstration de prestige.\n\nOn en trouve encore dans beaucoup d'appartements haussmanniens, où les salons et la salle à manger communiquent par des doubles portes.",
   "takeaway": "Une enfilade se met en valeur avec un point focal au bout : un miroir, une œuvre ou une fenêtre.",
   "author": null,
-  "wiki": "Enfilade (architecture)"
+  "wiki": "Enfilade (architecture)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Enfilade_(architecture)"
+   }
+  ],
+  "image": {
+   "src": "images/enfilade.png",
+   "credit": "Karpac at Czech Wikipedia ( Original text: Karpac )",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Enfil%C3%A1da.png"
+  }
  },
  {
   "id": "boiseries",
@@ -1267,7 +2611,19 @@
   "body": "Les boiseries, ces panneaux de bois sculptés et peints qui habillent les murs, apparaissent en France au XVIIe siècle et triomphent au XVIIIe. Elles isolent du froid et structurent le décor.\n\nComme elles sont fixées sur des tasseaux, on pouvait les démonter. De nombreux salons parisiens ont ainsi été vendus et remontés dans des musées et des demeures américaines au début du XXe siècle.",
   "takeaway": "Des moulures rapportées sur un mur lisse peuvent recréer l'esprit des boiseries dans un appartement récent.",
   "author": null,
-  "wiki": "Boiserie"
+  "wiki": "Boiserie",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Lambris"
+   }
+  ],
+  "image": {
+   "src": "images/boiseries.jpg",
+   "credit": "B. Tristan Denyer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Wainscotting.jpg"
+  }
  },
  {
   "id": "trompe-loeil",
@@ -1277,7 +2633,19 @@
   "body": "À Pompéi déjà, les murs étaient peints de fausses architectures. À la Renaissance et au XVIIIe siècle, le trompe-l'œil donne de la profondeur aux plafonds (ciels ouverts) et imite des matériaux coûteux : faux marbre, faux bois.\n\nLes artisans peintres décorateurs perpétuent ce savoir-faire. Aujourd'hui, le papier peint panoramique et les impressions grand format ont pris le relais.",
   "takeaway": "Un faux marbre peint à la main sur une petite surface (soubassement, cheminée) apporte beaucoup de caractère.",
   "author": null,
-  "wiki": "Trompe-l'œil"
+  "wiki": "Trompe-l'œil",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Trompe-l'%C5%93il"
+   }
+  ],
+  "image": {
+   "src": "images/trompe-loeil.jpg",
+   "credit": "Benvenuto Tisi",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Benvenuto_Tisi_called_Il_Garofalo_-_Treasure_Room_Fresco_-_Google_Art_Project.jpg"
+  }
  },
  {
   "id": "bleu-majorelle",
@@ -1287,7 +2655,19 @@
   "body": "Fils de l'ébéniste Louis Majorelle (École de Nancy), le peintre Jacques Majorelle s'installe à Marrakech dans les années 1920. Il crée un jardin botanique et peint son atelier dans un bleu outremer très vif, devenu célèbre.\n\nEn 1980, Yves Saint Laurent et Pierre Bergé rachètent le jardin et le sauvent de la destruction. Un musée Yves Saint Laurent a ouvert à côté en 2017.",
   "takeaway": "Un bleu vif se marie très bien avec le jaune, le vert des plantes et la terre cuite.",
   "author": null,
-  "wiki": "Majorelle Garden"
+  "wiki": "Majorelle Garden",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jardin_Majorelle"
+   }
+  ],
+  "image": {
+   "src": "images/bleu-majorelle.jpg",
+   "credit": "Viault",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Le_jardin_des_majorelle_40.JPG"
+  }
  },
  {
   "id": "shaker",
@@ -1297,7 +2677,19 @@
   "body": "Les Shakers, communauté religieuse installée aux États-Unis à partir de la fin du XVIIIe siècle, considèrent la simplicité et le travail bien fait comme des valeurs spirituelles. Leurs meubles sont sans ornements, aux proportions parfaites.\n\nIls sont connus pour leurs barres à patères qui courent le long des murs : on y suspend chaises, vêtements et outils pour libérer le sol. Une idée reprise dans beaucoup d'intérieurs contemporains.",
   "takeaway": "Une barre à patères (« peg rail ») dans une entrée ou une chambre d'enfant libère l'espace et fait joli.",
   "author": null,
-  "wiki": "Shaker furniture"
+  "wiki": "Shaker furniture",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Shaker_furniture"
+   }
+  ],
+  "image": {
+   "src": "images/shaker.jpg",
+   "credit": "Doug Coldwell",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shaker_cabinet.jpg"
+  }
  },
  {
   "id": "vitruve",
@@ -1307,7 +2699,19 @@
   "body": "Dans son traité « De architectura », dédié à l'empereur Auguste, Vitruve explique qu'une construction doit être solide (firmitas), utile (utilitas) et belle (venustas).\n\nCette triade reste une excellente grille pour évaluer un projet d'intérieur : est-ce que ça va durer ? Est-ce que ça sert vraiment ? Est-ce que c'est beau ? Si l'un des trois manque, le projet boite.",
   "takeaway": "Passe chaque choix important d'un projet au filtre de Vitruve : solide, utile, beau.",
   "author": "Vitruve",
-  "wiki": "Vitruvius"
+  "wiki": "Vitruvius",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Vitruve"
+   }
+  ],
+  "image": {
+   "src": "images/vitruve.jpg",
+   "credit": "Jacopo Bernardi (engraver); Vincenzo Raggio (painter)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vitruvio_Pollione_portrait_(cropped).jpg"
+  }
  },
  {
   "id": "corbu-lumiere",
@@ -1317,7 +2721,13 @@
   "body": "Cette phrase célèbre est tirée de « Vers une architecture » (1923). Pour Le Corbusier, la lumière est le premier matériau de l'architecte : c'est elle qui révèle les formes.\n\nEn intérieur, cela invite à penser d'abord à la lumière naturelle (orientation, ouvertures, reflets) avant les objets. Une pièce bien éclairée par la nature a déjà fait la moitié du chemin.",
   "takeaway": "En visite d'un lieu, note l'orientation et observe la lumière à différentes heures avant de concevoir.",
   "author": "Le Corbusier",
-  "wiki": "Toward an Architecture"
+  "wiki": "Toward an Architecture",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Vers_une_architecture"
+   }
+  ]
  },
  {
   "id": "mies-briques",
@@ -1327,7 +2737,19 @@
   "body": "Cette phrase, souvent attribuée à Mies van der Rohe, rappelle que la qualité d'un projet commence par le soin apporté au plus petit assemblage.\n\nPour un architecte d'intérieur, c'est le calepinage d'un carrelage, la jonction entre deux matériaux, l'alignement d'une poignée avec un joint. Les visiteurs ne savent pas toujours dire pourquoi un lieu leur paraît beau, mais ils le sentent.",
   "takeaway": "Dessine toujours le détail de la rencontre entre deux matériaux, même s'il paraît évident.",
   "author": "Mies van der Rohe",
-  "wiki": "Ludwig Mies van der Rohe"
+  "wiki": "Ludwig Mies van der Rohe",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe"
+   }
+  ],
+  "image": {
+   "src": "images/mies-briques.jpg",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture,_June_1960_issue.jpg"
+  }
  },
  {
   "id": "kahn-brique",
@@ -1337,7 +2759,19 @@
   "body": "L'architecte américain Louis Kahn (1901-1974) aimait cette métaphore : chaque matériau a sa nature, et le bon architecte la respecte au lieu de la forcer. La brique travaille en compression : elle « veut » l'arc.\n\nEn intérieur, c'est une invitation à utiliser les matériaux honnêtement : un bois qui montre son veinage, une pierre qui garde sa texture, un métal qui assume sa finesse.",
   "takeaway": "Avant de choisir un matériau, demande-toi ce qu'il fait de mieux naturellement.",
   "author": "Louis Kahn",
-  "wiki": "Louis Kahn"
+  "wiki": "Louis Kahn",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Louis_Kahn_(architecte)"
+   }
+  ],
+  "image": {
+   "src": "images/kahn-brique.jpg",
+   "credit": "Francalb89",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LouisKahn.jpg"
+  }
  },
  {
   "id": "gaudi-courbe",
@@ -1347,7 +2781,19 @@
   "body": "Antoni Gaudí, l'architecte de la Sagrada Família et de la Casa Batlló à Barcelone, s'inspirait des formes de la nature, où les lignes droites sont rares. Ses intérieurs ondulent : plafonds en spirale, cheminées organiques, poignées modelées pour la main.\n\nOn lui attribue cette phrase, qui résume sa vision. Les formes courbes reviennent beaucoup aujourd'hui en décoration : canapés arrondis, arches, miroirs organiques.",
   "takeaway": "Une seule forme courbe (un miroir, une table ronde, une arche) adoucit une pièce très rectiligne.",
   "author": "Antoni Gaudí",
-  "wiki": "Antoni Gaudí"
+  "wiki": "Antoni Gaudí",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
+   }
+  ],
+  "image": {
+   "src": "images/gaudi-courbe.jpg",
+   "credit": "Pau Audouard Deglaire",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Antoni_Gaudi_1878.jpg"
+  }
  },
  {
   "id": "niemeyer-courbe",
@@ -1357,7 +2803,19 @@
   "body": "L'architecte brésilien Oscar Niemeyer (1907-2012), auteur des bâtiments de Brasília, écrit dans ses mémoires que la courbe lui est inspirée par les montagnes, les fleuves et le corps de la femme.\n\nÀ Paris, on lui doit le siège du Parti communiste français, place du Colonel-Fabien, avec sa coupole blanche et sa salle du conseil au plafond couvert de lamelles d'aluminium.",
   "takeaway": "Le siège du PCF à Paris se visite pendant les Journées du patrimoine : une merveille d'intérieur des années 70.",
   "author": "Oscar Niemeyer",
-  "wiki": "Oscar Niemeyer"
+  "wiki": "Oscar Niemeyer",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Oscar_Niemeyer"
+   }
+  ],
+  "image": {
+   "src": "images/niemeyer-courbe.jpg",
+   "credit": "Unknown (Mondadori Publishers)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Oscar_Niemeyer_1968b.jpg"
+  }
  },
  {
   "id": "zaha-360",
@@ -1367,7 +2825,19 @@
   "body": "Zaha Hadid (1950-2016), première femme à recevoir le prix Pritzker en 2004, est célèbre pour ses bâtiments fluides et dynamiques, qui semblent en mouvement.\n\nElle a aussi dessiné du mobilier, des objets et des intérieurs, toujours avec ces lignes courbes et ces angles inattendus. Cette phrase qu'on lui prête invite à sortir de l'angle droit par défaut.",
   "takeaway": "Mettre un meuble en biais dans une pièce peut créer une dynamique inattendue.",
   "author": "Zaha Hadid",
-  "wiki": "Zaha Hadid"
+  "wiki": "Zaha Hadid",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Zaha_Hadid"
+   }
+  ],
+  "image": {
+   "src": "images/zaha-360.jpg",
+   "credit": "Columbia GSAPP",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_(cropped)_(cropped).jpg"
+  }
  },
  {
   "id": "vreeland-rose",
@@ -1377,7 +2847,13 @@
   "body": "Diana Vreeland, légende de Harper's Bazaar puis de Vogue, adorait les couleurs franches. Son salon new-yorkais, décoré avec Billy Baldwin, était entièrement rouge : murs, tissus, tapis. Elle le voulait comme « un jardin en enfer ».\n\nSa phrase sur le rose rappelle qu'une couleur « osée » chez nous peut être un basique ailleurs : tout est question de culture et d'habitude.",
   "takeaway": "Une couleur forte en total look (murs, tissus, tapis) paraît souvent plus chic qu'en petites touches dispersées.",
   "author": "Diana Vreeland",
-  "wiki": "Diana Vreeland"
+  "wiki": "Diana Vreeland",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Diana_Vreeland"
+   }
+  ]
  },
  {
   "id": "eames-plaisir",
@@ -1387,7 +2863,19 @@
   "body": "Les Eames sont souvent associés au fonctionnalisme, mais leur maison à Pacific Palisades (la Case Study House n°8, 1949) était pleine d'objets chinés, de jouets, de tissus, de plantes, de souvenirs de voyage.\n\nPour eux, la joie, le jeu et la curiosité faisaient partie de la fonction d'un lieu. Une maison doit aussi faire du bien.",
   "takeaway": "Un intérieur parfaitement fonctionnel mais sans plaisir a raté une partie de sa fonction.",
   "author": "Charles Eames",
-  "wiki": "Eames House"
+  "wiki": "Eames House",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Eames_House"
+   }
+  ],
+  "image": {
+   "src": "images/eames-plaisir.jpg",
+   "credit": "Flickr.com user \"Ilpo's Sojourn\"",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eames_House.jpg"
+  }
  },
  {
   "id": "aalto-papier",
@@ -1397,7 +2885,19 @@
   "body": "L'architecte finlandais Alvar Aalto aurait dit que Dieu a créé le papier pour dessiner de l'architecture, et que tout le reste, au moins pour lui, était un mauvais usage du papier.\n\nAu-delà de l'humour, c'est un rappel de l'importance du dessin à la main : croquer un espace oblige à le comprendre, à le mesurer, à le regarder vraiment.",
   "takeaway": "Garde un carnet de croquis : dessiner un intérieur qu'on aime aide à comprendre ses proportions.",
   "author": "Alvar Aalto",
-  "wiki": "Alvar Aalto"
+  "wiki": "Alvar Aalto",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Alvar_Aalto"
+   }
+  ],
+  "image": {
+   "src": "images/aalto-papier.jpg",
+   "credit": "Unknown author Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alvar_Aalto1.jpg"
+  }
  },
  {
   "id": "chanel-luxe",
@@ -1407,7 +2907,19 @@
   "body": "Cette phrase, souvent attribuée à Coco Chanel, s'applique parfaitement aux intérieurs. L'appartement de Chanel, rue Cambon à Paris, mélangeait laques de Coromandel, cristal, miroirs et canapé en daim beige : luxueux, mais intime.\n\nUn intérieur peut être magnifique, s'il n'est pas confortable (assises trop dures, lumière agressive, circulation difficile), il ne sera pas vécu comme luxueux.",
   "takeaway": "Teste toujours le confort d'un canapé ou d'une chaise en vrai avant de le proposer.",
   "author": "Coco Chanel",
-  "wiki": "Coco Chanel"
+  "wiki": "Coco Chanel",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coco_Chanel"
+   }
+  ],
+  "image": {
+   "src": "images/chanel-luxe.jpg",
+   "credit": "Los Angeles Times",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg"
+  }
  },
  {
   "id": "elsie-beau",
@@ -1417,7 +2929,19 @@
   "body": "Elsie de Wolfe, souvent considérée comme la première décoratrice professionnelle, aurait écrit cette phrase en découvrant le Parthénon. Qu'elle soit exacte ou embellie, elle résume une vocation.\n\nDe Wolfe a aussi été l'une des premières à défendre la lumière, l'air et le confort dans la maison, contre les intérieurs victoriens sombres et étouffants.",
   "takeaway": "Le métier d'architecte d'intérieur, c'est rendre la vie quotidienne des autres un peu plus belle.",
   "author": "Elsie de Wolfe",
-  "wiki": "Elsie de Wolfe"
+  "wiki": "Elsie de Wolfe",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Elsie_de_Wolfe"
+   }
+  ],
+  "image": {
+   "src": "images/elsie-beau.jpg",
+   "credit": "Bain News Service, publisher",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Elsie_de_Wolfe,_1914_March_3.jpg"
+  }
  },
  {
   "id": "ponti-amate",
@@ -1427,7 +2951,19 @@
   "body": "Gio Ponti y livre ses réflexions sur l'architecture, l'art et le design, sous forme de courts textes passionnés. Il y défend une architecture légère, lumineuse, joyeuse, et l'idée que l'architecte doit aimer son métier et les gens pour qui il construit.\n\nPonti a tout dessiné : gratte-ciel (la tour Pirelli à Milan), céramiques, couverts, carrelages, intérieurs de paquebots. Un modèle de curiosité.",
   "takeaway": "La curiosité tous azimuts est une qualité professionnelle : un bon designer regarde tout.",
   "author": "Gio Ponti",
-  "wiki": "Gio Ponti"
+  "wiki": "Gio Ponti",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gio_Ponti"
+   }
+  ],
+  "image": {
+   "src": "images/ponti-amate.jpg",
+   "credit": "Unknown (Mondadori Publishers)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gio_Ponti_1950s.jpg"
+  }
  },
  {
   "id": "prouve-fabriquer",
@@ -1437,7 +2973,19 @@
   "body": "Cette idée, souvent attribuée à Jean Prouvé, vient de sa formation de ferronnier. Pour lui, la conception et la fabrication étaient inséparables : il travaillait au contact des ouvriers, à l'atelier.\n\nPour un architecte d'intérieur, c'est un rappel précieux : connaître les artisans, les matériaux et les contraintes de fabrication évite les projets impossibles ou hors budget.",
   "takeaway": "Visiter des ateliers (menuisier, métallier, tapissier) rend les projets plus justes et plus réalistes.",
   "author": "Jean Prouvé",
-  "wiki": "Jean Prouvé"
+  "wiki": "Jean Prouvé",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Jean_Prouv%C3%A9"
+   }
+  ],
+  "image": {
+   "src": "images/prouve-fabriquer.jpg",
+   "credit": "Rob Croes for Anefo",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean_Prouv%C3%A9_(1981).jpg"
+  }
  },
  {
   "id": "design-miami",
@@ -1447,7 +2995,19 @@
   "body": "Créé en 2005, Design Miami se tient à Miami Beach en décembre, pendant la semaine d'Art Basel Miami Beach. Les galeries y présentent du design de collection : pièces historiques rares (Prouvé, Perriand, Royère…) et créations contemporaines en édition limitée.\n\nDesign Miami a aussi une édition à Paris à l'automne, depuis 2023. C'est l'un des meilleurs endroits pour voir le haut de gamme du design.",
   "takeaway": "Suivre ces salons de design de collection aide à comprendre la valeur et la cote des grandes pièces.",
   "author": null,
-  "wiki": "Design Miami"
+  "wiki": "Design Miami",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Design_Miami"
+   }
+  ],
+  "image": {
+   "src": "images/design-miami.jpg",
+   "credit": "Farrisbukhari",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Design_Miami_2015.jpg"
+  }
  },
  {
   "id": "paris-design-week",
@@ -1467,7 +3027,19 @@
   "body": "Organisé par la villa Noailles, Design Parade a deux volets : un festival de design à Hyères et un festival d'architecture intérieure à Toulon. Ce dernier invite de jeunes architectes d'intérieur à aménager chacun une pièce dans un lieu de la ville.\n\nC'est une vitrine reconnue pour les jeunes talents, et une source d'inspiration pour tous ceux qui s'intéressent au métier.",
   "takeaway": "Un concours à surveiller si tu veux montrer ton travail ou découvrir les jeunes talents.",
   "author": null,
-  "wiki": "Villa Noailles"
+  "wiki": "Villa Noailles",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Villa_Noailles"
+   }
+  ],
+  "image": {
+   "src": "images/design-parade.jpg",
+   "credit": "Daniel Wilk",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Villa_Noailles_(Mallet-Stevens,_1923).JPG"
+  }
  },
  {
   "id": "dutch-design-week",
@@ -1477,7 +3049,13 @@
   "body": "Organisée chaque année en octobre, la Dutch Design Week met en avant le design expérimental : matériaux biosourcés, recyclage, nouvelles techniques. La Design Academy Eindhoven y présente le travail de ses diplômés.\n\nC'est un bon endroit pour sentir où va le design de demain, en particulier sur les questions de durabilité.",
   "takeaway": "Les matériaux biosourcés vus dans ces salons arrivent quelques années plus tard dans les projets d'intérieur.",
   "author": null,
-  "wiki": "Dutch Design Week"
+  "wiki": "Dutch Design Week",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Dutch_Design_Week"
+   }
+  ]
  },
  {
   "id": "3daysofdesign",
@@ -1497,7 +3075,19 @@
   "body": "Créées en France en 1984, les Journées européennes du patrimoine ont lieu le troisième week-end de septembre. Ministères, ambassades, hôtels particuliers, ateliers d'artisans et lieux privés ouvrent exceptionnellement leurs portes.\n\nPour quelqu'un qui s'intéresse aux intérieurs, c'est l'occasion de voir des décors historiques et contemporains impossibles à visiter le reste de l'année.",
   "takeaway": "Le programme sort environ un mois avant : repère les lieux rares et réserve tôt ceux qui l'exigent.",
   "author": null,
-  "wiki": "European Heritage Days"
+  "wiki": "European Heritage Days",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9es_europ%C3%A9ennes_du_patrimoine"
+   }
+  ],
+  "image": {
+   "src": "images/jep.png",
+   "credit": "historicair 15:31, 16 September 2007 (UTC)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:European_Heritage_Days_map.svg"
+  }
  },
  {
   "id": "jema",
@@ -1517,7 +3107,13 @@
   "body": "Créé en 1979 par la famille Pritzker, propriétaire des hôtels Hyatt, le prix récompense chaque année des architectes dont l'œuvre a profondément marqué l'architecture. Le premier lauréat est Philip Johnson.\n\nParmi les lauréats français : Christian de Portzamparc (1994), Jean Nouvel (2008), et le duo Anne Lacaton et Jean-Philippe Vassal (2021), salué pour son approche « ne jamais démolir » et transformer l'existant.",
   "takeaway": "Lacaton & Vassal montrent que transformer plutôt que démolir peut être un acte architectural fort.",
   "author": null,
-  "wiki": "Pritzker Architecture Prize"
+  "wiki": "Pritzker Architecture Prize",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Prix_Pritzker"
+   }
+  ]
  },
  {
   "id": "biennale-venise",
@@ -1527,7 +3123,13 @@
   "body": "Organisée depuis 1980 sous sa forme actuelle, la Biennale d'architecture réunit des pavillons nationaux dans les Giardini et une grande exposition à l'Arsenal, autour d'un thème choisi par le commissaire.\n\nElle dure plusieurs mois, du printemps à l'automne. C'est un excellent moyen de prendre la température des grandes questions de l'architecture actuelle.",
   "takeaway": "Les pavillons nationaux sont souvent de vrais exercices d'architecture intérieure et de scénographie.",
   "author": null,
-  "wiki": "Venice Biennale of Architecture"
+  "wiki": "Venice Biennale of Architecture",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Exposition_internationale_d'architecture_de_Venise"
+   }
+  ]
  },
  {
   "id": "blondel",
@@ -1537,7 +3139,19 @@
   "body": "Au XVIIe siècle, l'architecte François Blondel établit que le confort d'un escalier dépend du pas humain moyen. La formule : 2h + g ≈ 60 à 64 cm, où h est la hauteur de marche et g le giron (la profondeur où l'on pose le pied).\n\nPar exemple, une marche de 17 cm de haut avec un giron de 28 cm donne 62 cm : c'est un escalier confortable. Une hauteur de 16 à 18 cm est courante dans le logement.",
   "takeaway": "Un escalier qui « fatigue » ne respecte souvent pas Blondel : vérifie toujours le calcul sur les plans.",
   "author": "François Blondel",
-  "wiki": "Stairs"
+  "wiki": "Stairs",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Escalier"
+   }
+  ],
+  "image": {
+   "src": "images/blondel.jpg",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_018.jpg"
+  }
  },
  {
   "id": "suspension-table",
@@ -1547,7 +3161,19 @@
   "body": "Trop haute, la suspension éclaire mal et semble flotter ; trop basse, elle gêne la vue entre les convives. Le repère classique : 65 à 80 cm entre le plateau et le bas du luminaire.\n\nAutres repères utiles :\n• La largeur de la suspension : environ la moitié aux deux tiers de la largeur de la table.\n• Pour une table longue, deux ou trois suspensions alignées, ou un luminaire linéaire.\n• Toujours un variateur, pour passer du dîner au travail.",
   "takeaway": "Fais tenir le luminaire à la bonne hauteur par quelqu'un, assieds-toi et vérifie qu'on se voit bien.",
   "author": null,
-  "wiki": "Pendant light"
+  "wiki": "Pendant light",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Pendant_light"
+   }
+  ],
+  "image": {
+   "src": "images/suspension-table.jpg",
+   "credit": "Holger Ellgaard",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:PH-Lampan_1.jpg"
+  }
  },
  {
   "id": "plan-travail-hauteur",
@@ -1557,7 +3183,19 @@
   "body": "La hauteur standard des cuisines en France tourne autour de 90 cm (plan compris), mais elle n'est pas adaptée à tout le monde. Le bon repère est personnel : coude plié, la surface de travail doit se trouver 10 à 15 cm plus bas.\n\nPour un couple de tailles très différentes, on peut prévoir deux hauteurs : un îlot plus haut, un plan plus bas pour pétrir ou une zone pour s'asseoir.",
   "takeaway": "Demande toujours la taille des personnes qui cuisineront avant de fixer la hauteur des meubles bas.",
   "author": null,
-  "wiki": "Countertop"
+  "wiki": "Countertop",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Plan_de_travail_(cuisine)"
+   }
+  ],
+  "image": {
+   "src": "images/plan-travail-hauteur.jpg",
+   "credit": "David Monniaux",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kitchen_050918_154652.jpg"
+  }
  },
  {
   "id": "circulation-cuisine",
@@ -1567,7 +3205,19 @@
   "body": "Un îlot mal dimensionné devient vite un obstacle. Quelques repères :\n• 90 cm minimum entre l'îlot et les meubles en face.\n• 1,10 à 1,20 m si deux personnes cuisinent ensemble ou si des portes de four ou de lave-vaisselle s'ouvrent dans le passage.\n• Pour des tabourets : environ 60 cm de largeur par personne et 30 cm de débord du plan pour les genoux.\n\nSi l'espace manque, une péninsule (rattachée à un mur) est souvent plus pertinente qu'un îlot.",
   "takeaway": "Simule les portes ouvertes (four, lave-vaisselle, frigo) sur le plan : c'est là que les passages se bloquent.",
   "author": null,
-  "wiki": "Kitchen island"
+  "wiki": "Kitchen island",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Kitchen_island"
+   }
+  ],
+  "image": {
+   "src": "images/circulation-cuisine.jpg",
+   "credit": "Infrogmation of New Orleans",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moqueur_Lane_House_New_Orleans_-_Kitchen.jpg"
+  }
  },
  {
   "id": "loi-carrez",
@@ -1577,7 +3227,13 @@
   "body": "La loi Carrez (1996) impose d'indiquer la surface privative d'un lot de copropriété lors de sa vente. Ne sont pas comptées : les surfaces sous une hauteur inférieure à 1,80 m, les murs, cloisons, marches, cages d'escalier, gaines, embrasures de portes et fenêtres.\n\nPour un aménagement sous combles, cela compte : un espace peut être très agréable, mais peu valorisé en surface « Carrez ».",
   "takeaway": "Sous les combles, aménage les zones basses en rangements ou couchages, et garde la hauteur pour circuler.",
   "author": null,
-  "wiki": "Loi Carrez"
+  "wiki": "Loi Carrez",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Loi_am%C3%A9liorant_la_protection_des_acqu%C3%A9reurs_de_lots_de_copropri%C3%A9t%C3%A9"
+   }
+  ]
  },
  {
   "id": "volumes-sdb",
@@ -1587,7 +3243,13 @@
   "body": "• Volume 0 : l'intérieur de la baignoire ou du receveur de douche. Seuls des appareils très basse tension de sécurité (12 V) y sont autorisés.\n• Volume 1 : au-dessus, jusqu'à 2,25 m de haut. Appareils en très basse tension ou spécifiquement prévus.\n• Volume 2 : une bande de 60 cm autour du volume 1. Luminaires de classe II et indice de protection adapté (au moins IPX4).\n• Hors volume : le reste de la pièce, prises possibles.\n\nCes règles conditionnent l'emplacement des luminaires, prises et sèche-serviettes.",
   "takeaway": "Vérifie l'indice IP de chaque luminaire de salle de bains : IP44 est un bon minimum près de l'eau.",
   "author": null,
-  "wiki": "NF C 15-100"
+  "wiki": "NF C 15-100",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/NF_C_15-100"
+   }
+  ]
  },
  {
   "id": "finitions-peinture",
@@ -1597,7 +3259,19 @@
   "body": "• Mat : aspect profond et élégant, masque les imperfections. Idéal pour les plafonds et les pièces de vie peu exposées.\n• Velours : légèrement lumineux, un peu plus résistant. Bon compromis pour chambres et séjours.\n• Satiné : lessivable, résistant à l'humidité. Pour cuisines, salles de bains, couloirs, boiseries.\n• Brillant ou laqué : très résistant, reflète la lumière, mais révèle tous les défauts. Pour les portes et meubles, ou un effet décoratif.\n\nCertaines gammes proposent aujourd'hui des mats lessivables, très pratiques.",
   "takeaway": "Un mur abîmé sera toujours plus joli en mat ; garde le brillant pour des supports parfaitement préparés.",
   "author": null,
-  "wiki": "Paint sheen"
+  "wiki": "Paint sheen",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gloss_(peinture)"
+   }
+  ],
+  "image": {
+   "src": "images/finitions-peinture.jpg",
+   "credit": "Kotivalo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_kitchen_with_dark_blue_tiling.jpg"
+  }
  },
  {
   "id": "beton-cire",
@@ -1607,7 +3281,19 @@
   "body": "On l'appelle béton ciré, mais il ne s'agit pas d'un béton coulé : c'est un mortier fin appliqué à la taloche en plusieurs couches, puis protégé par un vernis ou une cire. Il permet des surfaces continues, sans joints, aux sols, murs, plans de travail et douches.\n\nSes points de vigilance : il peut microfissurer si le support bouge, il demande un artisan expérimenté et une protection régulière, notamment en cuisine et salle de bains.",
   "takeaway": "Demande à voir des réalisations de l'applicateur vieilles de quelques années : c'est le meilleur test.",
   "author": null,
-  "wiki": "Polished concrete"
+  "wiki": "Polished concrete",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_cir%C3%A9"
+   }
+  ],
+  "image": {
+   "src": "images/beton-cire.jpg",
+   "credit": "Intellicents",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Polished_Concrete_Floor.jpg"
+  }
  },
  {
   "id": "marbre-citron",
@@ -1617,7 +3303,19 @@
   "body": "Le marbre est un calcaire métamorphique : il réagit chimiquement avec les acides (citron, vinaigre, vin, certains produits ménagers), qui « mangent » le poli et laissent des auréoles mates.\n\nPour un plan de travail de cuisine, les alternatives plus résistantes sont le granit, le quartz reconstitué, la céramique grand format (grès cérame) ou certaines pierres comme les quartzites. Le marbre reste magnifique pour ceux qui acceptent sa patine.",
   "takeaway": "Explique toujours au client qu'un marbre en cuisine va se patiner : certains adorent, d'autres le regrettent.",
   "author": null,
-  "wiki": "Marble"
+  "wiki": "Marble",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Marbre"
+   }
+  ],
+  "image": {
+   "src": "images/marbre-citron.jpg",
+   "credit": "Zyance",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Marmo_z17.JPG"
+  }
  },
  {
   "id": "bois-massif-placage",
@@ -1627,7 +3325,19 @@
   "body": "• Le bois massif : solide, réparable, se ponce et se restaure. Mais il travaille avec l'humidité (gonfle, se rétracte).\n• Le placage : une fine feuille de bois noble collée sur un panneau. Il est stable, permet des motifs (bookmatching) et économise les essences précieuses. Les grands ébénistes l'utilisent depuis des siècles.\n• Le MDF : panneau de fibres de bois compressées, très stable et lisse, idéal pour les façades peintes ou laquées.\n\nLe bon choix dépend de l'usage, pas d'une hiérarchie absolue.",
   "takeaway": "Pour des façades de cuisine laquées, le MDF est souvent le meilleur support ; pour une table familiale, le massif vieillit mieux.",
   "author": null,
-  "wiki": "Wood veneer"
+  "wiki": "Wood veneer",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Placage_(bois)"
+   }
+  ],
+  "image": {
+   "src": "images/bois-massif-placage.jpg",
+   "credit": "MatthiasKabel at German Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Furnierdecke.jpg"
+  }
  },
  {
   "id": "essences-bois",
@@ -1637,7 +3347,19 @@
   "body": "• Chêne : bois dur, brun clair à doré, veinage marqué et « maillures » (petites taches brillantes) quand il est débité sur quartier. Le grand classique des parquets.\n• Noyer : brun chocolat avec des nuances violacées, très élégant, typique du mobilier mid-century.\n• Frêne : très clair, au veinage prononcé, souple, utilisé pour les meubles cintrés et le style scandinave.\n• Hêtre : rosé et homogène, à grain très fin, le bois des chaises Thonet.\n• Teck : huileux, résistant à l'eau, idéal pour l'extérieur et les salles de bains.",
   "takeaway": "Mélanger deux ou trois essences dans une pièce est plus naturel que de vouloir tout assortir.",
   "author": null,
-  "wiki": "Oak"
+  "wiki": "Oak",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne"
+   }
+  ],
+  "image": {
+   "src": "images/essences-bois.jpg",
+   "credit": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg"
+  }
  },
  {
   "id": "huile-vernis",
@@ -1647,7 +3369,19 @@
   "body": "• Huilé : l'huile pénètre le bois et le nourrit. Aspect naturel et mat, toucher chaleureux. Les rayures se réparent localement en ponçant légèrement et en ré-huilant. Demande un entretien régulier.\n• Vitrifié (vernis) : une couche de vernis protège la surface. Très résistant et facile à nettoyer, mais en cas de rayure profonde, il faut souvent poncer et revernir toute la pièce.\n\nIl existe des vitrificateurs mats « effet bois brut » très naturels.",
   "takeaway": "Dans une famille avec enfants et animaux, l'huile est souvent plus indulgente, car on répare sans tout refaire.",
   "author": null,
-  "wiki": "Wood finishing"
+  "wiki": "Wood finishing",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Wood_finishing"
+   }
+  ],
+  "image": {
+   "src": "images/huile-vernis.jpg",
+   "credit": "Vermont Timber Works Inc.",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Worker_Applying_a_Wood_Finish.jpg"
+  }
  },
  {
   "id": "calepinage",
@@ -1657,7 +3391,19 @@
   "body": "Avant de poser un carrelage, un parquet ou un lambris, on dessine leur disposition sur le plan : où commencer, où tomberont les joints, quelles coupes seront nécessaires.\n\nUn bon calepinage centre le motif dans la pièce, évite les petites bandes de carreaux coupés le long d'un mur visible, aligne les joints avec les éléments importants (porte, niche, plan vasque).",
   "takeaway": "Demande toujours un calepinage au carreleur pour les pièces importantes, et valide-le avant la pose.",
   "author": null,
-  "wiki": "Tile"
+  "wiki": "Tile",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Carreau_(construction)"
+   }
+  ],
+  "image": {
+   "src": "images/calepinage.jpg",
+   "credit": "Sailko",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alban_chambon,_decorazione_in_marmo_e_ceramica,_dal_castello_reale_delle_ardenne,_houyet,_1905_ca._02.jpg"
+  }
  },
  {
   "id": "martindale",
@@ -1667,7 +3413,13 @@
   "body": "Le test Martindale frotte un tissu en cercles jusqu'à ce qu'il s'use. Plus le nombre de cycles est élevé, plus le tissu est résistant. Repères courants :\n• Moins de 10 000 : usage décoratif (coussins, rideaux).\n• 15 000 à 25 000 : usage domestique courant.\n• Plus de 25 000 à 30 000 : usage domestique intensif.\n• Plus de 40 000 et au-delà : usage professionnel (hôtels, restaurants, bureaux).\n\nC'est une info toujours indiquée sur les échantillons des éditeurs de tissus.",
   "takeaway": "Pour un canapé familial, vise au moins 25 000 à 30 000 tours Martindale.",
   "author": null,
-  "wiki": "Martindale (unit)"
+  "wiki": "Martindale (unit)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_Martindale"
+   }
+  ]
  },
  {
   "id": "lin-boucle-velours",
@@ -1677,7 +3429,19 @@
   "body": "• Lin : frais, naturel, il se froisse et c'est son charme. Pour un canapé, préfère un lin mélangé ou lavé, plus résistant.\n• Velours : il change de teinte selon l'angle de la lumière, ce qui donne de la profondeur aux couleurs. Les velours de coton ou de polyester modernes sont résistants.\n• Bouclé : laine ou fibres formant de petites boucles, très doux visuellement. Attention aux griffes d'animaux qui peuvent tirer les boucles.\n\nMélanger les textures est souvent plus intéressant que mélanger les couleurs.",
   "takeaway": "Pour une pièce monochrome, joue sur ces trois matières pour éviter l'effet plat.",
   "author": null,
-  "wiki": "Velvet"
+  "wiki": "Velvet",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Velours"
+   }
+  ],
+  "image": {
+   "src": "images/lin-boucle-velours.jpg",
+   "credit": "Isokivi",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_velvet_(cropped).jpg"
+  }
  },
  {
   "id": "cercle-chromatique",
@@ -1687,7 +3451,19 @@
   "body": "• Couleurs analogues : voisines sur le cercle (vert, bleu-vert, bleu). Résultat doux et apaisant.\n• Couleurs complémentaires : opposées (bleu et orange, vert et rose-rouge). Contraste vibrant ; on en garde une dominante et l'autre en accent.\n• Triade : trois couleurs à égale distance (rouge, jaune, bleu). Énergique, à doser.\n\nEn intérieur, ces couleurs sont presque toujours nuancées (désaturées, grisées) pour rester vivables.",
   "takeaway": "Choisis d'abord la famille d'harmonie, puis cherche les nuances : c'est plus simple que de partir d'un nuancier.",
   "author": null,
-  "wiki": "Color wheel"
+  "wiki": "Color wheel",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Cercle_chromatique"
+   }
+  ],
+  "image": {
+   "src": "images/cercle-chromatique.png",
+   "credit": "8-leaf clover",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Linear_RGB_color_wheel.png"
+  }
  },
  {
   "id": "sous-tons-blanc",
@@ -1697,7 +3473,19 @@
   "body": "Un blanc légèrement jaune ou rosé réchauffe une pièce exposée au nord ; un blanc légèrement bleuté ou gris rafraîchit une pièce très ensoleillée.\n\nPour voir le sous-ton d'un blanc, pose l'échantillon sur une feuille de papier blanc pur : son orientation chaude ou froide apparaît immédiatement. Les plafonds sont souvent peints dans un blanc pur ou légèrement plus clair que les murs.",
   "takeaway": "Compare toujours les blancs côte à côte sur une feuille blanche : les différences sautent aux yeux.",
   "author": null,
-  "wiki": "Shades of white"
+  "wiki": "Shades of white",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Shades_of_white"
+   }
+  ],
+  "image": {
+   "src": "images/sous-tons-blanc.png",
+   "credit": "Badseed",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Color_icon_white.svg"
+  }
  },
  {
   "id": "metamerisme",
@@ -1707,7 +3495,19 @@
   "body": "Le métamérisme est le phénomène par lequel deux couleurs paraissent identiques sous un éclairage et différentes sous un autre. Il vient de la composition des pigments et du spectre de la lumière.\n\nC'est pour ça qu'un tissu assorti à une peinture en magasin peut détonner à la maison, ou qu'un gris peut virer au violet sous des LED.",
   "takeaway": "Valide toujours les associations de couleurs à la lumière du jour ET sous l'éclairage artificiel du lieu.",
   "author": null,
-  "wiki": "Metamerism (color)"
+  "wiki": "Metamerism (color)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Couleur_m%C3%A9tam%C3%A8re"
+   }
+  ],
+  "image": {
+   "src": "images/metamerisme.png",
+   "credit": "cmglee, Vanessaezekowitz",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Metamerism_spectrum_example.svg"
+  }
  },
  {
   "id": "nombre-or",
@@ -1717,7 +3517,19 @@
   "body": "Le nombre d'or est un rapport de proportion qu'on retrouve dans certaines formes naturelles et qui a fasciné artistes et architectes. Le Corbusier en tire le Modulor, une échelle de dimensions basée sur un homme de 1,83 m bras levé, publiée à la fin des années 1940.\n\nCes proportions servent à dimensionner fenêtres, meubles et hauteurs de façon cohérente. La Cité radieuse est construite avec le Modulor.",
   "takeaway": "Un rapport de 1/3 – 2/3 (proche du nombre d'or) est un bon point de départ pour diviser un mur ou une étagère.",
   "author": "Le Corbusier",
-  "wiki": "Modulor"
+  "wiki": "Modulor",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Modulor"
+   }
+  ],
+  "image": {
+   "src": "images/nombre-or.png",
+   "credit": "Max Bill, Zumikon",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Swiss-Commemorative-Coin-1987-CHF-5-obverse.png"
+  }
  },
  {
   "id": "profondeurs-standards",
@@ -1727,7 +3539,13 @@
   "body": "• Armoire avec penderie : environ 60 cm de profondeur (cintres de face). En dessous de 50 cm, il faut une penderie frontale ou extractible.\n• Bibliothèque : 25 à 35 cm suffisent pour la plupart des livres.\n• Plan de travail de cuisine : 60 à 65 cm.\n• Meuble TV : 40 à 50 cm.\n• Banquette : 45 à 50 cm d'assise, environ 45 cm de hauteur.\n• Bureau : 60 à 80 cm de profondeur, 72-75 cm de hauteur.",
   "takeaway": "Garde ces mesures dans ton téléphone : elles servent tous les jours en rendez-vous client.",
   "author": null,
-  "wiki": "Wardrobe"
+  "wiki": "Wardrobe",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Armoire"
+   }
+  ]
  },
  {
   "id": "fleche-etagere",
@@ -1737,7 +3555,19 @@
   "body": "On appelle ce phénomène la « flèche ». Une étagère en aggloméré de 18 mm commence à se creuser visiblement au-delà d'environ 70 à 80 cm de portée avec des livres. Le bois massif ou le contreplaqué résistent mieux.\n\nSolutions : réduire la portée (montants intermédiaires), augmenter l'épaisseur, ajouter un renfort sous l'étagère ou un chant épais, ou fixer l'arrière de l'étagère au mur.",
   "takeaway": "Pour une bibliothèque sur mesure, prévois des montants tous les 80 à 90 cm maximum.",
   "author": null,
-  "wiki": "Shelf (storage)"
+  "wiki": "Shelf (storage)",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89tag%C3%A8re"
+   }
+  ],
+  "image": {
+   "src": "images/fleche-etagere.jpg",
+   "credit": "Joanbanjo",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Atifells_de_cuina_andalusins,_Museu_Arqueol%C3%B2gic_Municipal_d%27Alcoi.JPG"
+  }
  },
  {
   "id": "acoustique",
@@ -1747,7 +3577,13 @@
   "body": "Le temps de réverbération est le temps que met un son à s'éteindre dans une pièce. Dans les intérieurs minimalistes aux sols durs et grandes baies vitrées, il peut devenir désagréable : voix qui résonnent, fatigue.\n\nPour corriger : tapis épais, rideaux, canapé en tissu, bibliothèque remplie (les livres diffusent le son), panneaux acoustiques décoratifs (feutre, lattes de bois), plafond acoustique.",
   "takeaway": "Tape dans tes mains dans une pièce vide : si ça résonne longtemps, prévois des matériaux absorbants dès la conception.",
   "author": null,
-  "wiki": "Reverberation"
+  "wiki": "Reverberation",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9verb%C3%A9ration_(acoustique)"
+   }
+  ]
  },
  {
   "id": "lux",
@@ -1757,7 +3593,19 @@
   "body": "Les lux mesurent la quantité de lumière qui arrive sur une surface. Repères courants dans le logement :\n• Circulations : environ 100 lux.\n• Séjour (ambiance) : 100 à 200 lux.\n• Cuisine, plan de travail : environ 300 à 500 lux.\n• Bureau, lecture : environ 500 lux.\n• Salle de bains, miroir : 300 à 500 lux, de face pour éviter les ombres.\n\nLes lumens, eux, indiquent la quantité de lumière émise par une ampoule. Une application de luxmètre sur smartphone donne un ordre de grandeur.",
   "takeaway": "Au miroir de la salle de bains, éclaire de face (appliques de part et d'autre) et pas seulement par le haut.",
   "author": null,
-  "wiki": "Lux"
+  "wiki": "Lux",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Lux_(unit%C3%A9)"
+   }
+  ],
+  "image": {
+   "src": "images/lux.jpg",
+   "credit": "en:User:Hankwang",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Lux_meter.jpg"
+  }
  },
  {
   "id": "echelle-plan",
@@ -1767,7 +3615,19 @@
   "body": "Les échelles les plus utilisées en architecture intérieure :\n• 1/100 : plans d'ensemble d'un appartement ou d'une maison.\n• 1/50 : plans d'aménagement détaillés, avec le mobilier.\n• 1/20 ou 1/10 : détails de meubles sur mesure, cuisines, salles de bains.\n• 1/5, 1/2 ou 1/1 : détails de fabrication (assemblages, profils).\n\nUn réglet d'architecte (échelle triangulaire) permet de mesurer directement sur un plan imprimé.",
   "takeaway": "Vérifie toujours l'échelle indiquée ET qu'elle correspond au format d'impression (A3, A4…).",
   "author": null,
-  "wiki": "Architectural drawing"
+  "wiki": "Architectural drawing",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Dessin_d'architecture"
+   }
+  ],
+  "image": {
+   "src": "images/echelle-plan.jpg",
+   "credit": "user:Serein",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Plan_Port-Royal-des-Champs.jpg"
+  }
  },
  {
   "id": "tailles-lits",
@@ -1777,7 +3637,19 @@
   "body": "Tailles courantes en France : 90 × 190 (une personne), 140 × 190 (couchage standard pour deux), 160 × 200 (queen), 180 × 200 (king), voire deux 90 × 200 jumelés.\n\nPour circuler confortablement, prévois au moins 60 cm de chaque côté (idéalement 70), et 70 à 90 cm au pied du lit, davantage si une armoire s'ouvre en face.",
   "takeaway": "Dessine toujours le lit avec ses tables de chevet : elles ajoutent 40 à 60 cm de chaque côté.",
   "author": null,
-  "wiki": "Bed size"
+  "wiki": "Bed size",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Bed_size"
+   }
+  ],
+  "image": {
+   "src": "images/tailles-lits.jpg",
+   "credit": "Andrew Bossi",
+   "license": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:3399_-_Fiescheralp_-_Hotel_Eggishorn.JPG"
+  }
  },
  {
   "id": "dim-to-warm",
@@ -1787,7 +3659,19 @@
   "body": "Une ampoule à incandescence devenait orangée quand on la baissait, ce qui donnait une ambiance douce le soir. Les LED classiques, elles, gardent la même couleur en faiblissant, ce qui peut paraître froid.\n\nLes LED « dim to warm » (ou « warm dim ») passent par exemple de 2700 K à 1800 K environ en baissant l'intensité. Idéal pour les salons, salles à manger et chambres.",
   "takeaway": "Vérifie la compatibilité entre l'ampoule LED et le variateur : c'est la première cause de scintillement.",
   "author": null,
-  "wiki": "Dimmer"
+  "wiki": "Dimmer",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gradateur"
+   }
+  ],
+  "image": {
+   "src": "images/dim-to-warm.jpg",
+   "credit": "No machine-readable author provided. KeepOnTruckin assumed (based on copyright claims).",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Colortran_dimmer.jpg"
+  }
  },
  {
   "id": "tadao-ando-beton",
@@ -1797,7 +3681,19 @@
   "body": "Ancien boxeur autodidacte, Tadao Ando (prix Pritzker 1995) travaille un béton d'une finesse exceptionnelle, aux trous de banches parfaitement alignés selon une grille. Avec la lumière naturelle, il crée des espaces méditatifs, comme l'église de la Lumière près d'Osaka et sa croix découpée dans le mur.\n\nÀ Paris, il a réhabilité la Bourse de Commerce pour la collection Pinault, ouverte en 2021, avec un cylindre de béton inséré sous la coupole.",
   "takeaway": "La Bourse de Commerce à Paris est une visite idéale pour voir le dialogue entre patrimoine et béton contemporain.",
   "author": "Tadao Ando",
-  "wiki": "Bourse de commerce de Paris"
+  "wiki": "Bourse de commerce de Paris",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Bourse_de_commerce_de_Paris"
+   }
+  ],
+  "image": {
+   "src": "images/tadao-ando-beton.jpg",
+   "credit": "Chabe01",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bourse_Commerce_-_Paris_I_(FR75)_-_2021-06-05_-_1.jpg"
+  }
  },
  {
   "id": "lampes-coins",
@@ -1807,7 +3703,13 @@
   "body": "L'œil perçoit la taille d'une pièce par ses limites. Si les coins restent dans l'ombre, la pièce semble se refermer. Une source lumineuse placée dans un angle repousse visuellement les murs.\n\nUne lampe posée au sol derrière une plante projette en plus des ombres décoratives au mur et au plafond.",
   "takeaway": "Le soir, fais le tour d'une pièce et repère les coins sombres : chacun mérite une lampe.",
   "author": null,
-  "wiki": "Floor lamp"
+  "wiki": "Floor lamp",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Torch%C3%A8re"
+   }
+  ]
  },
  {
   "id": "canape-decolle",
@@ -1817,7 +3719,19 @@
   "body": "Dans une pièce moyenne ou grande, rapprocher les assises les unes des autres autour d'un tapis crée un « îlot » de conversation, plus chaleureux. Même 10 à 20 cm d'écart avec le mur donnent de l'air.\n\nDans un espace ouvert, un canapé placé au milieu, dos à la salle à manger, délimite le salon. Une console derrière le canapé accueille lampes et livres.",
   "takeaway": "Idéalement, les assises d'un salon ne sont pas à plus de 2,5 à 3 m les unes des autres pour pouvoir discuter.",
   "author": null,
-  "wiki": "Couch"
+  "wiki": "Couch",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Canap%C3%A9"
+   }
+  ],
+  "image": {
+   "src": "images/canape-decolle.jpg",
+   "credit": "Ildar Sagdejev ( Specious )",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg"
+  }
  },
  {
   "id": "interieur-etageres",
@@ -1827,7 +3741,19 @@
   "body": "Un fond coloré (vert profond, terracotta, bleu nuit) crée de la profondeur et fait ressortir les livres et objets. Sur une bibliothèque intégrée, c'est une façon simple d'apporter de la couleur sans peindre toute la pièce.\n\nOn peut aussi tapisser le fond avec un papier peint à motif, ou l'éclairer avec un ruban LED discret pour un effet vitrine le soir.",
   "takeaway": "Une couleur sombre au fond donne de la profondeur ; une couleur claire donne de la luminosité.",
   "author": null,
-  "wiki": "Bookcase"
+  "wiki": "Bookcase",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_(meuble)"
+   }
+  ],
+  "image": {
+   "src": "images/interieur-etageres.jpg",
+   "credit": "Moonik",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Biblioth%C3%A8que_Mazarine_003.JPG"
+  }
  },
  {
   "id": "poignees",
@@ -1837,7 +3763,19 @@
   "body": "Les poignées sont les « bijoux » d'un meuble. Remplacer des poignées standard par des modèles en laiton, en cuir, en bois ou en céramique change immédiatement le style d'une cuisine ou d'un meuble ancien.\n\nAttention à l'entraxe (la distance entre les deux vis) : pour éviter de reboucher des trous, choisis des poignées de même entraxe, ou couvre les anciens trous avec une platine.",
   "takeaway": "Mesure toujours l'entraxe des poignées existantes avant d'en proposer de nouvelles.",
   "author": null,
-  "wiki": "Door handle"
+  "wiki": "Door handle",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Poign%C3%A9e_(serrurerie)"
+   }
+  ],
+  "image": {
+   "src": "images/poignees.jpg",
+   "credit": "GFreihalter",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paris_4e_H%C3%B4tel_Lambert_Heurtoir_313.jpg"
+  }
  },
  {
   "id": "plateau-objets",
@@ -1847,7 +3785,19 @@
   "body": "Sur une table basse, une console ou un plan de salle de bains, les petits objets dispersés font désordre. Rassemblés sur un plateau, ils deviennent une petite scène composée.\n\nLe plateau délimite l'espace, facilite le ménage (on le soulève d'un coup) et permet de changer la décoration en un geste.",
   "takeaway": "Plateau en marbre, en bois ou en laiton : il doit contraster avec la surface sur laquelle il est posé.",
   "author": null,
-  "wiki": "Tray"
+  "wiki": "Tray",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Plateau_(m%C3%A9nager)"
+   }
+  ],
+  "image": {
+   "src": "images/plateau-objets.jpg",
+   "credit": "Hiart",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Brass_tray_inlaid_with_silver,_Egypt_or_Syria,_19th_century,_HAA_I.JPG"
+  }
  },
  {
   "id": "un-objet-ancien",
@@ -1857,7 +3807,19 @@
   "body": "Beaucoup de designers recommandent d'introduire au moins un élément avec une histoire dans chaque pièce : un meuble de famille, une trouvaille de brocante, un tapis ancien, une céramique artisanale.\n\nCe mélange d'époques évite l'effet « showroom » et rend l'intérieur plus personnel. La patine d'un objet ancien adoucit aussi les surfaces neuves.",
   "takeaway": "Demande aux clients ce qu'ils ont hérité ou chiné : c'est souvent le point de départ d'un projet.",
   "author": null,
-  "wiki": "Antique"
+  "wiki": "Antique",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Antique"
+   }
+  ],
+  "image": {
+   "src": "images/un-objet-ancien.jpg",
+   "credit": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:06_Restoration_of_gilded_mirror_in_Muzeum_Gornoslaskie,_Bytom,_Poland_-_furniture_restorer_working.jpg"
+  }
  },
  {
   "id": "grand-tableau",
@@ -1867,7 +3829,19 @@
   "body": "On pense souvent qu'il faut des petits objets dans un petit espace. C'est souvent l'inverse : plusieurs petits éléments fragmentent le regard, alors qu'une grande pièce forte (un tableau, un miroir, une tapisserie) donne de l'ampleur.\n\nRègle courante au-dessus d'un canapé : l'œuvre (ou l'ensemble) occupe environ les deux tiers de sa largeur.",
   "takeaway": "Au-dessus d'un meuble, vise une œuvre qui fait environ deux tiers de sa largeur.",
   "author": null,
-  "wiki": "Painting"
+  "wiki": "Painting",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Peinture_(art)"
+   }
+  ],
+  "image": {
+   "src": "images/grand-tableau.jpg",
+   "credit": "Leonardo da Vinci",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+  }
  },
  {
   "id": "cables",
@@ -1877,7 +3851,19 @@
   "body": "Quelques solutions :\n• Prévoir des prises au sol sous un canapé central ou un bureau au milieu de la pièce.\n• Faire passer les câbles de la télé dans le mur ou dans une goulotte peinte de la couleur du mur.\n• Percer le plateau d'un meuble pour faire descendre les câbles directement.\n• Utiliser des câbles tissés de couleur, assumés comme décoratifs pour les luminaires.\n\nLe meilleur moment pour y penser, c'est avant les travaux d'électricité.",
   "takeaway": "Sur le plan électrique, marque l'emplacement exact de chaque meuble pour placer les prises au bon endroit.",
   "author": null,
-  "wiki": "Cable management"
+  "wiki": "Cable management",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Gestion_des_c%C3%A2bles"
+   }
+  ],
+  "image": {
+   "src": "images/cables.jpg",
+   "credit": "User:Edward (Original) / Dpbsmith (Enhanchments)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cablespaghetti2.jpg"
+  }
  },
  {
   "id": "fil-conducteur",
@@ -1887,7 +3873,19 @@
   "body": "Chaque pièce peut avoir sa personnalité, mais un fil conducteur relie l'ensemble : une même essence de bois, une même finition métallique, une couleur qui revient en accent, un même blanc sur toutes les boiseries.\n\nC'est particulièrement important dans les appartements où l'on voit plusieurs pièces à la fois (enfilade, espaces ouverts).",
   "takeaway": "Choisis 2 ou 3 éléments « constants » pour tout le logement, puis laisse chaque pièce varier autour.",
   "author": null,
-  "wiki": "Interior design"
+  "wiki": "Interior design",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Interior_design"
+   }
+  ],
+  "image": {
+   "src": "images/fil-conducteur.jpg",
+   "credit": "Dough4872",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg"
+  }
  },
  {
   "id": "chanel-retirer",
@@ -1897,7 +3895,19 @@
   "body": "Le conseil, attribué à Chanel pour la mode, est simple : avant de sortir, regarde-toi dans le miroir et enlève un accessoire. En décoration, c'est la même chose : une fois une composition terminée, retire un objet.\n\nCe dernier tri donne de l'air et rend la mise en scène plus élégante.",
   "takeaway": "Prends une photo de l'étagère : à l'écran, les objets en trop sautent aux yeux.",
   "author": null,
-  "wiki": "Coco Chanel"
+  "wiki": "Coco Chanel",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Coco_Chanel"
+   }
+  ],
+  "image": {
+   "src": "images/chanel-retirer.jpg",
+   "credit": "Los Angeles Times",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coco_Chanel_in_Los_Angeles,_1931_(cropped).jpg"
+  }
  },
  {
   "id": "photo-piece",
@@ -1917,7 +3927,19 @@
   "body": "Un grand ficus, un olivier, un strelitzia ou un monstera bien développé structure l'espace comme un meuble, adoucit les angles et crée de la hauteur.\n\nAttention à la lumière : la plupart des grandes plantes d'intérieur ont besoin d'être proches d'une fenêtre lumineuse. Le cache-pot fait partie de la décoration : terre cuite, panier tressé, céramique.",
   "takeaway": "Placer une grande plante dans un angle près d'une fenêtre est l'une des façons les plus simples de terminer une pièce.",
   "author": null,
-  "wiki": "Houseplant"
+  "wiki": "Houseplant",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Plante_d'int%C3%A9rieur"
+   }
+  ],
+  "image": {
+   "src": "images/plante-grande.jpg",
+   "credit": "Øyvind Holmstad",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Orkide_i_finstua_mot_vest.jpg"
+  }
  },
  {
   "id": "budget-assise-lit",
@@ -1927,7 +3949,19 @@
   "body": "Un bon principe pour répartir un budget d'aménagement : mettre davantage dans les objets utilisés quotidiennement et qui touchent le corps (canapé, literie, chaises, bureau), ainsi que dans ce qui est difficile à changer (sols, cuisine, salle de bains).\n\nLes éléments décoratifs (coussins, objets, petits meubles) peuvent être plus économiques et évoluer avec le temps.",
   "takeaway": "Économise sur ce qui se remplace facilement, investis dans ce qui se change difficilement.",
   "author": null,
-  "wiki": "Mattress"
+  "wiki": "Mattress",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Matelas"
+   }
+  ],
+  "image": {
+   "src": "images/budget-assise-lit.jpg",
+   "credit": "Yahquinn",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shifman_Mattress_Set.JPG"
+  }
  },
  {
   "id": "mesurer-acces",
@@ -1937,7 +3971,19 @@
   "body": "C'est l'erreur classique : un canapé parfait pour la pièce, mais qui ne passe pas la porte d'entrée ou l'escalier en colimaçon.\n\nÀ mesurer : largeur et hauteur des portes, dimensions de l'ascenseur (y compris la diagonale), largeur de l'escalier et de ses virages, hauteur sous plafond des paliers. Certains canapés existent en version démontable ou modulaire pour ces cas-là.",
   "takeaway": "La diagonale de la cabine d'ascenseur compte : un meuble passe souvent en biais.",
   "author": null,
-  "wiki": "Furniture"
+  "wiki": "Furniture",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Meuble"
+   }
+  ],
+  "image": {
+   "src": "images/mesurer-acces.jpg",
+   "credit": "Artist Unknown",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:8th_Century_BCE_Assyrian_Plaque_from_Fort_Shalmaneser._in_Nimrud.jpg"
+  }
  },
  {
   "id": "plan-eclairage-avant",
@@ -1947,7 +3993,19 @@
   "body": "Un plan d'éclairage indique pour chaque pièce : les points lumineux au plafond et aux murs, les prises commandées (pour les lampes), les interrupteurs et va-et-vient, les variateurs, les bandeaux LED intégrés.\n\nPense aux usages : où lira-t-on ? Où travaillera-t-on ? Quels tableaux faudra-t-il éclairer ? Où entre-t-on dans la pièce, pour placer l'interrupteur ?",
   "takeaway": "Les prises commandées par interrupteur permettent d'allumer toutes les lampes d'un salon d'un seul geste.",
   "author": null,
-  "wiki": "Architectural lighting design"
+  "wiki": "Architectural lighting design",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Architectural_lighting_design"
+   }
+  ],
+  "image": {
+   "src": "images/plan-eclairage-avant.jpg",
+   "credit": "Rossi101",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sangshad_inside.jpg"
+  }
  },
  {
   "id": "locataire",
@@ -1957,7 +4015,19 @@
   "body": "Quelques idées réversibles :\n• Tapis et rideaux : ce sont eux qui changent le plus l'ambiance.\n• Luminaires : remplacer les plafonniers d'origine (en gardant les anciens) et ajouter des lampes.\n• Papier peint repositionnable ou peinture (avec l'accord du propriétaire, et en remettant en état si nécessaire).\n• Poignées et caches de prises interchangeables.\n• Grands miroirs et œuvres posés au sol ou sur une étagère plutôt que percés.",
   "takeaway": "Garde dans un carton tout ce que tu démontes (poignées, luminaires) pour le remettre en partant.",
   "author": null,
-  "wiki": "Renting"
+  "wiki": "Renting",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Location"
+   }
+  ],
+  "image": {
+   "src": "images/locataire.jpg",
+   "credit": "Chongkian",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Mosque_First_Building.JPG"
+  }
  },
  {
   "id": "brief-client",
@@ -1967,7 +4037,19 @@
   "body": "Quelques questions utiles lors du premier rendez-vous :\n• Qui vit là ? Enfants, animaux, télétravail, invités fréquents ?\n• Qu'aimez-vous dans votre intérieur actuel ? Que détestez-vous ?\n• Quels objets ou meubles voulez-vous absolument garder ?\n• Quel budget global, et pour quelles pièces en priorité ?\n• Quels délais et quelles contraintes (copropriété, location, accessibilité) ?\n\nDemander des images de référence (lieux, hôtels, restaurants aimés) aide énormément à comprendre les goûts.",
   "takeaway": "Demande aussi ce que le client n'aime pas : c'est souvent plus révélateur que ce qu'il aime.",
   "author": null,
-  "wiki": "Interior design"
+  "wiki": "Interior design",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Interior_design"
+   }
+  ],
+  "image": {
+   "src": "images/brief-client.jpg",
+   "credit": "Dough4872",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg"
+  }
  },
  {
   "id": "trois-devis",
@@ -1987,7 +4069,19 @@
   "body": "Face à une fenêtre, un miroir double la lumière, mais peut renvoyer un reflet éblouissant. Placé sur un mur latéral, perpendiculaire à la fenêtre, il reflète la vue extérieure et diffuse la lumière plus en douceur dans la pièce.\n\nDans un couloir sombre, un miroir en bout de perspective crée une illusion de profondeur.",
   "takeaway": "Avant d'accrocher un miroir, regarde ce qu'il va refléter : il doit doubler quelque chose de beau.",
   "author": null,
-  "wiki": "Mirror"
+  "wiki": "Mirror",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Miroir"
+   }
+  ],
+  "image": {
+   "src": "images/miroir-entree-astuce.jpg",
+   "credit": "Cgs",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mirror.jpg"
+  }
  },
  {
   "id": "textures-couches",
@@ -1997,7 +4091,19 @@
   "body": "Dans un intérieur aux couleurs sobres, c'est la variété des matières qui crée la richesse : un plaid en laine épaisse sur un canapé en lin, une table en bois brut, un vase en grès, un tapis tissé.\n\nLes designers parlent de « layering », superposition de couches. L'œil perçoit ces différences de texture même sans changement de couleur.",
   "takeaway": "Dans une palette neutre, vise au moins cinq textures différentes par pièce.",
   "author": null,
-  "wiki": "Textile"
+  "wiki": "Textile",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Textile"
+   }
+  ],
+  "image": {
+   "src": "images/textures-couches.jpg",
+   "credit": "John Hritz from Ann Arbor, MI, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Warp_in_Progress.jpg"
+  }
  },
  {
   "id": "conseil-echantillons-tissus",
@@ -2007,7 +4113,19 @@
   "body": "Les écrans déforment les couleurs et ne montrent ni le toucher ni le comportement à la lumière. La plupart des éditeurs envoient gratuitement ou à petit prix des échantillons de tissus, de sols et de peintures.\n\nPour les clients, recevoir une boîte d'échantillons est aussi un moment fort du projet : ils touchent enfin leur futur intérieur.",
   "takeaway": "Étiquette chaque échantillon (référence, fournisseur, prix) : tu gagneras un temps fou.",
   "author": null,
-  "wiki": "Swatch"
+  "wiki": "Swatch",
+  "links": [
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Swatch"
+   }
+  ],
+  "image": {
+   "src": "images/conseil-echantillons-tissus.jpg",
+   "credit": "MHM55",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Swatch-Bienne-4.jpg"
+  }
  },
  {
   "id": "conseil-photos-avant",
